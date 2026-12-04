@@ -1,0 +1,59 @@
+/**
+ * Semantic QA rules shared by the test suite (tests/i18n/semantics.i18n.test.ts)
+ * and the review-packet generator (`npm run i18n -- review`). Data, not logic:
+ * extend these tables when a reviewer finds a new class of error.
+ */
+import type { AUTHORED_TRANSLATED_LOCALES } from '../src/lib/i18n/locales.js';
+
+export type Lang = (typeof AUTHORED_TRANSLATED_LOCALES)[number];
+
+/**
+ * False friends: an English trigger plus a target-language look-alike that
+ * means something else. `error` = always wrong in our content (fails CI);
+ * `review` = sometimes right (listed in the review packet instead).
+ */
+export const FALSE_FRIENDS: { en: RegExp; target: Partial<Record<Lang, RegExp>>; severity: 'error' | 'review'; note: string }[] = [
+  { en: /\bbillions?\b|[$€£]\s?[\d.,]+\s?B\b/i, target: { de: /\bBillion/u, fr: /(?<!\p{L})billions?(?!\p{L})/iu, nl: /\bbiljoen/iu }, severity: 'error', note: 'billion = Milliarde / milliard / miljard (10⁹); Billion / billion / biljoen = 10¹²' },
+  { en: /\btrillions?\b/i, target: { de: /\bTrillion/u, fr: /(?<!\p{L})trillions?(?!\p{L})/iu, nl: /\btriljoen/iu }, severity: 'error', note: 'trillion = Billion / billion / biljoen (10¹²)' },
+  { en: /\beventual(ly)?\b/i, target: { de: /\beventuell/iu, fr: /(?<!\p{L})éventuel/iu, nl: /\beventue(el|le)/iu }, severity: 'error', note: 'eventually = schließlich / finalement / uiteindelijk; eventuell / éventuellement / eventueel = possibly' },
+  { en: /\bactual(ly)?\b/i, target: { de: /\baktuell/iu, fr: /(?<!\p{L})actuel/iu, nl: /\bactue(el|le)/iu }, severity: 'error', note: 'actually = tatsächlich / en réalité / daadwerkelijk; aktuell / actuel / actueel = current' },
+  { en: /\bevidence\b/i, target: { fr: /(?<!\p{L})(?<!en )évidences?(?!\p{L})/iu }, severity: 'error', note: 'evidence = preuves; évidence = obviousness (the idiom « mettre en évidence », to highlight, is fine)' },
+  { en: /\bsensible\b/i, target: { de: /\bsensibel/iu, fr: /(?<!\p{L})sensible/iu }, severity: 'error', note: 'sensible = vernünftig / raisonnable; sensibel / sensible = sensitive' },
+  { en: /\bsympathetic\b/i, target: { de: /\bsympathisch/iu, fr: /(?<!\p{L})sympathique/iu, nl: /\bsympathiek/iu }, severity: 'error', note: 'sympathetic = mitfühlend / compatissant / meelevend; sympathisch = likeable' },
+  { en: /\bconsequently\b/i, target: { de: /\bkonsequent/iu }, severity: 'error', note: 'consequently = folglich; konsequent = consistent' },
+  { en: /\bbecomes?\b/i, target: { de: /\bbekomm/iu }, severity: 'error', note: 'become = werden; bekommen = to receive' },
+  { en: /\blibrary\b/i, target: { fr: /(?<!\p{L})librairie/iu }, severity: 'error', note: 'library = bibliothèque; librairie = bookshop' },
+  { en: /\brealiz/i, target: { de: /\brealisier/iu, fr: /(?<!\p{L})réalis/iu, nl: /\brealiseer/iu }, severity: 'review', note: 'realize = understand (erkennen / se rendre compte / beseffen) or implement (realisieren / réaliser / realiseren) — check which' },
+  { en: /\bcontrol/i, target: { de: /\bkontroll/iu, fr: /(?<!\p{L})contrôl/iu, nl: /\bcontrole/iu }, severity: 'review', note: 'control = steer (steuern / maîtriser / sturen) vs. check (kontrollieren / contrôler / controleren)' },
+];
+
+/** Forms of address the brief excludes: de uses Sie, fr vous, nl je. */
+export const WRONG_ADDRESS: Record<Lang, RegExp> = {
+  de: /(?<!\p{L})(du|dich|dir|dein\p{L}*)(?!\p{L})/u,
+  fr: /(?<!\p{L})(tu|toi|ton|ta|tes)(?!\p{L})/iu,
+  nl: /(?<!\p{L})(u|uw)(?!\p{L})/u,
+};
+
+/** Must appear verbatim in a translation whenever the English has them. */
+export const PROTECTED_NAMES = ['Coty Beasley', 'Underline', 'Neighborly', 'IBM Watson', 'Edge Up Sports', 'Kansas City', 'Silicon Prairie News', 'CandyCam', 'GitHub', 'LinkedIn'];
+
+/** English words that are not also common words in de/fr/nl (unlike was, is, die, these). */
+export const ENGLISH_ONLY = /(?<!\p{L})(the|and|with|that|this|which|their|have|been|would|should|into|than|from|whether)(?!\p{L})/giu;
+
+export const stripMarkup = (s: string) => s.replace(/\[([^[\]]+)\]\{lang=[^}]+\}/g, ' ').replace(/https?:\/\/\S+/g, ' ').replace(/`[^`]*`/g, ' ');
+
+const MULT: Record<string, number> = { k: 1e3, m: 1e6, b: 1e9 };
+/** Significant numbers, normalized across separator conventions (4,867 / 4.867 / 4 867 / 4’867 / 4.9k). */
+export function significantNumbers(s: string): string[] {
+  const text = stripMarkup(s).replace(/(\d)[   ](?=\d{3}(?!\d))/g, '$1');
+  return [...text.matchAll(/([$€£]?)(\d[\d.,’']*\d|\d)([kKMB])?(?!\p{L})/gu)].flatMap(([, cur, n, rawSuffix]) => {
+    const suffix = rawSuffix && (rawSuffix.toLowerCase() === 'k' || cur) ? rawSuffix.toLowerCase() : undefined;
+    if (!suffix) {
+      const digits = n.replace(/[.,’']/g, '');
+      return digits.length >= 2 ? [digits.replace(/0+$/, '') || '0'] : [];
+    }
+    const value = parseFloat(n.replace(/,(?=\d{3}(?!\d))/g, '').replace(',', '.')) * MULT[suffix];
+    return [String(Math.round(value)).replace(/0+$/, '')];
+  });
+}
+

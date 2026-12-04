@@ -4,12 +4,15 @@
  *   npm run i18n:check                       # coverage + staleness for every kind × locale
  *   npm run i18n -- extract doctrine de out.json   # dump untranslated/stale English strings
  *   npm run i18n -- apply doctrine de in.json      # merge {key: translation} into the overlay
+ *   npm run i18n -- review de [--since <git-ref>] [out.md]   # semantic-review packet (content/i18n/QA-REVIEW.md)
  *
  * `extract` → translate the values (keep keys) → `apply`. Apply stamps each
  * entry with the hash of the *current* English, so only re-extracted keys get
  * re-stamped; it never blesses a translation of text it didn't hand out.
  */
 import fs from 'fs';
+import { execFileSync } from 'child_process';
+import { FALSE_FRIENDS, type Lang } from './i18n-qa-rules.js';
 import { AUTHORED_TRANSLATED_LOCALES as TRANSLATED_LOCALES, isDerivedLocale, isLocale, type Locale } from '../src/lib/i18n/locales.js';
 import {
   SOURCES,
@@ -99,12 +102,54 @@ function apply(kind: ContentKind, locale: Locale, inFile: string): void {
   }
 }
 
+/**
+ * Semantic-review packet: English/translation pairs for a reviewer (human or
+ * LLM), limited to entries changed since a git ref when given. Pairs carry
+ * the "review"-severity flags (ambiguous false friends) up front.
+ */
+function review(locale: Locale, since: string | undefined, outFile: string | undefined): void {
+  const lines: string[] = [`# Semantic review packet: ${locale}${since ? ` (changed since ${since})` : ''}`, '',
+    'Follow content/i18n/QA-REVIEW.md. Back-translate the "Translation" column **without reading the English first**, then compare.', ''];
+  let count = 0;
+  for (const kind of KINDS) {
+    const english = collectTranslatable(kind, loadSource(kind));
+    const entries = readOverlay(kind, locale)?.entries ?? {};
+    let previous: Record<string, { t: string }> = {};
+    if (since) {
+      const rel = overlayPath(kind, locale).split('/portfolio/')[1];
+      try {
+        previous = JSON.parse(execFileSync('git', ['show', `${since}:portfolio/${rel}`], { encoding: 'utf-8', stdio: ['ignore', 'pipe', 'ignore'] })).entries;
+      } catch { previous = {}; }
+    }
+    for (const [key, en] of english) {
+      const entry = entries[key];
+      if (!entry || (since && previous[key]?.t === entry.t)) continue;
+      const flags = FALSE_FRIENDS.filter((f) => f.severity === 'review' && f.en.test(en) && f.target[locale as Lang]?.test(entry.t)).map((f) => f.note);
+      count++;
+      lines.push(`## ${kind} · \`${key}\``, '', `**Translation (${locale}):** ${entry.t}`, '', `<details><summary>English source</summary>\n\n${en}\n\n</details>`, '');
+      if (flags.length) lines.push(...flags.map((f) => `> ⚑ Check: ${f}`), '');
+    }
+  }
+  lines.splice(4, 0, `${count} entr${count === 1 ? 'y' : 'ies'} to review.`, '');
+  const md = lines.join('\n');
+  if (outFile) fs.writeFileSync(outFile, md);
+  else process.stdout.write(md);
+  console.error(`${count} entr${count === 1 ? 'y' : 'ies'} in the ${locale} review packet`);
+}
+
 const [cmd, ...args] = process.argv.slice(2);
 try {
   if (cmd === 'check' || !cmd) process.exitCode = check();
   else if (cmd === 'extract') {
     const [kind, locale] = parseTarget(args[0], args[1]);
     extract(kind, locale, args.find((a, i) => i > 1 && !a.startsWith('--')), args.includes('--all'));
+  } else if (cmd === 'review') {
+    const locale = args[0];
+    if (!isLocale(locale) || locale === 'en' || isDerivedLocale(locale)) throw new Error(`review needs an authored locale: ${TRANSLATED_LOCALES.join(', ')}`);
+    const sinceIdx = args.indexOf('--since');
+    const since = sinceIdx >= 0 ? args[sinceIdx + 1] : undefined;
+    const out = args.slice(1).find((a, i, all) => !a.startsWith('--') && all[i - 1] !== '--since');
+    review(locale, since, out);
   } else if (cmd === 'apply') {
     const [kind, locale] = parseTarget(args[0], args[1]);
     if (!args[2]) throw new Error('apply needs an input file');

@@ -33,6 +33,14 @@ CI (`.github/workflows/portfolio-ci.yml`) runs the same gate on every push and P
 
 A stale overlay entry is not shown. The page falls back to English, so a skipped transcreation shows up as English text on `/de` or `/fr`, never as wrong text.
 
+## Semantic QA
+
+Transcreations get two tiers of QA:
+- **Mechanical checks** run in `npm test`: false friends, numbers, names, glossary, form of address, untranslated English, sentence case.
+- **A judgment review** for meaning, claim strength, clarity, tone, and culture uses blind back-translation. The procedure and rubric are in [`portfolio/content/i18n/QA-REVIEW.md`](portfolio/content/i18n/QA-REVIEW.md); Claude Code runs it with the `transcreation-qa` skill (`.claude/skills/`).
+
+Run the review on changed entries (`npm run i18n -- review <locale> --since <base>`) for any content change. When a finding is really a class of error, add a rule so the mechanical tier catches it next time.
+
 ## Hosting: keep it host-agnostic
 
 - `npm run build` writes a complete static site to `portfolio/dist/`: all locales and pages with meta, hreflang, and JSON-LD, plus llms*.txt, the localized doctrine JSON, the sitemap, and `404.html`. It deploys to any static host. Express (`npm start`) is optional and only adds request-time extras.

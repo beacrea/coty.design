@@ -1,0 +1,53 @@
+{
+  "$comment": "Enforced glossary: when the English source matches `en` (regex, case-sensitive), each translation must match its locale pattern (regex, case-insensitive; write stems to allow inflection). Use it for terms where inconsistency would read as an error; softer guidance stays in TRANSCREATION.md. Checked by tests/i18n/semantics.i18n.test.ts.",
+  "terms": [
+    {
+      "en": "[Cc]o-?[Ff]ounder",
+      "de": "Mitgründer|Mitbegründer",
+      "fr": "cofondat",
+      "nl": "medeoprichter"
+    },
+    {
+      "en": "\\bTier [ABCD]\\b",
+      "de": "Stufe",
+      "fr": "[Nn]iveau",
+      "nl": "[Nn]iveau"
+    },
+    {
+      "en": "\\bStrongly supported\\b",
+      "de": "[Ss]tark gestützt",
+      "fr": "[Ff]ortement étayée",
+      "nl": "[Ss]terk ondersteund"
+    },
+    {
+      "en": "\\bat Emerging\\b|\\bto Emerging\\b|Emerging\\)",
+      "de": "Aufkommend",
+      "fr": "Émergente",
+      "nl": "Opkomend"
+    },
+    {
+      "en": "\\bopen-access\\b",
+      "de": "Open-Access",
+      "fr": "accès ouvert",
+      "nl": "open[- ]access"
+    },
+    {
+      "en": "\\bmunicipal bonds?\\b",
+      "de": "Kommunalanleihe",
+      "fr": "obligat\\p{L}* municipal",
+      "nl": "gemeenteobligatie|municipal[- ]bond"
+    },
+    {
+      "en": "\\bfantasy football\\b",
+      "de": "Fantasy[- ]Football",
+      "fr": "fantasy football",
+      "nl": "fantasy football"
+    },
+    {
+      "en": "\\bOntological Orchestration\\b|\\bontological orchestration\\b",
+      "de": "ontologische\\p{L}* Orchestrierung",
+      "fr": "orchestration ontologique",
+      "nl": "ontologische orkestratie"
+    }
+  ]
+}
