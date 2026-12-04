@@ -36,7 +36,7 @@ All resolved; see *Resolved*.
 | ID | Decision | Date |
 |---|---|---|
 | B2 | The English "machine interpretability" stays: it means how well machines and AI understand content. In de/fr/nl, *Interpretierbarkeit* / *interprétabilité* / *interpreteerbaarheid* read as explainable AI (XAI), the opposite direction, so the translations now say "machine comprehensibility of content" (`speakingTopics[4]`, `expertiseDomains[7].depth`). Promoted to a false-friend rule. | 2026-12-04 |
-| A3 | **English changed:** `canonicalBio` now says "leading product for the first … network". de/nl already said this; fr fixed. | 2026-12-04 |
+| A3 | **English changed:** the bio first said "leading product for the first … network". The author then clarified that he leads the innovation effort: new technologies, products, and services on the network, enabled specifically by how its systems and platform were architected. Now in `canonicalBio`, `expertiseDomains[2].depth`, and a new `careerTimeline[7].currentScope[3]`. Re-transcreated and checked blind. The first de/nl drafts said "*only* possible through" (*erst*, *pas*), stronger than the English; corrected to "enabled by". | 2026-12-04 |
 | A4 | **English changed:** "an intelligent community infrastructure platform" (corpus and `agent-labels/en.ts`), and "this model *is* common in Europe … gave Underline a first-mover position". de/fr/nl adjusted for the article and tense. | 2026-12-04 |
 | A5 | **English changed:** "nearly four years" (3 keys). de *fast*, fr *près de*, nl *bijna*. | 2026-12-04 |
 | A6 | **English changed:** "Founded a design community organization" (singular). de/fr/nl adjusted. | 2026-12-04 |

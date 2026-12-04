@@ -2,7 +2,7 @@
   "$schema": "https://schema.org",
   "lastUpdated": "2026-09-17",
   "canonicalUrl": "https://coty.design",
-  "canonicalBio": "Coty Beasley is a product architect, technologist, and co-founder of Underline, where he leads product strategy, AI innovation, and design engineering across community infrastructure systems. Based in Manhattan, Kansas, his career spans creative technology, civic product leadership, and infrastructure innovation — from building AI products with IBM Watson in 2015 to leading product for the first privately funded open-access fiber network in the United States. His work is unified by a commitment to democratizing access to critical systems and making technology genuinely useful for communities.",
+  "canonicalBio": "Coty Beasley is a product architect, technologist, and co-founder of Underline, where he leads product strategy, AI innovation, and design engineering across community infrastructure systems. Based in Manhattan, Kansas, his career spans creative technology, civic product leadership, and infrastructure innovation — from building AI products with IBM Watson in 2015 to leading innovation on the first privately funded open-access fiber network in the United States: new technologies, products, and services made possible by how its network systems and platform are architected. His work is unified by a commitment to democratizing access to critical systems and making technology genuinely useful for communities.",
 
   "identity": {
     "name": "Coty Beasley",
@@ -216,7 +216,8 @@
       "currentScope": [
         "Product strategy, product design, and design engineering for open-access fiber network operating systems",
         "AI innovation leadership with R&D functions across cross-functional teams",
-        "Leading cross-functional product teams"
+        "Leading cross-functional product teams",
+        "Leading innovation on new technologies, products, and services enabled by the architecture of the network systems and platform"
       ],
       "milestones": [
         {
@@ -410,7 +411,7 @@
     {
       "domain": "Open-Access Network Product Systems",
       "evidence": "Underline co-founder, $100M Colorado Springs deployment",
-      "depth": "Designed and leads product for the first privately funded open-access fiber network in the U.S."
+      "depth": "Designed and leads product for the first privately funded open-access fiber network in the U.S., including innovation on new applications its architecture enables"
     },
     {
       "domain": "GIS & Spatial Data",

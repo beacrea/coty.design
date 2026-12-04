@@ -4,8 +4,8 @@
   "locale": "nl",
   "entries": {
     "canonicalBio": {
-      "h": "a683aa48a5",
-      "t": "Coty Beasley is productarchitect, technoloog en medeoprichter van Underline. Daar is hij verantwoordelijk voor productstrategie, AI-innovatie en design engineering voor systemen van gemeenschapsinfrastructuur. Hij woont in Manhattan (Kansas, VS). Zijn loopbaan loopt van creatieve technologie via productleiderschap in civic tech naar innovatie in infrastructuur: in 2015 bouwde hij AI-producten met IBM Watson, nu leidt hij het product voor het eerste privaat gefinancierde open-access glasvezelnetwerk in de Verenigde Staten. De rode draad: toegang tot essentiële systemen voor meer mensen mogelijk maken en technologie bouwen die gemeenschappen echt verder helpt."
+      "h": "d261203d60",
+      "t": "Coty Beasley is productarchitect, technoloog en medeoprichter van Underline. Daar is hij verantwoordelijk voor productstrategie, AI-innovatie en design engineering voor systemen van gemeenschapsinfrastructuur. Hij woont in Manhattan (Kansas, VS). Zijn loopbaan loopt van creatieve technologie via productleiderschap in civic tech naar innovatie in infrastructuur: in 2015 bouwde hij AI-producten met IBM Watson, nu leidt hij op het eerste privaat gefinancierde open-access glasvezelnetwerk in de Verenigde Staten de ontwikkeling van nieuwe technologieën, producten en diensten die de architectuur van de netwerksystemen en het platform mogelijk maakt. De rode draad: toegang tot essentiële systemen voor meer mensen mogelijk maken en technologie bouwen die gemeenschappen echt verder helpt."
     },
     "identity.birthPlace": {
       "h": "ac71678b75",
@@ -322,6 +322,10 @@
     "careerTimeline[7].currentScope[2]": {
       "h": "4fb85c9d59",
       "t": "Leiding over cross-functionele productteams"
+    },
+    "careerTimeline[7].currentScope[3]": {
+      "h": "abb86f8321",
+      "t": "Leiding over innovatie in nieuwe technologieën, producten en diensten die de architectuur van de netwerksystemen en het platform mogelijk maakt"
     },
     "careerTimeline[7].milestones[0].date": {
       "h": "0a3fff9f8b",
@@ -708,8 +712,8 @@
       "t": "Medeoprichter van Underline, uitrol van $100 mln in Colorado Springs"
     },
     "expertiseDomains[2].depth": {
-      "h": "382b2046c8",
-      "t": "Ontwierp en leidt het product voor het eerste privaat gefinancierde open-access glasvezelnetwerk in de VS"
+      "h": "c3f394ce2e",
+      "t": "Ontwierp en leidt het product voor het eerste privaat gefinancierde open-access glasvezelnetwerk in de VS, inclusief innovatie in nieuwe toepassingen die de netwerkarchitectuur mogelijk maakt"
     },
     "expertiseDomains[3].domain": {
       "h": "64a1944c2c",

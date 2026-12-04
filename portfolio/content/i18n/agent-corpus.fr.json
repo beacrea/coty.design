@@ -4,8 +4,8 @@
   "locale": "fr",
   "entries": {
     "canonicalBio": {
-      "h": "a683aa48a5",
-      "t": "Coty Beasley est architecte produit, technologue et cofondateur d’Underline, où il dirige la stratégie produit, l’innovation en IA et le design engineering des systèmes d’infrastructures communautaires. Installé à Manhattan (Kansas, États-Unis), il a construit son parcours entre technologie créative, direction produit dans le secteur civique et innovation en infrastructures : il a développé des produits d’IA avec IBM Watson dès 2015 et dirige aujourd’hui le produit du premier réseau de fibre optique en accès ouvert financé par des fonds privés aux États-Unis. Le fil rouge de son travail : démocratiser l’accès aux systèmes critiques et rendre la technologie réellement utile aux communautés."
+      "h": "d261203d60",
+      "t": "Coty Beasley est architecte produit, technologue et cofondateur d’Underline, où il dirige la stratégie produit, l’innovation en IA et le design engineering des systèmes d’infrastructures communautaires. Installé à Manhattan (Kansas, États-Unis), il a construit son parcours entre technologie créative, direction produit dans le secteur civique et innovation en infrastructures : il a développé des produits d’IA avec IBM Watson dès 2015 et dirige aujourd’hui, sur le premier réseau de fibre optique en accès ouvert financé par des fonds privés aux États-Unis, le développement de nouvelles technologies, de nouveaux produits et services rendus possibles par l’architecture de ses systèmes et de sa plateforme. Le fil rouge de son travail : démocratiser l’accès aux systèmes critiques et rendre la technologie réellement utile aux communautés."
     },
     "identity.birthPlace": {
       "h": "ac71678b75",
@@ -322,6 +322,10 @@
     "careerTimeline[7].currentScope[2]": {
       "h": "4fb85c9d59",
       "t": "Direction d’équipes produit transverses"
+    },
+    "careerTimeline[7].currentScope[3]": {
+      "h": "abb86f8321",
+      "t": "Pilotage de l’innovation sur de nouvelles technologies, de nouveaux produits et services, rendus possibles par l’architecture des systèmes et de la plateforme du réseau"
     },
     "careerTimeline[7].milestones[0].date": {
       "h": "0a3fff9f8b",
@@ -708,8 +712,8 @@
       "t": "Cofondateur d’Underline ; déploiement de 100 M$ à Colorado Springs"
     },
     "expertiseDomains[2].depth": {
-      "h": "382b2046c8",
-      "t": "A conçu le produit du premier réseau de fibre optique en accès ouvert financé par des fonds privés aux États-Unis, dont il dirige le volet produit"
+      "h": "c3f394ce2e",
+      "t": "A conçu le produit du premier réseau de fibre optique en accès ouvert financé par des fonds privés aux États-Unis, dont il dirige le volet produit, y compris l’innovation sur les nouvelles applications que permet son architecture"
     },
     "expertiseDomains[3].domain": {
       "h": "64a1944c2c",

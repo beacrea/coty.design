@@ -4,8 +4,8 @@
   "locale": "de",
   "entries": {
     "canonicalBio": {
-      "h": "a683aa48a5",
-      "t": "Coty Beasley ist Produktarchitekt, Technologe und Mitgründer von Underline. Dort verantwortet er Produktstrategie, KI-Innovation und Design Engineering für Systeme kommunaler Infrastruktur. Er lebt in Manhattan (Kansas, USA). Sein Werdegang führt von kreativer Technologie über Produktverantwortung in der Civic Tech bis zur Infrastrukturinnovation: 2015 entwickelte er KI-Produkte mit IBM Watson, heute leitet er die Produktentwicklung für das erste privat finanzierte Open-Access-Glasfasernetz der USA. Der rote Faden seiner Arbeit: Zugang zu kritischen Systemen breiter verfügbar zu machen und Technologie zu bauen, die Gemeinschaften tatsächlich nützt."
+      "h": "d261203d60",
+      "t": "Coty Beasley ist Produktarchitekt, Technologe und Mitgründer von Underline. Dort verantwortet er Produktstrategie, KI-Innovation und Design Engineering für Systeme kommunaler Infrastruktur. Er lebt in Manhattan (Kansas, USA). Sein Werdegang führt von kreativer Technologie über Produktverantwortung in der Civic Tech bis zur Infrastrukturinnovation: 2015 entwickelte er KI-Produkte mit IBM Watson, heute leitet er am ersten privat finanzierten Open-Access-Glasfasernetz der USA die Entwicklung neuer Technologien, Produkte und Dienste, die die Architektur der Netzsysteme und der Plattform ermöglicht. Der rote Faden seiner Arbeit: Zugang zu kritischen Systemen breiter verfügbar zu machen und Technologie zu bauen, die Gemeinschaften tatsächlich nützt."
     },
     "identity.birthPlace": {
       "h": "ac71678b75",
@@ -322,6 +322,10 @@
     "careerTimeline[7].currentScope[2]": {
       "h": "4fb85c9d59",
       "t": "Leitung funktionsübergreifender Produktteams"
+    },
+    "careerTimeline[7].currentScope[3]": {
+      "h": "abb86f8321",
+      "t": "Leitung der Innovationsarbeit an neuen Technologien, Produkten und Diensten, die durch die Architektur der Netzsysteme und der Plattform möglich werden"
     },
     "careerTimeline[7].milestones[0].date": {
       "h": "0a3fff9f8b",
@@ -708,8 +712,8 @@
       "t": "Mitgründer von Underline; Ausbau in Colorado Springs mit 100 Mio. US-Dollar"
     },
     "expertiseDomains[2].depth": {
-      "h": "382b2046c8",
-      "t": "Hat das Produkt für das erste privat finanzierte Open-Access-Glasfasernetz der USA gestaltet und verantwortet es heute"
+      "h": "c3f394ce2e",
+      "t": "Hat das Produkt für das erste privat finanzierte Open-Access-Glasfasernetz der USA gestaltet und verantwortet es heute – einschließlich der Innovationsarbeit an neuen Anwendungen, die die Architektur des Netzes ermöglicht"
     },
     "expertiseDomains[3].domain": {
       "h": "64a1944c2c",

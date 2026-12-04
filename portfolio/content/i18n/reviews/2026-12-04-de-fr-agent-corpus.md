@@ -84,3 +84,12 @@ Noted, not changed (pre-existing; candidates for the quarterly sample):
 - *système de production* can read as manufacturing.
 
 Gate: 992/992.
+
+## Addendum 3: innovation scope (A3 clarified)
+
+English: the bio, `expertiseDomains[2].depth`, and a new `currentScope[3]` now say he leads innovation on new technologies, products, and services that the network's architecture enables. The 9 changed entries were back-translated blind. Fixed:
+- de *erst* / nl *pas* ("only possible") overstated "made possible by" (M2).
+- Two colons in one sentence (all three bios).
+- An ambiguous "its architecture" (de/nl depth).
+
+Gate: 995/995.
