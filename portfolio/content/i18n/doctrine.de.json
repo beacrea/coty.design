@@ -345,7 +345,7 @@
     },
     "claims[#claim-3].title": {
       "h": "b7fb47e7f2",
-      "t": "KI bestraft unscharfes Denken schneller als Menschen"
+      "t": "KI bestraft unscharfes Denken schneller, als Menschen es tun"
     },
     "claims[#claim-3].statement": {
       "h": "f5709260df",
@@ -481,7 +481,7 @@
     },
     "claims[#claim-4].title": {
       "h": "2d7dcbd799",
-      "t": "Autorität folgt der Harness-Autorschaft und den Ergebnissen"
+      "t": "Autorität verlagert sich zu Harness-Autorschaft und Ergebnissen"
     },
     "claims[#claim-4].statement": {
       "h": "f92ffcb1a1",
@@ -973,7 +973,7 @@
     },
     "claims[#claim-6].rationale": {
       "h": "31dfdfb591",
-      "t": "Autonomie betrifft die Umsetzung, nicht das Denken. Eine vorab festgelegte Richtung ist notwendig, aber nicht hinreichend: Über lange Läufe verlieren Pläne an Verbindlichkeit. Validierung muss daher als abgestufte Aufsicht fortbestehen – mit wachsendem Vertrauen und regelmäßiger Neuausrichtung – statt als einmalige Prüfung vor dem Start oder als Freigabe jeder einzelnen Aktion."
+      "t": "Autonomie betrifft die Umsetzung, nicht das Denken. Eine vorab festgelegte Richtung ist notwendig, aber nicht hinreichend: Über lange Läufe veralten Pläne zunehmend. Validierung muss daher als abgestufte Aufsicht fortbestehen – mit wachsendem Vertrauen und regelmäßiger Neuausrichtung – statt als einmalige Prüfung vor dem Start oder als Freigabe jeder einzelnen Aktion."
     },
     "claims[#claim-6].supportingSignals[0]": {
       "h": "227d88924b",
@@ -1157,7 +1157,7 @@
     },
     "statusRules.splitRule": {
       "h": "2fecc747ee",
-      "t": "Bleiben stützende und widersprechende Evidenz beide stark, wird die These nach Kontext aufgeteilt, statt beides zu einem Brei zu vermitteln."
+      "t": "Bleiben stützende und widersprechende Evidenz beide stark, wird die These nach Kontext aufgeteilt, statt beides zu einem verwaschenen Mittelwert zu verrechnen."
     },
     "evidenceQualityRubric[0].description": {
       "h": "e2b787f57c",

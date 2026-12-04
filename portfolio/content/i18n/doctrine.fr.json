@@ -25,7 +25,7 @@
     },
     "thesis": {
       "h": "58dbc04d64",
-      "t": "Dans les métiers de la technologie, le centre de gravité se déplace de l’exécution ponctuelle vers l’orchestration ontologique : définir, contraindre et ordonner le sens dans des systèmes où l’exécution devient de plus en plus abondante."
+      "t": "Dans les métiers de la technologie, le centre de gravité se déplace de l’exécution de tâches distinctes vers l’orchestration ontologique : définir, contraindre et ordonner le sens dans des systèmes où l’exécution devient de plus en plus abondante."
     },
     "definitions[0].term": {
       "h": "b016839538",
@@ -481,7 +481,7 @@
     },
     "claims[#claim-4].title": {
       "h": "2d7dcbd799",
-      "t": "L’autorité revient à qui conçoit les harnais et livre des résultats"
+      "t": "L’autorité se déplace vers ceux qui conçoivent les harnais et livrent des résultats"
     },
     "claims[#claim-4].statement": {
       "h": "f92ffcb1a1",
@@ -749,7 +749,7 @@
     },
     "claims[#claim-5b].statement": {
       "h": "556e0b6e9b",
-      "t": "Dans les grandes entreprises et les secteurs réglementés, l’IA pourrait scinder les rôles au lieu de les faire converger. D’un côté, un cercle restreint de généralistes d’élite qui conçoivent les harnais (harnesses) et les systèmes ; de l’autre, une masse plus large de rôles d’exécution standardisés, dont les tâches passent de plus en plus par l’IA et se limitent à un périmètre étroit."
+      "t": "Dans les grandes entreprises et les secteurs réglementés, l’IA pourrait scinder les rôles au lieu de les faire converger. D’un côté, un cercle restreint de généralistes d’élite qui conçoivent les harnais ([harnesses]{lang=en}) et les systèmes ; de l’autre, une masse plus large de rôles d’exécution standardisés, dont les tâches passent de plus en plus par l’IA et se limitent à un périmètre étroit."
     },
     "claims[#claim-5b].rationale": {
       "h": "44e9e1dc32",
@@ -1121,11 +1121,11 @@
     },
     "statusRules.statusDefinitions.Active": {
       "h": "b67fba6252",
-      "t": "Plausible et observée en interne ; preuves partagées ou incomplètes."
+      "t": "Plausible et observée en interne ; preuves contrastées ou incomplètes."
     },
     "statusRules.statusDefinitions.Emerging": {
       "h": "0590cd283c",
-      "t": "De premières preuves externes confirment la tendance ; des contre-preuves existent."
+      "t": "De premières preuves externes vont dans le sens de la tendance ; des contre-preuves existent."
     },
     "statusRules.statusDefinitions.Supported": {
       "h": "dda67e1aae",

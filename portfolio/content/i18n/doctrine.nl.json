@@ -25,7 +25,7 @@
     },
     "thesis": {
       "h": "58dbc04d64",
-      "t": "Technologierollen verschuiven van afgebakende uitvoering naar ontologische orkestratie: het definiëren, begrenzen en ordenen van betekenis in systemen waarin uitvoering steeds ruimer beschikbaar is."
+      "t": "Technologierollen verschuiven van de uitvoering van losse taken naar ontologische orkestratie: het definiëren, begrenzen en ordenen van betekenis in systemen waarin uitvoering steeds ruimer beschikbaar is."
     },
     "definitions[0].term": {
       "h": "b016839538",
@@ -193,7 +193,7 @@
     },
     "claims[#claim-1].evidence[16].summary": {
       "h": "aec7a24f71",
-      "t": "Telemetrie van 22.000 ontwikkelaars: mediane reviewtijd 5 keer zo lang, incidenten per PR 3 keer zo veel, +66,2% epics naast +861% churn. Het uitvoeringsvolume stijgt, terwijl verificatie de beslissende beperking wordt (31,3% meer PR’s die zonder review worden gemerged). Dat wijst op kosten die naar review verschuiven en op zeggenschap die zich concentreert waar verificatie wordt gedefinieerd."
+      "t": "Telemetrie van 22.000 ontwikkelaars: mediane reviewtijd 5 keer zo lang, incidenten per PR 3 keer zo veel, +66,2% epics naast +861% churn. Het uitvoeringsvolume stijgt, terwijl verificatie de beslissende beperking wordt (31,3% meer PR’s die zonder review worden gemerged). Dat wijst op kosten die naar review verschuiven en op gezag dat zich concentreert waar verificatie wordt gedefinieerd."
     },
     "claims[#claim-1].evidence[17].summary": {
       "h": "d69470d1f5",
@@ -481,11 +481,11 @@
     },
     "claims[#claim-4].title": {
       "h": "2d7dcbd799",
-      "t": "Zeggenschap verschuift naar wie harnesses opstelt en resultaten levert"
+      "t": "Gezag verschuift naar wie harnesses opstelt en resultaten levert"
     },
     "claims[#claim-4].statement": {
       "h": "f92ffcb1a1",
-      "t": "Zeggenschap in organisaties komt steeds vaker voort uit het definiëren van effectieve harnesses en het leveren van resultaten, niet uit positie in de hiërarchie of uitvoeringsvolume."
+      "t": "Gezag in organisaties komt steeds vaker voort uit het definiëren van effectieve harnesses en het leveren van resultaten, niet uit positie in de hiërarchie of uitvoeringsvolume."
     },
     "claims[#claim-4].rationale": {
       "h": "11a7940eef",
@@ -517,11 +517,11 @@
     },
     "claims[#claim-4].observations[0].notes[0]": {
       "h": "b892612b35",
-      "t": "Nieuwe steun op niveau A (macro, indirect): Wang et al. (arXiv:2511.02099, 460 miljoen Revelio-records, 16.000 bedrijven) vinden dat spillover-effecten van AI vooral platte en slanke organisaties ten goede komen, niet hiërarchische. Het voordeel verschuift dus weg van starre hiërarchie; het verband met de bron van zeggenschap blijft indirect."
+      "t": "Nieuwe steun op niveau A (macro, indirect): Wang et al. (arXiv:2511.02099, 460 miljoen Revelio-records, 16.000 bedrijven) vinden dat spillover-effecten van AI vooral platte en slanke organisaties ten goede komen, niet hiërarchische. Het voordeel verschuift dus weg van starre hiërarchie; het verband met de bron van gezag blijft indirect."
     },
     "claims[#claim-4].observations[0].notes[1]": {
       "h": "21aece6746",
-      "t": "Een voor het mechanisme relevante bron op niveau B (telemetrie van Faros) laat zien dat het uitvoeringsvolume stijgt (epics +66,2%) terwijl verificatie de beslissende beperking is (reviewtijd 5 keer zo lang, 31,3% meer PR’s die zonder review worden gemerged). De bron presenteert dat echter als verificatie die niet meeschaalt, niet als een zuivere verschuiving van zeggenschap."
+      "t": "Een voor het mechanisme relevante bron op niveau B (telemetrie van Faros) laat zien dat het uitvoeringsvolume stijgt (epics +66,2%) terwijl verificatie de beslissende beperking is (reviewtijd 5 keer zo lang, 31,3% meer PR’s die zonder review worden gemerged). De bron presenteert dat echter als verificatie die niet meeschaalt, niet als een zuivere verschuiving van gezag."
     },
     "claims[#claim-4].observations[0].notes[2]": {
       "h": "9a82667379",
@@ -533,7 +533,7 @@
     },
     "claims[#claim-4].observations[1].notes[0]": {
       "h": "05185f789d",
-      "t": "“Plan-then-execute” is nu het standaardpatroon in agentworkflows. De planningsmodus van Claude Code, agents in de stijl van Devin en Copilot Workspace scheiden allemaal structureel degene die intentie en randvoorwaarden definieert van de agent die uitvoert. Zeggenschap gaat aantoonbaar naar wie het plan en de acceptatiecriteria vastlegt."
+      "t": "“Plan-then-execute” is nu het standaardpatroon in agentworkflows. De planningsmodus van Claude Code, agents in de stijl van Devin en Copilot Workspace scheiden allemaal structureel degene die intentie en randvoorwaarden definieert van de agent die uitvoert. Gezag gaat aantoonbaar naar wie het plan en de acceptatiecriteria vastlegt."
     },
     "claims[#claim-4].observations[1].notes[1]": {
       "h": "ddb9bddf20",
@@ -541,7 +541,7 @@
     },
     "claims[#claim-4].observations[1].notes[2]": {
       "h": "148a02db3d",
-      "t": "Promotie naar “Ondersteund” vraagt nog altijd om bewijs op niveau A specifiek over het *mechanisme van zeggenschap* (niet alleen dat specificaties nuttig zijn). De bestaande bronnen blijven op niveau B/C. Dichtbij, maar nog niet over de drempel."
+      "t": "Promotie naar “Ondersteund” vraagt nog altijd om bewijs op niveau A specifiek over het *mechanisme van gezag* (niet alleen dat specificaties nuttig zijn). De bestaande bronnen blijven op niveau B/C. Dichtbij, maar nog niet over de drempel."
     },
     "claims[#claim-4].evidence[0].summary": {
       "h": "d9a83652f4",
@@ -581,7 +581,7 @@
     },
     "claims[#claim-4].evidence[9].summary": {
       "h": "86d8e53038",
-      "t": "Het EPOCH-raamwerk van MIT. Taken die oordeelsvermogen, ethiek, creativiteit en invloed op stakeholders vragen, groeien ten opzichte van puur technische of routinematige analytische taken. Zeggenschap hangt steeds meer samen met het vermogen om problemen af te bakenen en automatisering te besturen. Wijst op nieuwe functiecategorieën op middenniveau, niet alleen op polarisatie."
+      "t": "Het EPOCH-raamwerk van MIT. Taken die oordeelsvermogen, ethiek, creativiteit en invloed op stakeholders vragen, groeien ten opzichte van puur technische of routinematige analytische taken. Gezag hangt steeds meer samen met het vermogen om problemen af te bakenen en automatisering te besturen. Wijst op nieuwe functiecategorieën op middenniveau, niet alleen op polarisatie."
     },
     "claims[#claim-4].evidence[10].summary": {
       "h": "977cdb63e3",
@@ -593,19 +593,19 @@
     },
     "claims[#claim-4].evidence[12].summary": {
       "h": "b80b14596d",
-      "t": "Klassiek essay achter de wet van Goodhart/Strathern: “[When a measure becomes a target, it ceases to be a good measure.]{lang=en}” Ruggengraat voor de governance-kant van stellingen over evaluatieharnesses en zeggenschap. Auditing ontwikkelt een eigen logica en verandert wat ze meet."
+      "t": "Klassiek essay achter de wet van Goodhart/Strathern: “[When a measure becomes a target, it ceases to be a good measure.]{lang=en}” Ruggengraat voor de governance-kant van stellingen over evaluatieharnesses en gezag. Auditing ontwikkelt een eigen logica en verandert wat ze meet."
     },
     "claims[#claim-4].evidence[13].summary": {
       "h": "979eea801e",
-      "t": "Bevestigt dat het opstellen van harnesses veel invloed heeft (geoptimaliseerd presteert ruim beter dan handmatig ontworpen), maar laat ook zien dat het ontwerpen van harnesses zelf te automatiseren is met een agent die voorstellen doet. Zeggenschap kan zich dus een niveau hoger verplaatsen: van het opstellen van harnesses naar het specificeren van meta-harnesses."
+      "t": "Bevestigt dat het opstellen van harnesses veel invloed heeft (geoptimaliseerd presteert ruim beter dan handmatig ontworpen), maar laat ook zien dat het ontwerpen van harnesses zelf te automatiseren is met een agent die voorstellen doet. Gezag kan zich dus een niveau hoger verplaatsen: van het opstellen van harnesses naar het specificeren van meta-harnesses."
     },
     "claims[#claim-4].evidence[14].summary": {
       "h": "63bf7a8eb8",
-      "t": "Analyse van 460 miljoen Revelio-records bij 16.000 bedrijven (Cobb-Douglas) vindt dat spillover-effecten van AI vooral platte en slanke organisaties ten goede komen, niet hiërarchische. Macro- en indirecte steun: het voordeel verschuift weg van starre hiërarchie, al is het verband met de bron van zeggenschap indirect."
+      "t": "Analyse van 460 miljoen Revelio-records bij 16.000 bedrijven (Cobb-Douglas) vindt dat spillover-effecten van AI vooral platte en slanke organisaties ten goede komen, niet hiërarchische. Macro- en indirecte steun: het voordeel verschuift weg van starre hiërarchie, al is het verband met de bron van gezag indirect."
     },
     "claims[#claim-4].evidence[15].summary": {
       "h": "aec7a24f71",
-      "t": "Telemetrie van 22.000 ontwikkelaars: mediane reviewtijd 5 keer zo lang, incidenten per PR 3 keer zo veel, +66,2% epics naast +861% churn. Het uitvoeringsvolume stijgt, terwijl verificatie de beslissende beperking wordt (31,3% meer PR’s die zonder review worden gemerged). Dat wijst op kosten die naar review verschuiven en op zeggenschap die zich concentreert waar verificatie wordt gedefinieerd."
+      "t": "Telemetrie van 22.000 ontwikkelaars: mediane reviewtijd 5 keer zo lang, incidenten per PR 3 keer zo veel, +66,2% epics naast +861% churn. Het uitvoeringsvolume stijgt, terwijl verificatie de beslissende beperking wordt (31,3% meer PR’s die zonder review worden gemerged). Dat wijst op kosten die naar review verschuiven en op gezag dat zich concentreert waar verificatie wordt gedefinieerd."
     },
     "claims[#claim-4].evidence[16].summary": {
       "h": "3cb082e494",
@@ -613,7 +613,7 @@
     },
     "claims[#claim-4].evidence[17].summary": {
       "h": "66b67dc2f6",
-      "t": "Op basis van cijfers van Gallup en Gartner: de span of control groeit naar ca. 12 directe ondergeschikten (bij Meta 50:1), terwijl de middenlaag uit efficiëntieoverwegingen wordt uitgehold. Uitdrukkelijk gepresenteerd als GEEN machtsconcentratie naar boven. Tegenargument: positionele hiërarchie blijft bestaan of wordt sterker, in plaats van op te gaan in zeggenschap via harnesses."
+      "t": "Op basis van cijfers van Gallup en Gartner: de span of control groeit naar ca. 12 directe ondergeschikten (bij Meta 50:1), terwijl de middenlaag uit efficiëntieoverwegingen wordt uitgehold. Uitdrukkelijk gepresenteerd als GEEN machtsconcentratie naar boven. Tegenargument: positionele hiërarchie blijft bestaan of wordt sterker, in plaats van op te gaan in gezag via harnesses."
     },
     "claims[#claim-4].evidence[18].summary": {
       "h": "f5cb7b10fd",
@@ -621,15 +621,15 @@
     },
     "claims[#claim-4].evidence[19].summary": {
       "h": "a3fa1fc634",
-      "t": "Opiniestuk (met verwijzing naar Deloitte en Gartner) dat stelt dat AI hiërarchie eerder versterkt dan afvlakt. Het sterkst mogelijke tegenargument tegen de stelling over verschuivende zeggenschap; niet doorslaggevend (niveau D)."
+      "t": "Opiniestuk (met verwijzing naar Deloitte en Gartner) dat stelt dat AI hiërarchie eerder versterkt dan afvlakt. Het sterkst mogelijke tegenargument tegen de stelling over verschuivend gezag; niet doorslaggevend (niveau D)."
     },
     "claims[#claim-4].evidence[20].summary": {
       "h": "a7865eb24f",
-      "t": "Analyse van meer dan 1 miljard vacatures in 27 landen. Toont een markt met twee sporen: een looncomponent van 62% voor AI-vaardigheden, professionele functies op het niveau van oordeelsvorming die ongeveer 2 keer zo snel groeien, en instapfuncties die het meest aan AI blootstaan en nu 7 keer zo vaak vaardigheden vragen die traditioneel bij senioren horen (instapfuncties met seniorprofiel +35% sinds 2019, tegenover −10%). Een indirecte maat via beloning en vaardigheden, geen directe meting van zeggenschap."
+      "t": "Analyse van meer dan 1 miljard vacatures in 27 landen. Toont een markt met twee sporen: een looncomponent van 62% voor AI-vaardigheden, professionele functies op het niveau van oordeelsvorming die ongeveer 2 keer zo snel groeien, en instapfuncties die het meest aan AI blootstaan en nu 7 keer zo vaak vaardigheden vragen die traditioneel bij senioren horen (instapfuncties met seniorprofiel +35% sinds 2019, tegenover −10%). Een indirecte maat via beloning en vaardigheden, geen directe meting van gezag."
     },
     "claims[#claim-5a].title": {
       "h": "4ee7a51c21",
-      "t": "In greenfield-projecten en kleine teams schuiven rollen naar boven"
+      "t": "In greenfield-projecten en kleine teams smelten rollen naar boven samen"
     },
     "claims[#claim-5a].statement": {
       "h": "63b2288288",
@@ -965,7 +965,7 @@
     },
     "claims[#claim-6].title": {
       "h": "d2062bdc45",
-      "t": "Veilige autonomie vraagt doorleefde intentie en expliciete validatie"
+      "t": "Veilige autonomie vraagt uitgerijpte intentie en expliciete validatie"
     },
     "claims[#claim-6].statement": {
       "h": "4dd968c8dc",

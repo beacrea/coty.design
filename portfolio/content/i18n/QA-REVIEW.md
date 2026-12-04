@@ -40,11 +40,11 @@ Every promotion makes the next review cheaper.
 | Code | Check | Typical failure |
 |---|---|---|
 | **M1 Meaning** | Same facts, scope, actors, and time | "first privately funded open-access network *in the US*" loses "in the US"; a gloss quietly adds a claim |
-| **M2 Claim strength** | Hedges and certainty survive exactly | *suggests* → *beweist*; *may* → *will*; "Tier B" evidence described as conclusive; status names drift (*Supported* ≠ *Proven*) |
+| **M2 Claim strength** | Hedges and certainty survive exactly | *suggests* → *beweist*; *may* → *will*; "Tier B" evidence described as conclusive; status names drift (*Supported* ≠ *Proven*); **a trend stated as a settled fact**: "shifts toward" or "increasingly" rendered as "follows" or "goes to". This was found in DE and FR claim titles in the 2026-12 review. |
 | **M3 Omission / addition** | Nothing dropped, nothing invented | A clause disappears in a split sentence; an example gets added |
 | **C1 Clarity** | A first-time reader understands it on one read | Ambiguous pronouns after restructuring; German noun-heavy style (*Nominalstil*) chains; sentences over ~30 words; double negatives |
 | **C2 Register and tone** | Fits the audience brief | Hype survives ("visionary"); form of address mixes (*Sie/du*, *vous/tu*, *je/u*); too many or too few English loanwords |
-| **T1 Terminology** | Consistent with the glossary and across files | The same concept named two ways; an ambiguous false friend used wrongly (*realisieren*, *contrôler*) |
+| **T1 Terminology** | Consistent with the glossary and across files | The same concept named two ways; an ambiguous false friend used wrongly (*realisieren*, *contrôler*); **drift between translation batches** (nl *zeggenschap* vs. *gezag* for "authority", 2026-12). Put the shared key terms in `glossary.json` *before* content is split across translators or agents. |
 | **S1 Symbols and conventions** | Means the same thing to these readers | Ambiguous numeric dates (04/12); `$` without context; miles or °F; `&` in French running prose; English Title Case in French or Dutch headings; ✓/✗ or emoji with culture-specific weight; arrows that imply reading direction |
 | **K1 Culture** | Nothing reads unintended | Unexplained US institutions (SEC, NBER, municipal bonds, Fortune 500); sports or business idioms taken literally ("home run", "move the needle"); self-praise that reads as boasting in DACH or the Netherlands; political or religious connotations; humor or irony that doesn't travel; gendered phrasing against the locale's convention |
 | **L1 Legal / reputation** | Claims about people, companies, and "first/only" remain defensible | Superlatives strengthened; a quote paraphrased as if verbatim; an English quote not marked `[…]{lang=en}` |
@@ -90,5 +90,5 @@ Severity:
 | # | Locale | Key | Code | Severity | Back-translation (blind) | Issue | Proposed fix |
 ```
 
-Keep the record with the PR or change description.
+Keep the record with the PR or change description, or in `content/i18n/reviews/YYYY-MM-DD-<scope>.md`. See `reviews/2026-12-04-core-doctrine.md` for an example.
 If a finding is accepted as-is, add it to `content/i18n/qa-exceptions.json` with the reason (mechanical checks only).

@@ -48,6 +48,13 @@
       "de": "ontologische\\p{L}* Orchestrierung",
       "fr": "orchestration ontologique",
       "nl": "ontologische orkestratie"
+    },
+    {
+      "en": "(?<!repository |repository-side resolvers as |structural )\\b[Aa]uthority\\b",
+      "de": "Autorität",
+      "fr": "autorité",
+      "nl": "gezag",
+      "note": "Organizational authority (claim 4). The technical \"source of truth\" sense (repository authority) is excluded and rendered as maßgeblich / référence / bron."
     }
   ]
 }

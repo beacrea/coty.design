@@ -36,6 +36,8 @@ Cite the authority (national style guide).
 
 ## 4. Long-form content (authored languages only)
 
+Before splitting the work across translators or agents, add the new language's column to every term in `content/i18n/glossary.json`. Otherwise batches drift apart: Dutch did, with *zeggenschap* vs. *gezag*.
+
 Run this in `portfolio/`:
 
 ```bash
