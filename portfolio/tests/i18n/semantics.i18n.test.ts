@@ -84,7 +84,9 @@ for (const locale of AUTHORED_TRANSLATED_LOCALES) {
       test(`${locale}: glossary — /${term.en}/ is rendered as /${term[locale]}/`, () => {
         const en = new RegExp(term.en, 'u');
         const target = new RegExp(term[locale], 'iu');
-        const bad = content.filter((p) => en.test(p.en) && !target.test(p.t) && !excepted('glossary', locale, p.key, term.en)).map((p) => p.key);
+        // UI catalogs too: the homepage rendered civic tech as public sector while the overlays were clean (2026-12).
+        const bad = [...content, ...ui.map(([k, t]) => ({ key: k, en: uiEn.get(k) ?? '', t }))]
+          .filter((p) => en.test(p.en) && !target.test(p.t) && !excepted('glossary', locale, p.key, term.en)).map((p) => p.key);
         assert.deepEqual(bad, []);
       });
     }

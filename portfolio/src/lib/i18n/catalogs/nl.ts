@@ -37,7 +37,7 @@ export const nl: Messages = {
       items: [
         'Medeoprichter en Director of Innovation bij Underline. In een skunkworks-rol, autonoom en los van de kernactiviteiten, ontwikkel ik nieuwe technologieën, producten en diensten op het eerste particulier gefinancierde open‑access glasvezelnetwerk in de VS: van productstrategie en AI-onderzoek en -ontwikkeling tot productdesign en design engineering. Daarvoor leidde ik ruim vijf jaar het product bij Underline.',
         'Ons doel: basisinfrastructuur die toegankelijk is, echte concurrentie mogelijk maakt en aansluit op wat mensen werkelijk nodig hebben.',
-        'Mijn basis is informatica, aangevuld met twintig jaar leidinggeven in product en design. Ik combineer technische grondigheid met empathie en ondernemerschap.',
+        'Mijn basis is informatica, aangevuld met twee decennia leidinggeven in product en design. Ik combineer technische grondigheid met empathie en ondernemerschap.',
         'Eén gedachte loopt door al mijn werk: kritieke systemen – infrastructuur, financiën, data – moeten toegankelijk zijn voor de mensen die ervan afhankelijk zijn.',
       ],
     },
@@ -47,7 +47,7 @@ export const nl: Messages = {
         {
           label: 'Eerder',
           items: [
-            'VP Product, Neighborly (fintech voor gemeentelijke financiering)',
+            'VP Product, Neighborly (civic fintech, gemeenteobligaties)',
             'Medeoprichter & Head of Product, Edge Up Sports (met IBM Watson)',
           ],
         },
@@ -57,7 +57,7 @@ export const nl: Messages = {
         },
         {
           label: 'Sectoren',
-          items: ['Infrastructuur', 'Fintech', 'Publieke sector', 'Enterprise', 'AI‑systemen'],
+          items: ['Infrastructuur', 'Fintech', 'Civic tech', 'Enterprise', 'AI‑systemen'],
         },
       ],
     },
@@ -65,8 +65,8 @@ export const nl: Messages = {
       heading: 'Sectorervaring',
       items: [
         'Telecommunicatie en netwerkinfrastructuur',
-        'Financiële technologie, ook voor de publieke sector',
-        'Platformen voor overheden en gemeenten',
+        'Financiële technologie en civic fintech',
+        'Platformen voor civic tech en overheden',
         'AI‑systemen, context engineering en slimme workflows',
         'Medische platformen en verbonden apparaten',
         'Digitale cartografie, GIS en ruimtelijke systemen',
@@ -76,7 +76,7 @@ export const nl: Messages = {
     advisory: {
       heading: 'Advies & lezingen',
       framing:
-        'Af en toe neem ik een beperkt aantal adviesopdrachten en lezingen aan, op basis van twintig jaar ervaring in infrastructuur, fintech en AI‑systemen.',
+        'Af en toe neem ik een beperkt aantal adviesopdrachten en lezingen aan, op basis van twee decennia ervaring in infrastructuur, fintech en AI‑systemen.',
       items: [
         'Productarchitectuur en strategie',
         'AI in productontwikkeling',

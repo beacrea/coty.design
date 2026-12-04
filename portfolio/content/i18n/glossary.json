@@ -57,7 +57,7 @@
       "note": "Organizational authority (claim 4). The technical \"source of truth\" sense (repository authority) is excluded and rendered as maßgeblich / référence / bron."
     },
     {
-      "en": "\\b[Cc]ivic (tech|fintech|product)",
+      "en": "\\b[Cc]ivic\\s([Tt]ech|[Ff]intech|[Pp]roduct)",
       "de": "Civic",
       "fr": "civi",
       "nl": "civic",
@@ -76,6 +76,13 @@
       "fr": "algorithm",
       "nl": "[Aa]lgoritmisch getoetste toegankelijkheid",
       "note": "Accessibility assessed algorithmically (contrast in colour spaces, visual analysis), per the author, 2026-12. Rendered as accessibility checked by algorithms; a bare \"algorithmic accessibility\" reads as accessibility of algorithms."
+    },
+    {
+      "en": "\\b[Tt]wo\\sdecades\\b",
+      "de": "zwei Jahrzehnte",
+      "fr": "deux décennies",
+      "nl": "twee decennia",
+      "note": "Keep the round figure. Twenty years (zwanzig Jahre, vingt ans, twintig jaar) is more exact than the English; the author's leadership dates from about 2008 (2026-12 reconciliation)."
     }
   ]
 }

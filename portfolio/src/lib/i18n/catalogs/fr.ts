@@ -33,7 +33,7 @@ export const fr: Messages = {
       items: [
         'Cofondateur et Director of Innovation d’Underline. Dans un rôle de type skunkworks, exercé de façon autonome en marge des activités principales, je développe de nouvelles technologies, produits et services sur le premier réseau de fibre optique en accès ouvert financé par des capitaux privés aux États‑Unis : stratégie produit, recherche et développement en IA, design produit et design engineering. Auparavant, j’ai dirigé le produit d’Underline pendant plus de cinq ans.',
         'Notre objectif : des infrastructures essentielles accessibles, ouvertes à la concurrence et pensées pour les besoins réels des personnes.',
-        'Mon travail s’appuie sur une formation en informatique et sur vingt ans de responsabilités en produit et en design. J’y associe rigueur technique, empathie et sens de l’entrepreneuriat.',
+        'Mon travail s’appuie sur une formation en informatique et sur deux décennies de responsabilités en produit et en design. J’y associe rigueur technique, empathie et sens de l’entrepreneuriat.',
         'Un fil conducteur relie toutes mes expériences : les systèmes critiques — infrastructures, finance, données — doivent rester accessibles à celles et ceux qui en dépendent.',
       ],
     },
@@ -43,7 +43,7 @@ export const fr: Messages = {
         {
           label: 'Auparavant',
           items: [
-            'VP Product, Neighborly (fintech pour le financement des collectivités)',
+            'VP Product, Neighborly (fintech civique, obligations municipales)',
             'Cofondateur & Head of Product, Edge Up Sports (avec IBM Watson)',
           ],
         },
@@ -53,7 +53,7 @@ export const fr: Messages = {
         },
         {
           label: 'Secteurs',
-          items: ['Infrastructures', 'Fintech', 'Secteur public', 'Entreprise', 'Systèmes d’IA'],
+          items: ['Infrastructures', 'Fintech', 'Civic tech', 'Entreprise', 'Systèmes d’IA'],
         },
       ],
     },
@@ -61,8 +61,8 @@ export const fr: Messages = {
       heading: 'Expérience sectorielle',
       items: [
         'Télécommunications et infrastructures réseau',
-        'Technologies financières, y compris pour le secteur public',
-        'Plateformes pour les administrations et les collectivités',
+        'Technologies financières et fintech civique',
+        'Plateformes de civic tech et pour les administrations',
         'Systèmes d’IA, context engineering et workflows intelligents',
         'Plateformes médicales et objets connectés',
         'Cartographie numérique, SIG et systèmes spatiaux',
@@ -72,7 +72,7 @@ export const fr: Messages = {
     advisory: {
       heading: 'Conseil & conférences',
       framing:
-        'J’accepte ponctuellement quelques missions de conseil et interventions, en m’appuyant sur vingt ans d’expérience dans les infrastructures, la fintech et les systèmes d’IA.',
+        'J’accepte ponctuellement quelques missions de conseil et interventions, en m’appuyant sur deux décennies d’expérience dans les infrastructures, la fintech et les systèmes d’IA.',
       items: [
         'Architecture et stratégie produit',
         'L’IA dans la conception de produits',

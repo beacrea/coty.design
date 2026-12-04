@@ -33,7 +33,7 @@ export const de: Messages = {
       items: [
         'Mitgründer und Director of Innovation bei Underline. In einer Skunkworks-Rolle, also weitgehend autonom und abseits des Tagesgeschäfts, entwickle ich neue Technologien, Produkte und Dienste auf dem ersten privat finanzierten Open‑Access‑Glasfasernetz der USA: von der Produktstrategie über KI-Forschung und -Entwicklung bis zu Produktdesign und Design Engineering. Davor habe ich mehr als fünf Jahre lang den Produktbereich bei Underline geleitet.',
         'Unser Ziel: grundlegende Infrastruktur, die zugänglich ist, echten Wettbewerb ermöglicht und sich an den tatsächlichen Bedürfnissen der Menschen orientiert.',
-        'Ausgangspunkt meiner Arbeit ist die Informatik, ergänzt durch zwanzig Jahre Führungsverantwortung in Produkt und Design. Ich verbinde technische Gründlichkeit mit Empathie und unternehmerischem Denken.',
+        'Ausgangspunkt meiner Arbeit ist die Informatik, ergänzt durch zwei Jahrzehnte Führungsverantwortung in Produkt und Design. Ich verbinde technische Gründlichkeit mit Empathie und unternehmerischem Denken.',
         'Ein Gedanke zieht sich durch alle Stationen: Kritische Systeme – Infrastruktur, Finanzen, Daten – müssen für die Menschen zugänglich sein, die auf sie angewiesen sind.',
       ],
     },
@@ -43,7 +43,7 @@ export const de: Messages = {
         {
           label: 'Zuvor',
           items: [
-            'VP Product, Neighborly (Fintech für Kommunalfinanzierung)',
+            'VP Product, Neighborly (Civic Fintech, Kommunalanleihen)',
             'Mitgründer & Head of Product, Edge Up Sports (mit IBM Watson)',
           ],
         },
@@ -53,7 +53,7 @@ export const de: Messages = {
         },
         {
           label: 'Branchen',
-          items: ['Infrastruktur', 'Fintech', 'Öffentlicher Sektor', 'Enterprise', 'KI‑Systeme'],
+          items: ['Infrastruktur', 'Fintech', 'Civic Tech', 'Enterprise', 'KI‑Systeme'],
         },
       ],
     },
@@ -61,8 +61,8 @@ export const de: Messages = {
       heading: 'Branchenerfahrung',
       items: [
         'Telekommunikation und Netzinfrastruktur',
-        'Finanztechnologie, auch für den öffentlichen Sektor',
-        'Plattformen für Verwaltung und Behörden',
+        'Finanztechnologie und Civic Fintech',
+        'Civic-Tech- und Verwaltungsplattformen',
         'KI‑Systeme, Context Engineering und intelligente Workflows',
         'Medizinische Plattformen und vernetzte Geräte',
         'Digitale Kartografie, GIS und raumbezogene Systeme',
@@ -72,7 +72,7 @@ export const de: Messages = {
     advisory: {
       heading: 'Beratung & Vorträge',
       framing:
-        'Gelegentlich übernehme ich ausgewählte Beratungsmandate und Vorträge – gestützt auf zwanzig Jahre Erfahrung in Infrastruktur, Fintech und KI‑Systemen.',
+        'Gelegentlich übernehme ich ausgewählte Beratungsmandate und Vorträge – gestützt auf zwei Jahrzehnte Erfahrung in Infrastruktur, Fintech und KI‑Systemen.',
       items: [
         'Produktarchitektur und Strategie',
         'KI in der Produktentwicklung',

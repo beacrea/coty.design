@@ -95,6 +95,7 @@
 
   .segment {
     flex: 1;
+    min-width: 0;
     display: flex;
     flex-direction: column;
     gap: 6px;
@@ -123,13 +124,18 @@
     color: var(--semantic-caption);
     text-align: center;
     line-height: 1.2;
+    /* Five labels share ~56px each at 375px; long status names (nl "Ondersteund",
+       de "Stark gestützt") must hyphenate inside their segment, not overflow into the next. */
+    max-width: 100%;
+    hyphens: auto;
+    overflow-wrap: break-word;
   }
 
   button.segment-label {
     background: none;
     border: none;
-    padding: 2px 4px;
-    margin: -2px -4px;
+    padding: 2px 1px;
+    margin: -2px -1px;
     border-radius: 4px;
     cursor: pointer;
     font-family: inherit;

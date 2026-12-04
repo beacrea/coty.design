@@ -350,6 +350,11 @@
   :global(.dark) .eb-challenging { color: oklch(0.70 0.16 25); }
   :global(.dark) .eb-contextual { color: oklch(0.70 0.10 200); }
 
+  /* Keep each "13 supporting" count with its label (and its leading separator) when the line wraps. */
+  .evidence-breakdown span {
+    white-space: nowrap;
+  }
+
   .evidence-breakdown span + span::before {
     content: ' · ';
     color: var(--semantic-caption);
