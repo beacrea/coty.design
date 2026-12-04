@@ -4,7 +4,7 @@ import { fileURLToPath } from 'url';
 import { loadLocalized, invalidateLocalizedCache } from './i18n.js';
 import { DEFAULT_LOCALE, LOCALES, LOCALE_META, localizePath, localizedAsset, parseLocalePath, type Locale } from '../../src/lib/i18n/locales.js';
 import { getMessages, type DoctrineStatus } from '../../src/lib/i18n/messages.js';
-import { langSpansToHtml, stripLangSpans } from '../../src/lib/i18n/inline-lang.js';
+import { langSpansToHtml, stripLangSpans, emphasisToHtml } from '../../src/lib/i18n/inline-lang.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -374,9 +374,10 @@ function stripMarkdown(value: string): string {
   return value.replace(/[*_~`#]/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
 }
 
-/** Body text: escape, then turn language-of-parts spans into <span lang>. */
+/** Body text: escape, then render emphasis and language-of-parts spans as HTML. */
 function bodyText(value: string): string {
-  return langSpansToHtml(escapeHtml(stripMarkdown(value)));
+  const plain = value.replace(/[_~`#]/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+  return langSpansToHtml(emphasisToHtml(escapeHtml(plain))).replace(/\*/g, '');
 }
 
 function safeJson(value: object): string {
