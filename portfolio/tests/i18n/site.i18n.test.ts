@@ -49,9 +49,9 @@ function escapeRegExp(s: string): string {
 
 function visibleText(html: string): string {
   return html
-    .replace(/<script\b[\s\S]*?<\/script\s*>/gi, ' ')
-    .replace(/<style\b[\s\S]*?<\/style\s*>/gi, ' ')
-    .replace(/<head\b[\s\S]*?<\/head\s*>/i, ' ')
+    .replace(/<script\b[\s\S]*?<\/script[^>]*>/gi, ' ')
+    .replace(/<style\b[\s\S]*?<\/style[^>]*>/gi, ' ')
+    .replace(/<head\b[\s\S]*?<\/head[^>]*>/i, ' ')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&[a-z]+;/g, ' ');
 }
