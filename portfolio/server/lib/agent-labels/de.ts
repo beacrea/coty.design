@@ -5,6 +5,7 @@ export const de: AgentLabels = {
   htmlTitleSuffix: 'Berufliches Dossier',
   fullTitleSuffix: 'Vollständiges berufliches Dossier',
   lastUpdated: 'Zuletzt aktualisiert',
+  labelInProse: (label) => label,
   intro: (name, title, org, location, domains) =>
     `${name} ist ${title} bei ${org} und lebt in ${location}. Fachliche Schwerpunkte: ${domains}.`,
   generatedNote: (date) => `Diese Zusammenfassung wird aus dem kanonischen Portfolio-Korpus erzeugt; Stand: ${date}.`,

@@ -36,7 +36,7 @@ export function generateLlmsTxt(corpus: any, locale: Locale): string {
 
 > ${corpus.canonicalBio}
 
-${L.intro(corpus.identity.name, corpus.identity.jobTitle, corpus.identity.organization, corpus.identity.currentLocation, corpus.expertiseDomains.map((d: any) => d.domain).join(', '))}
+${L.intro(corpus.identity.name, L.labelInProse(corpus.identity.jobTitle), corpus.identity.organization, corpus.identity.currentLocation, corpus.expertiseDomains.map((d: any) => L.labelInProse(d.domain)).join(', '))}
 
 ${corpus.narrativeThroughLine.description} ${L.generatedNote(corpus.lastUpdated)}
 

@@ -140,7 +140,8 @@ Have two native speakers read it before `/es` is promoted widely:
 - the homepage (`src/lib/i18n/catalogs/es.ts`): opener, bio, and what-I-do;
 - the doctrine overview, plus two claims in full: one statement-heavy (claim 4, *authority shift*) and one evidence-heavy (claim 5c, *broken bottom rung*);
 - the llms.txt summary and `canonicalBio`.
-Build the packet with `npm run i18n -- review es`, filtered to those keys.
+The packet is ready: `portfolio/content/i18n/reviews/packets/es-native-review.md` (53 passages). Regenerate it with `npm run i18n:native -- es <out.md>` (needs a build for the llms.txt intro); the same command builds one for `de`, `fr`, or `nl`.
+Send the same packet to both readers. They read the Spanish first, and the English is in an appendix.
 
 **Questions for them:**
 1. Does anything sound translated, regional, or foreign to them? For the Spain reader: do the Latin American forms (*costo*, *portafolio*, *videos*) grate, or just read as Latin American?

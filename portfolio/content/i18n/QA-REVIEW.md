@@ -98,5 +98,7 @@ Severity:
 | # | Locale | Key | Code | Severity | Back-translation (blind) | Issue | Proposed fix |
 ```
 
+**Native readers.** For a human read of naturalness (not meaning), use `npm run i18n:native -- <locale> <out.md>`. It gives a fixed selection of about 60 passages: translation first, English in an appendix, questions, and a feedback table. Record findings as an addendum to the locale's review.
+
 Keep the record with the PR or change description, or in `content/i18n/reviews/YYYY-MM-DD-<scope>.md`. See `reviews/2026-12-04-core-doctrine.md` for an example.
 If a finding is accepted as-is, add it to `content/i18n/qa-exceptions.json` with the reason (mechanical checks only).

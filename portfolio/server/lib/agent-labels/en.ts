@@ -3,6 +3,8 @@ export const en = {
   htmlTitleSuffix: 'Professional Dossier',
   fullTitleSuffix: 'Full Professional Dossier',
   lastUpdated: 'Last updated',
+  /** How a label (job title, expertise domain) reads inside a sentence: as is in English and German. */
+  labelInProse: (label: string) => label,
   intro: (name: string, title: string, org: string, location: string, domains: string) =>
     `${name} is ${title} at ${org}, based in ${location}. Expertise includes ${domains}.`,
   generatedNote: (date: string) => `This summary is generated from the canonical portfolio corpus and was last updated ${date}.`,

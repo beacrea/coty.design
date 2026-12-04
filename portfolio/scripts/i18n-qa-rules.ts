@@ -41,7 +41,7 @@ export const WRONG_ADDRESS: Record<Lang, RegExp> = {
 };
 
 /** Must appear verbatim in a translation whenever the English has them. */
-export const PROTECTED_NAMES = ['Coty Beasley', 'Underline', 'Neighborly', 'IBM Watson', 'Edge Up Sports', 'Kansas City', 'Silicon Prairie News', 'CandyCam', 'GitHub', 'LinkedIn'];
+export { PROTECTED_NAMES } from '../src/lib/i18n/prose';
 
 /** English words that are not also common words in de/fr/nl/es (unlike was, is, die, these). */
 export const ENGLISH_ONLY = /(?<!\p{L})(the|and|with|that|this|which|their|have|been|would|should|into|than|from|whether)(?!\p{L})/giu;

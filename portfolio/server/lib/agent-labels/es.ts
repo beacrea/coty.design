@@ -1,12 +1,14 @@
 import type { AgentLabels } from './en.js';
+import { labelInProse } from '../../../src/lib/i18n/prose.js';
 
 /** Spanish (neutral international, Latin America and Spain). Transcreated — see content/i18n/TRANSCREATION.md. */
 export const es: AgentLabels = {
   htmlTitleSuffix: 'Dossier profesional',
   fullTitleSuffix: 'Dossier profesional completo',
   lastUpdated: 'Última actualización',
+  labelInProse,
   intro: (name, title, org, location, domains) =>
-    `${name} es ${title} en ${org} y reside en ${location}. Áreas de especialización: ${domains}.`,
+    `${name} trabaja en ${org} como ${title} y reside en ${location}. Áreas de especialización: ${domains}.`,
   generatedNote: (date) => `Este resumen se genera a partir del corpus canónico del portafolio; última actualización: ${date}.`,
   primaryResources: 'Recursos principales',
   resPortfolio: 'Portafolio',

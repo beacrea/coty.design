@@ -1,10 +1,12 @@
 import type { AgentLabels } from './en.js';
+import { labelInProse } from '../../../src/lib/i18n/prose.js';
 
 /** Dutch. Transcreated — see content/i18n/TRANSCREATION.md. */
 export const nl: AgentLabels = {
   htmlTitleSuffix: 'Professioneel dossier',
   fullTitleSuffix: 'Volledig professioneel dossier',
   lastUpdated: 'Laatst bijgewerkt',
+  labelInProse,
   intro: (name, title, org, location, domains) =>
     `${name} is ${title} bij ${org} en woont in ${location}. Vakgebieden: ${domains}.`,
   generatedNote: (date) => `Deze samenvatting is gegenereerd uit het canonieke portfoliocorpus; stand: ${date}.`,
