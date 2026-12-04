@@ -38,7 +38,7 @@ The English is ambiguous, and each language had to pick a reading. Answer with t
 
 ## C. Added by the de and fr agent-corpus reviews
 
-(See `2026-12-04-de-fr-agent-corpus.md`.) All three blind readers independently flagged A1, A2, A4, A6, A7, and A8, so those are confirmed across languages.
+(See `2026-12-04-de-fr-agent-corpus.md`.) The blind readers raised section A items on their own, without seeing the English: A1 (de, nl; fr flagged the same line as boastful), A2 (de, fr, nl), A3 (fr), A4 (fr, nl), A6 (de, fr), A7 (de, fr), A8 (de, fr).
 
 | ID | Key | Question | Current state | Resolution |
 |---|---|---|---|---|
