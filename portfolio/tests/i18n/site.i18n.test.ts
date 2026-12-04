@@ -42,11 +42,16 @@ function alternates(html: string): Map<string, string> {
   for (const tag of html.match(/<link rel="alternate" hreflang="[^"]*"[^>]*>/g) ?? []) out.set(attr(tag, 'hreflang')!, attr(tag, 'href')!);
   return out;
 }
+/** Escapes every regex metacharacter, backslash included. */
+function escapeRegExp(s: string): string {
+  return s.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&');
+}
+
 function visibleText(html: string): string {
   return html
-    .replace(/<script[\s\S]*?<\/script>/g, ' ')
-    .replace(/<style[\s\S]*?<\/style>/g, ' ')
-    .replace(/<head>[\s\S]*?<\/head>/, ' ')
+    .replace(/<script\b[\s\S]*?<\/script\s*>/gi, ' ')
+    .replace(/<style\b[\s\S]*?<\/style\s*>/gi, ' ')
+    .replace(/<head\b[\s\S]*?<\/head\s*>/i, ' ')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&[a-z]+;/g, ' ');
 }
@@ -90,7 +95,7 @@ for (const locale of LOCALES) {
 
       // --- alternates (hreflang) ----------------------------------------
       test(`${label}: canonical points to its own locale URL`, () => {
-        assert.match(html, new RegExp(`<link rel="canonical" href="${BASE}${urlPath.replace(/[/.]/g, '\\$&')}"`));
+        assert.match(html, new RegExp(`<link rel="canonical" href="${BASE}${escapeRegExp(urlPath)}"`));
       });
 
       test(`${label}: hreflang cluster lists every locale plus x-default`, () => {
@@ -114,7 +119,7 @@ for (const locale of LOCALES) {
 
       test(`${label}: llms.txt link points to this locale's document`, () => {
         const expected = localizedAsset('llms.txt', locale);
-        assert.match(html, new RegExp(`rel="describedby" type="text/markdown" href="${expected.replace(/[/.]/g, '\\$&')}"`));
+        assert.match(html, new RegExp(`rel="describedby" type="text/markdown" href="${escapeRegExp(expected)}"`));
       });
 
       // --- localization integrity (real text) ---------------------------

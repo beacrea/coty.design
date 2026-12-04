@@ -119,7 +119,7 @@ describe('outputs', () => {
   test('no built doctrine page shows a literal asterisk in its body text', () => {
     const walk = (d: string): string[] => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
       e.isDirectory() ? walk(path.join(d, e.name)) : e.name === 'index.html' && d.includes('doctrine') ? [path.join(d, e.name)] : []);
-    const visible = (html: string) => html.replace(/<head>[\s\S]*?<\/head>|<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ');
+    const visible = (html: string) => html.replace(/<head\b[\s\S]*?<\/head\s*>|<script\b[\s\S]*?<\/script\s*>|<style\b[\s\S]*?<\/style\s*>/gi, ' ').replace(/<[^>]+>/g, ' ');
     assert.deepEqual(walk(DIST).filter((f) => visible(fs.readFileSync(f, 'utf-8')).includes('*')).map((f) => path.relative(DIST, f)), []);
   });
   test('no built HTML file contains raw span markup', () => {

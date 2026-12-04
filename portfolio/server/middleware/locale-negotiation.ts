@@ -10,6 +10,8 @@ import { LOCALIZED_PAGE_PATH, parseLocalePath, preferenceRedirect, readLocaleCoo
  *    on the dossier instead, see index.ts);
  *  - 302 + `Vary` so caches never pin one visitor's language on another.
  */
+const SAME_ORIGIN = 'http://same-origin.invalid';
+
 export function localeRedirectMiddleware(req: Request, res: Response, next: NextFunction) {
   if (req.method !== 'GET' && req.method !== 'HEAD') return next();
   if (!LOCALIZED_PAGE_PATH.test(parseLocalePath(req.path).path)) return next(); // assets stay cache-friendly: no Vary
@@ -24,6 +26,10 @@ export function localeRedirectMiddleware(req: Request, res: Response, next: Next
     acceptLanguage: req.headers['accept-language'],
   });
   if (!target) return next();
+  // preferenceRedirect only yields /<locale>/<known page>; re-check here so the
+  // redirect can never leave this origin, whatever a future edit does upstream.
+  const url = new URL(target, SAME_ORIGIN);
+  if (url.origin !== SAME_ORIGIN || !url.pathname.startsWith('/')) return next();
   res.setHeader('Cache-Control', 'private, no-store');
-  res.redirect(302, target);
+  res.redirect(302, url.pathname + url.search);
 }

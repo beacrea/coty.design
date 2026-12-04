@@ -106,7 +106,7 @@ function renderedText(locale: (typeof LOCALES)[number]): string {
     return /\.(html|jsonld)$/.test(e.name) ? [p] : [];
   });
   const files = walk(dir).map((f) => fs.readFileSync(f, 'utf-8')
-    .replace(/<head>[\s\S]*?<\/head>|<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ')
+    .replace(/<head\b[\s\S]*?<\/head\s*>|<script\b[\s\S]*?<\/script\s*>|<style\b[\s\S]*?<\/style\s*>/gi, ' ')
     .replace(/<[^>]+>/g, ' '));
   return flatten(getMessages(locale)) + files.join(' ');
 }
