@@ -807,6 +807,18 @@
       "h": "242c01f8ca",
       "t": "Ontwierp de volledige bedieningsinterface van een CPAP-apparaat voor ziekenhuizen, met alle toestanden, diagnosefuncties en weergaven, op basis van het systeemgedrag en de specificaties van de hardware-engineers. Bouwde later met SORA (later Redivus Health) een app voor artsen, verpleegkundigen en ambulancepersoneel bij reanimaties ([code blue]{lang=en}) en sepsis, tijdens de behandeling: een expertsysteem dat aangeeft welke medicatie in welke dosering toe te dienen, met realtime ECG-integratie en ontworpen met veel aandacht voor cognitieve belasting en nauwkeurigheid."
     },
+    "expertiseDomains[11].domain": {
+      "h": "c8e606bda0",
+      "t": "Smart home en IoT"
+    },
+    "expertiseDomains[11].evidence": {
+      "h": "e373929af6",
+      "t": "Concept van een platform voor slimme appartementen, gemaakt voor een vastgoedbeheerder; persoonlijke projecten met Home Assistant en sensoren"
+    },
+    "expertiseDomains[11].depth": {
+      "h": "b23681c40d",
+      "t": "Ontwierp voor een vastgoedbeheerder het concept van een platform voor slimme appartementen: geïntegreerde bediening van de toegang tot gebouw en woning, klimaatbeheersing (HVAC) en verlichting, plus een digitale marktplaats om internet bij een lokale aanbieder te kiezen en één portaal voor alle rekeningen, inclusief de huur. Bouwde sindsdien veel eigen IoT-projecten: verlichting, klimaatbeheersing, sloten, bodem- en temperatuursensoren, irrigatie, geregistreerde hyperlokale weerstations en uitgebreide ontwikkeling in Home Assistant."
+    },
     "differentiators.coreCapability": {
       "h": "b7041ca4ea",
       "t": "Semantische regie: canonieke regels, schema’s, contracten en interfacespecificaties vastleggen, zodat complexe producten met veel betrokken partijen niet uiteenvallen in tegenstrijdigheden."

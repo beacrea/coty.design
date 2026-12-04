@@ -807,6 +807,18 @@
       "h": "242c01f8ca",
       "t": "Gestaltete die vollständige Bedienoberfläche eines CPAP-Geräts für Krankenhäuser mit allen Zuständen, Diagnosefunktionen und Anzeigen, abgeleitet aus dem Systemverhalten und den Spezifikationen der Hardware-Ingenieure. Entwickelte später mit SORA (später in Redivus Health umbenannt) eine App, die Ärzteschaft, Pflege und Rettungsdienst bei Reanimationen ([code blue]{lang=en}) und Sepsis direkt bei der Behandlung unterstützt: ein Expertensystem, das angibt, welche Medikamente in welcher Dosis zu verabreichen sind, EKG-Werte in Echtzeit einbezieht und mit besonderer Sorgfalt im Hinblick auf kognitive Belastung und Genauigkeit gestaltet ist."
     },
+    "expertiseDomains[11].domain": {
+      "h": "c8e606bda0",
+      "t": "Smart Home und IoT"
+    },
+    "expertiseDomains[11].evidence": {
+      "h": "e373929af6",
+      "t": "Konzept einer Plattform für vernetztes Wohnen für eine Hausverwaltung; private Home-Assistant- und Sensorprojekte"
+    },
+    "expertiseDomains[11].depth": {
+      "h": "b23681c40d",
+      "t": "Entwarf für eine Hausverwaltung das Konzept einer Plattform für vernetztes Wohnen: integrierte Steuerung von Gebäude- und Wohnungszugang, Heizung, Lüftung und Klima sowie Beleuchtung, dazu ein digitaler Marktplatz, um den Internetanschluss bei einem lokalen Anbieter zu wählen, und ein gemeinsames Abrechnungsportal, das auch die Miete umfasste. Hat seither zahlreiche eigene IoT-Projekte umgesetzt: Beleuchtung, Heizung und Klima, Türschlösser, Boden- und Temperatursensoren, Bewässerung, registrierte hyperlokale Wetterstationen und umfangreiche Entwicklung für Home Assistant."
+    },
     "differentiators.coreCapability": {
       "h": "b7041ca4ea",
       "t": "Semantische Steuerung: kanonische Regeln, Schemas, Verträge und Schnittstellenspezifikationen festlegen, damit komplexe Produkte mit vielen Beteiligten nicht in Widersprüche zerfallen."

@@ -451,6 +451,11 @@
       "domain": "Medical Devices & Clinical Decision Support",
       "evidence": "Hospital CPAP machine operator interface; SORA (later Redivus Health) point-of-care app",
       "depth": "Created the complete operator interface for a hospital CPAP machine, covering every state, diagnostic, and readout, built from the system behaviors and specifications defined by the hardware engineers. Later, with SORA (later rebranded Redivus Health), created an app used by doctors, nurses, and paramedics for code blue and sepsis support at the moment of care: an expert system guiding which drugs to administer and in what doses, reflecting EKG readings in real time, and designed with close attention to cognitive load and accuracy."
+    },
+    {
+      "domain": "Smart Home & IoT",
+      "evidence": "Connected-apartment platform concept for a property management company; personal Home Assistant and sensor projects",
+      "depth": "Designed a connected-apartment platform concept for a property management company: integrated control of building and unit access, HVAC, and lighting, plus a digital marketplace for choosing internet service from a local provider and a consolidated billing portal that included rent. Has since built many personal IoT projects spanning lighting, HVAC, locks, soil and temperature sensors, irrigation, registered hyperlocal weather stations, and extensive Home Assistant development."
     }
   ],
 

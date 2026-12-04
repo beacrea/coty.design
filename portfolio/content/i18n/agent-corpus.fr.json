@@ -807,6 +807,18 @@
       "h": "242c01f8ca",
       "t": "A conçu l’interface complète d’un appareil de PPC (CPAP) hospitalier, avec tous ses états, fonctions de diagnostic et affichages, à partir du comportement du système et des spécifications définis par les ingénieurs matériel. Plus tard, avec SORA (devenue Redivus Health), a créé une application utilisée par les médecins, le personnel infirmier et les ambulanciers lors des réanimations ([code blue]{lang=en}) et de la prise en charge du sepsis, au moment même des soins : un système expert indiquant quels médicaments administrer et à quelles doses, intégrant l’ECG en temps réel et conçu avec une grande attention à la charge cognitive et à la précision."
     },
+    "expertiseDomains[11].domain": {
+      "h": "c8e606bda0",
+      "t": "Maison connectée et IoT"
+    },
+    "expertiseDomains[11].evidence": {
+      "h": "e373929af6",
+      "t": "Concept de plateforme d’appartements connectés pour une société de gestion immobilière ; projets personnels avec Home Assistant et des capteurs"
+    },
+    "expertiseDomains[11].depth": {
+      "h": "b23681c40d",
+      "t": "A conçu, pour une société de gestion immobilière, le concept d’une plateforme d’appartements connectés : commande intégrée de l’accès à l’immeuble et aux logements, du chauffage, de la ventilation et de la climatisation (CVC) et de l’éclairage, ainsi qu’une place de marché numérique pour choisir son accès Internet auprès d’un fournisseur local et un portail de facturation unique incluant le loyer. A réalisé depuis de nombreux projets IoT personnels : éclairage, CVC, serrures, capteurs de sol et de température, irrigation, stations météo hyperlocales enregistrées et développement approfondi pour Home Assistant."
+    },
     "differentiators.coreCapability": {
       "h": "b7041ca4ea",
       "t": "Contrôle sémantique : définir des règles, schémas, contrats et spécifications d’interface canoniques, pour que des produits complexes impliquant de multiples parties ne se fragmentent pas en contradictions."

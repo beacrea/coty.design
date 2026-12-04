@@ -12,11 +12,8 @@ Until an item is resolved, the translations keep the current English meaning. Wh
 
 ## A. English source issues
 
-Found by the reviews and not edited, because changing the English re-triggers transcreation in every language.
+All resolved; see *Resolved*. Still pending outside this register: the homepage intro wording for the Director of Innovation role.
 
-| ID | Key | Severity | Issue | Suggested direction | Resolution |
-|---|---|---|---|---|---|
-| A7 | `differentiators.bridgesVerticals[2]` (and the homepage's *Domain Experience*: "Medical platforms and connected devices") | minor | **Medical: now evidenced** (see Resolved, A7a). **Smart home:** still nothing in the corpus supports it. | Name the smart-home work, or replace "smart home + medical devices" with a supported pair (e.g. "expert systems + emergency care"). Optional: dates or employers for the CPAP and SORA work, to add them to the timeline. | |
 
 ## B. Meaning questions
 
@@ -34,6 +31,7 @@ All resolved; see *Resolved*.
 
 | ID | Decision | Date |
 |---|---|---|
+| A7b | Smart home is evidenced: a connected-apartment platform **concept** for a property management company (building and unit access, HVAC, lighting, a marketplace for local internet service, consolidated billing with rent), and many personal IoT projects (lighting, HVAC, locks, soil and temperature sensors, irrigation, registered hyperlocal weather stations, extensive Home Assistant development). Added as `expertiseDomains[11]` *Smart Home & IoT*; de/fr/nl transcreated and checked blind ("concept" preserved in every language). With A7a, "smart home + medical devices" in `bridgesVerticals[2]` is now supported. | 2026-12-04 |
 | A7a | The author described the medical work: the complete operator interface for a hospital CPAP machine (all states, diagnostics, and readouts, from the hardware engineers' specifications), and, with SORA (later Redivus Health), a point-of-care app for code blue and sepsis support used by doctors, nurses, and paramedics (an expert system for drugs and doses, real-time EKG, designed for cognitive load and accuracy). Added as `expertiseDomains[10]` *Medical Devices & Clinical Decision Support*; de/fr/nl transcreated (code blue glossed as resuscitation; fr PPC (CPAP); nl *medische hulpmiddelen*, the MDR term) and checked blind. | 2026-12-04 |
 | A8 | The author held a combined head-of-product and product-design role in Underline's early days and used the titles fluidly. Converged on **Head of Product**, which matches the title history. `articles[5].bylineContext` now says he wrote it as Co-Founder and Head of Product, a role then also covering product design, and keeps the literal byline ("Head of Design") in parentheses. de/fr/nl updated. | 2026-12-04 |
 | D1 | **Role change (author, 2026-12-04):** he no longer leads product. He was Head of Product / Co-Founder (Nov 2019–Apr 2025); his title since April 2025 is **Director of Innovation**, a skunkworks role spanning product strategy, AI R&D, product design, and design engineering for new technologies, products, and services the network's architecture enables. The title is retroactive: it replaces "Head of Product Design & Innovation", which no longer appears anywhere. English updated in the bio, title history, current scope ("Leading cross-functional product teams" removed), expertise, production-ownership role, and 5 press notes (2021–2022 coverage now says "Head of Product at the time"). de/fr/nl re-transcreated (12 entries each) and checked blind. The homepage intro is pending the author's wording. | 2026-12-04 |
