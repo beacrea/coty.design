@@ -1,6 +1,6 @@
 ---
 name: transcreation-qa
-description: Semantic QA for the portfolio's transcreated content (de, fr, nl, derived de-CH). Use after any change to English copy or content, after a transcreation pass, before adding a language, or when asked to check whether translations read as intended (meaning drift, claim strength, clarity, tone, idioms, cultural or symbol issues). Runs the mechanical gate, then a blind back-translation review per portfolio/content/i18n/QA-REVIEW.md, and fixes findings through the overlays.
+description: Semantic QA for the portfolio's transcreated content (de, es, fr, nl, derived de-CH). Use after any change to English copy or content, after a transcreation pass, before adding a language, or when asked to check whether translations read as intended (meaning drift, claim strength, clarity, tone, idioms, cultural or symbol issues). Runs the mechanical gate, then a blind back-translation review per portfolio/content/i18n/QA-REVIEW.md, and fixes findings through the overlays.
 ---
 
 # Transcreation QA
@@ -15,11 +15,11 @@ In `portfolio/`:
 npm run i18n:check && npm run build && npm test
 ```
 
-Fix failures before the semantic review. Mechanical failures name the rule; most fixes go into `content/i18n/*.{de,fr,nl}.json` (the `t` values).
+Fix failures before the semantic review. Mechanical failures name the rule; most fixes go into `content/i18n/*.{de,es,fr,nl}.json` (the `t` values).
 
 ## 2. Packet
 
-Per authored locale (de, fr, nl; never de-CH, which is derived):
+Per authored locale (de, es, fr, nl; never de-CH, which is derived):
 
 ```bash
 npm run i18n -- review <locale> --since <base-ref> /tmp/review-<locale>.md   # changed entries

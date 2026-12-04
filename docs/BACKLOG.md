@@ -57,7 +57,7 @@ Auto-generate visual documentation from DTCG token files showing color swatches,
 
 **Priority:** P2
 **Scope:** `/portfolio`
-**Status:** Accepted (todo)
+**Status:** Done 2026-12-04 (PR #86). Quotes “…”, attached em-dash asides, RAE/ASALE numbers with a no-break space, *usted*, Latin American form where neutral Spanish splits (*costo*). Review: `portfolio/content/i18n/reviews/2026-12-04-es.md`.
 **Added:** 2026-12-04
 
 **Description:**

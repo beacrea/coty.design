@@ -82,6 +82,8 @@ The audiences are Switzerland first, then Germany, Austria, and Central Europe b
   - Address the reader with *usted* or impersonal constructions. Never *tú*, *vosotros*, or *vos*. The homepage speaks in the first person.
   - Avoid words marked for one region. Prefer *equipo* and *dispositivo* (not *ordenador* or *computadora*), *teléfono móvil* (not *móvil* or *celular* alone), and *correo electrónico* and *aplicación*.
   - Keep English tech terms only where Spanish-speaking practitioners really use them: *workflow* → *flujo de trabajo*, *design system* → *sistema de diseño*, *prompt* stays *prompt*, *harness* stays *harness*.
+  - Where neutral Spanish has no single form, take the Latin American one and use it everywhere: *costo* (not *coste*), *portafolio*. Pick one term per concept: *nivel inicial* for entry-level (not also *nivel de entrada*).
+  - Logical OR in rules is *o bien*, in lower case: Spanish doesn't capitalize it mid-sentence or open a sentence with a bare *O*.
   - Gloss US concepts as for the other languages: municipal bonds → *bonos municipales (deuda de gobiernos locales de EE. UU.)*; fantasy football → *fantasy football (ligas de fútbol americano de fantasía)*; Manhattan (Kansas, EE. UU.).
 - **Dutch (`nl`)** for Amsterdam and the Netherlands, also readable in Flanders. Direct and understated (*doe maar normaal*): plain statements, short sentences, no bragging. The reader is addressed as *je*.
   Readers are fluent in English, so English tech terms practitioners use stay English. Write *designsystem* as one word.
@@ -141,7 +143,7 @@ In `agent-labels.ts`, put a colon after a label with `${L.colon}`, never a liter
 | evidence | Evidenz, Belege | preuves | bewijs | evidencia |
 | Tier A–D | Stufe A–D | niveau A–D | niveau A–D | nivel A–D |
 | evaluation criteria | Bewertungskriterien | critères d’évaluation | evaluatiecriteria | criterios de evaluación |
-| Proposed / Active / Emerging / Supported / Strongly supported / Contentious / Refuted (for now) / Retired | Vorgeschlagen / Aktiv / Aufkommend / Gestützt / Stark gestützt / Umstritten / Vorerst widerlegt / Zurückgezogen | Proposée / Active / Émergente / Étayée / Fortement étayée / Controversée / Réfutée (pour l’instant) / Retirée | Voorgesteld / Actief / Opkomend / Ondersteund / Sterk ondersteund / Omstreden / Voorlopig weerlegd / Ingetrokken | Propuesta / Activa / Emergente / Respaldada / Fuertemente respaldada / Controvertida / Refutada (por ahora) / Retirada |
+| Proposed / Active / Emerging / Supported / Strongly supported / Contentious / Refuted (for now) / Retired | Vorgeschlagen / Aktiv / Aufkommend / Gestützt / Stark gestützt / Umstritten / Vorerst widerlegt / Zurückgezogen | Proposée / Active / Émergente / Étayée / Fortement étayée / Controversée / Réfutée (pour l’instant) / Retirée | Voorgesteld / Actief / Opkomend / Ondersteund / Sterk ondersteund / Omstreden / Voorlopig weerlegd / Ingetrokken | Propuesta / Activa / Emergente / Respaldada / Sólidamente respaldada / Controvertida / Refutada (por ahora) / Retirada |
 | Early validation | Frühe Validierung | Validation précoce | Vroege validatie | Validación temprana |
 | harness (agent harness) | Harness (kept in English) | harnais | harness | harness (kept in English) |
 | Ontological Orchestration | Ontologische Orchestrierung | orchestration ontologique | ontologische orkestratie | orquestación ontológica |

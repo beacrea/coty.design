@@ -83,6 +83,14 @@ Severity:
   - Sentence-case headings.
   - Directness without curtness.
   - Don't over-translate the English tech terms Amsterdam teams actually use.
+- **es**
+  - *billón* = 10¹² (billion = *mil millones*).
+  - *actualmente* = currently; *eventualmente* = possibly; *realizar* = carry out, not understand.
+  - *usted* or impersonal; never *tú*, *vosotros*, *vos*.
+  - One regional form per concept, Latin American where they split (*costo*, not *coste*), and one term per concept across batches (*nivel inicial*).
+  - Every ? and ! has its opener ¿ ¡; asides are *—así—*.
+  - A capitalized logical *O* mid-sentence is an English convention: use *o bien*.
+  - Lowercase month names; sentence-case headings.
 
 ## Findings format
 

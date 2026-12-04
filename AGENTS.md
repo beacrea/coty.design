@@ -5,18 +5,18 @@ Legacy context remains in `replit.md` (root and per-app) until the migration com
 
 ## Multilingual site: transcreation is part of every content change
 
-The portfolio (`portfolio/`) ships in **English (source), German (`/de`), Swiss German (`/de-ch`, derived automatically from German), French (`/fr`), and Dutch (`/nl`)**: the UI, the doctrine pages, `llms.txt`, `llms-full.txt`, the agent dossier, and meta/structured data.
+The portfolio (`portfolio/`) ships in **English (source), German (`/de`), Swiss German (`/de-ch`, derived automatically from German), French (`/fr`), Dutch (`/nl`), and Spanish (`/es`)**: the UI, the doctrine pages, `llms.txt`, `llms-full.txt`, the agent dossier, and meta/structured data.
 
-**Any change to English copy or content must update every authored language (German, French, Dutch) in the same change.**
-They are *transcreated*: rewritten for each audience (DACH, Romandie/France/Belgium, Amsterdam/Netherlands) in a sober register, with US-specific concepts glossed. They are not literal translations. Swiss German is derived; never edit it directly.
+**Any change to English copy or content must update every authored language (German, French, Dutch, Spanish) in the same change.**
+They are *transcreated*: rewritten for each audience (DACH; France, Romandie, Belgium and Québec; the Netherlands and Flanders; Latin America, US Hispanics and Spain) in a sober register, with US-specific concepts glossed. They are not literal translations. Swiss German is derived; never edit it directly.
 
 The full brief, glossary, typography rules, and workflow are in [`portfolio/content/i18n/TRANSCREATION.md`](portfolio/content/i18n/TRANSCREATION.md). Follow it.
 
 Where the English lives, and where each DE/FR counterpart goes:
 
-- UI and homepage copy: `portfolio/src/lib/i18n/catalogs/{en,de,fr,nl}.ts` (one file per language; key parity is tested)
-- Agent-document labels (llms*.txt, dossier): `portfolio/server/lib/agent-labels/{en,de,fr,nl}.ts`
-- Corpus (`portfolio/content/agent-corpus.json`) and doctrine (`portfolio/public/doctrine.jsonld`): hash-pinned overlays in `portfolio/content/i18n/*.{de,fr,nl}.json`, maintained with `npm run i18n -- extract|apply` (run in `portfolio/`)
+- UI and homepage copy: `portfolio/src/lib/i18n/catalogs/{en,de,es,fr,nl}.ts` (one file per language; key parity is tested)
+- Agent-document labels (llms*.txt, dossier): `portfolio/server/lib/agent-labels/{en,de,es,fr,nl}.ts`
+- Corpus (`portfolio/content/agent-corpus.json`) and doctrine (`portfolio/public/doctrine.jsonld`): hash-pinned overlays in `portfolio/content/i18n/*.{de,es,fr,nl}.json`, maintained with `npm run i18n -- extract|apply` (run in `portfolio/`)
 - Typography rules per locale: `portfolio/src/lib/i18n/typography.ts` (enforced by tests)
 - Adding a language or regional variant: follow [`portfolio/content/i18n/ADDING-A-LANGUAGE.md`](portfolio/content/i18n/ADDING-A-LANGUAGE.md)
 
@@ -26,6 +26,7 @@ Done means all of these pass in `portfolio/`:
 npm run i18n:check        # 0 missing, 0 stale
 npm run validate-corpus   # includes per-locale sync checks
 npm run build             # vite build + static prerender of every locale
+npm run i18n:w3c          # W3C i18n checker emulation on dist/ (charset, lang, hreflang)
 npm test                  # SEO, locale negotiation, and the i18n suite (tests/i18n, needs a build): typography, glyph coverage, hreflang, …
 ```
 

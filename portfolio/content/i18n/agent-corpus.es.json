@@ -5,7 +5,7 @@
   "entries": {
     "canonicalBio": {
       "h": "e290b2013f",
-      "t": "Coty Beasley es arquitecto de producto, tecnólogo y cofundador de Underline, donde ocupa el cargo de Director of Innovation, un rol de tipo skunkworks (trabajo de innovación en gran medida autónomo, al margen de la operación diaria) que abarca la estrategia de producto, la investigación y el desarrollo en IA, el diseño de producto y la ingeniería de diseño. Reside en Manhattan (Kansas, EE. UU.) y su trayectoria combina tecnología creativa, liderazgo de producto en tecnología cívica (civic tech) e innovación en infraestructura: desarrolló productos de IA con IBM Watson en 2015, dirigió el área de producto de Underline durante más de cinco años y hoy lidera la innovación en la primera red de fibra óptica de acceso abierto con financiación privada de Estados Unidos, es decir, nuevas tecnologías, productos y servicios que la arquitectura de los sistemas y de la plataforma de esa red hace posibles. El hilo conductor de su trabajo es el compromiso de democratizar el acceso a sistemas críticos y de lograr que la tecnología resulte realmente útil para las comunidades."
+      "t": "Coty Beasley es arquitecto de producto, tecnólogo y cofundador de Underline, donde ocupa el cargo de Director of Innovation, un rol de tipo skunkworks (trabajo de innovación en gran medida autónomo, al margen de la operación diaria) que abarca la estrategia de producto, la investigación y el desarrollo en IA, el diseño de producto y la ingeniería de diseño. Reside en Manhattan (Kansas, EE. UU.) y su trayectoria combina tecnología creativa, liderazgo de producto en tecnología cívica (civic tech) e innovación en infraestructura: desarrolló productos de IA con IBM Watson en 2015, dirigió el área de producto de Underline durante más de cinco años y hoy lidera la innovación en la primera red de fibra óptica de acceso abierto de Estados Unidos con financiación privada: nuevas tecnologías, productos y servicios que hace posibles la arquitectura de los sistemas y de la plataforma de la red. El hilo conductor de su trabajo es el compromiso de democratizar el acceso a sistemas críticos y de lograr que la tecnología resulte realmente útil para las comunidades."
     },
     "identity.birthPlace": {
       "h": "ac71678b75",
@@ -233,7 +233,7 @@
     },
     "careerTimeline[4].achievements[0]": {
       "h": "7784ef72ea",
-      "t": "Dirigió el diseño de interfaz, las funcionalidades del producto, la marca y el marketing de un equipo de seis personas; la aplicación web adaptable ofrecía tarjetas de análisis generadas automáticamente y una única recomendación, el “[Edge Score]{lang=en}”"
+      "t": "En un equipo de seis personas, dirigió el diseño de interfaz, las funcionalidades del producto, la marca y el marketing; la aplicación web adaptable ofrecía tarjetas de análisis generadas automáticamente y una única recomendación, el “[Edge Score]{lang=en}”"
     },
     "careerTimeline[4].achievements[1]": {
       "h": "7267a8aba8",
@@ -297,7 +297,7 @@
     },
     "careerTimeline[6].outcome": {
       "h": "786d7716d0",
-      "t": "Beasley se incorporó a Neighborly en marzo de 2017, poco después de ese hito en las finanzas cívicas. Sus rápidos ascensos en una fintech respaldada por capital riesgo y con la escala de Silicon Valley constituyen una experiencia acreditada relevante en liderazgo de producto."
+      "t": "Beasley se incorporó a Neighborly en marzo de 2017, poco después de ese hito en las finanzas cívicas. Sus rápidos ascensos en una fintech respaldada por capital riesgo y con la escala de Silicon Valley constituyen una trayectoria sólida en liderazgo de producto."
     },
     "careerTimeline[7].period": {
       "h": "cd91f02724",
@@ -325,7 +325,7 @@
     },
     "careerTimeline[7].description": {
       "h": "eb96def564",
-      "t": "Underline es una plataforma de infraestructura comunitaria inteligente: diseña, financia, construye y opera redes de fibra óptica de acceso abierto en las que varios proveedores de internet (ISP) comparten una misma infraestructura física, lo que ofrece a los consumidores una elección real de proveedor de banda ancha. Este modelo es habitual en Europa, pero en el momento de su fundación le dio a Underline una posición pionera real en el mercado estadounidense."
+      "t": "Underline es una plataforma de infraestructura comunitaria inteligente: diseña, financia, construye y opera redes de fibra óptica de acceso abierto en las que varios proveedores de internet (ISP) comparten una misma infraestructura física, lo que ofrece a los consumidores una elección real de proveedor de banda ancha. Este modelo es habitual en Europa, pero en el momento de su fundación le dio a Underline una auténtica ventaja de pionero en el mercado estadounidense."
     },
     "careerTimeline[7].currentScope[0]": {
       "h": "7ba10dda89",
@@ -361,7 +361,7 @@
     },
     "careerTimeline[7].milestones[2].event": {
       "h": "ad355efb1b",
-      "t": "Anuncio de la puesta en servicio en Colorado Springs; obtención de una inversión estratégica de Ares Management, gestora global de activos alternativos con 4.3 mil millones de dólares en activos de infraestructura bajo gestión. Underline fue la primera inversión de Ares en infraestructura digital"
+      "t": "Anuncio de la puesta en servicio en Colorado Springs; obtención de una inversión estratégica de Ares Management, gestora global de activos alternativos con 4300 millones de dólares en activos de infraestructura bajo gestión. Underline fue la primera inversión de Ares en infraestructura digital"
     },
     "careerTimeline[7].milestones[3].date": {
       "h": "75dc8dff96",
@@ -553,7 +553,7 @@
     },
     "designSystemsExperience.productionOwnership.architecture[3]": {
       "h": "89ca3e54d7",
-      "t": "Gestionó rupturas limpias y deliberadas, entre ellas la ampliación de cuatro a ocho niveles de intensidad semántica, la eliminación de un rol inverso, la consolidación de 30 tokens de texto en cinco y una amplia migración de la paleta del tema oscuro."
+      "t": "Gestionó cambios incompatibles deliberados y ordenados, entre ellas la ampliación de cuatro a ocho niveles de intensidad semántica, la eliminación de un rol inverso, la consolidación de 30 tokens de texto en cinco y una amplia migración de la paleta del tema oscuro."
     },
     "designSystemsExperience.productionOwnership.accessibility[0]": {
       "h": "e5b55df52e",
@@ -577,7 +577,7 @@
     },
     "designSystemsExperience.productionOwnership.governanceAndRelease[1]": {
       "h": "56ef4509bf",
-      "t": "Separó la gobernanza del repositorio de la gobernanza del sistema de diseño mediante una prueba de delimitación documentada."
+      "t": "Separó la gobernanza del repositorio de la gobernanza del sistema de diseño mediante un criterio de delimitación documentado."
     },
     "designSystemsExperience.productionOwnership.governanceAndRelease[2]": {
       "h": "f19238973c",
@@ -621,7 +621,7 @@
     },
     "designSystemsExperience.evidenceArtifacts[0].summary": {
       "h": "9b008481f4",
-      "t": "La capa de historia en producción: casi cuatro años de responsabilidad integral, que abarca la arquitectura semántica, la gobernanza, la accesibilidad, las versiones, las migraciones, la distribución, la integración con Figma y las operaciones legibles para agentes."
+      "t": "La capa que documenta el historial en producción: casi cuatro años de responsabilidad integral, que abarca la arquitectura semántica, la gobernanza, la accesibilidad, las versiones, las migraciones, la distribución, la integración con Figma y las operaciones legibles para agentes."
     },
     "designSystemsExperience.evidenceArtifacts[1].kind": {
       "h": "433b88ffe5",
@@ -641,7 +641,7 @@
     },
     "designSystemsExperience.evidenceArtifacts[2].status": {
       "h": "76a2012282",
-      "t": "Los paquetes de especificación, analizador sintáctico y registro se publicaron en la versión 0.1.0 en la instantánea de septiembre de 2026 facilitada; el resolutor, las funciones integradas, la CLI, los adaptadores y las integraciones con el ecosistema seguían en la hoja de ruta."
+      "t": "Los paquetes de especificación, analizador sintáctico y registro se publicaron en la versión 0.1.0 en la instantánea facilitada de septiembre de 2026; el resolutor, las funciones integradas, la CLI, los adaptadores y las integraciones con el ecosistema seguían en la hoja de ruta."
     },
     "designSystemsExperience.evidenceArtifacts[2].summary": {
       "h": "6add2324b9",
@@ -821,7 +821,7 @@
     },
     "expertiseDomains[10].depth": {
       "h": "74f250e208",
-      "t": "En 2011, junto con RBC Corp, creó la interfaz de operador completa de Kona, un respirador hospitalario, con todos sus estados, diagnósticos y lecturas, a partir de los comportamientos del sistema y las especificaciones definidos por los ingenieros de hardware. En 2016, como Principal Designer contratado y único diseñador de SORA (más tarde Redivus Health), diseñó su primera aplicación móvil durante un MVP de seis meses: árboles de decisión basados en preguntas que guían a médicos, personal de enfermería y paramédicos en casos de sepsis, accidente cerebrovascular y reanimación ([code blue]{lang=en}) según la práctica clínica establecida, además de temporizadores de medicación, integración del ECG, documentación de eventos y colaboración en equipo. La aplicación se probó en laboratorios de simulación y se diseñó para ser legible a pleno sol. El MVP lanzado se centró en el accidente cerebrovascular y la sepsis, y se utilizó en el marco de una colaboración con un hospital local."
+      "t": "En 2011, en colaboración con RBC Corp, creó la interfaz de operador completa de Kona, un respirador hospitalario, con todos sus estados, diagnósticos y lecturas, a partir de los comportamientos del sistema y las especificaciones definidos por los ingenieros de hardware. En 2016, como Principal Designer contratado y único diseñador de SORA (más tarde Redivus Health), diseñó su primera aplicación móvil durante un MVP de seis meses: árboles de decisión basados en preguntas que guían a médicos, personal de enfermería y paramédicos en casos de sepsis, accidente cerebrovascular y reanimación ([code blue]{lang=en}) según la práctica clínica establecida, además de temporizadores de medicación, integración del ECG, documentación de eventos y colaboración en equipo. La aplicación se probó en laboratorios de simulación y se diseñó para ser legible a pleno sol. El MVP lanzado se centró en el accidente cerebrovascular y la sepsis, y se utilizó en el marco de una colaboración con un hospital local."
     },
     "expertiseDomains[11].domain": {
       "h": "c8e606bda0",
@@ -833,7 +833,7 @@
     },
     "expertiseDomains[11].depth": {
       "h": "d0e4ab6678",
-      "t": "Empezó con el control integrado de hardware en MIS Technologies, una empresa audiovisual, donde desarrolló interfaces de control para relés, persianas y proyectores. Más adelante diseñó un concepto de plataforma para apartamentos conectados destinado a una empresa de administración de inmuebles: control integrado del acceso al edificio y a cada unidad, de la climatización (HVAC) y de la iluminación, junto con un mercado digital para elegir el servicio de internet de un proveedor local y un portal de facturación unificado que incluía el alquiler. La empresa lo incorporó en parte por su experiencia en diseño y su conocimiento de dispositivos y sistemas conectados. Desde entonces ha realizado numerosos proyectos personales de IoT que abarcan iluminación, climatización, cerraduras, sensores de humedad del suelo y de temperatura, riego, estaciones meteorológicas hiperlocales registradas en Weather Underground y un amplio desarrollo con Home Assistant."
+      "t": "Empezó con el control integrado de hardware en MIS Technologies, una empresa audiovisual, donde desarrolló interfaces de control para relés, persianas y proyectores. Más adelante diseñó un concepto de plataforma para apartamentos conectados destinado a una empresa de administración de inmuebles: control integrado del acceso al edificio y a cada unidad, de la climatización (HVAC) y de la iluminación, junto con un mercado digital para elegir el servicio de internet de un proveedor local y un portal de facturación unificado que incluía el alquiler. La empresa lo contrató en parte por su experiencia en diseño y su conocimiento de dispositivos y sistemas conectados. Desde entonces ha realizado numerosos proyectos personales de IoT que abarcan iluminación, climatización, cerraduras, sensores de humedad del suelo y de temperatura, riego, estaciones meteorológicas hiperlocales registradas en Weather Underground y un amplio desarrollo con Home Assistant."
     },
     "differentiators.coreCapability": {
       "h": "b7041ca4ea",

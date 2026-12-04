@@ -345,7 +345,7 @@
     },
     "claims[#claim-3].title": {
       "h": "b7fb47e7f2",
-      "t": "La IA castiga el pensamiento vago más rápido que las personas"
+      "t": "La IA castiga el pensamiento vago más rápido de lo que lo hacen las personas"
     },
     "claims[#claim-3].statement": {
       "h": "f5709260df",
@@ -389,7 +389,7 @@
     },
     "claims[#claim-3].observations[0].notes[3]": {
       "h": "50ec722d0f",
-      "t": "Estado revisado y mantenido en Fuertemente respaldada."
+      "t": "Estado revisado y mantenido en Sólidamente respaldada."
     },
     "claims[#claim-3].observations[1].notes[0]": {
       "h": "a393d54591",
@@ -605,7 +605,7 @@
     },
     "claims[#claim-4].evidence[15].summary": {
       "h": "aec7a24f71",
-      "t": "Telemetría de 22 000 desarrolladores: tiempo mediano de revisión multiplicado por 5, incidentes por PR multiplicados por 3, +66.2 % de épicas junto con +861 % de código descartado y reescrito (churn). El volumen de ejecución aumenta mientras la verificación se convierte en la restricción determinante (un 31.3 % más de PR fusionados sin revisión), lo que evidencia un traslado del coste hacia la revisión y una concentración de la autoridad allí donde se define la verificación."
+      "t": "Telemetría de 22 000 desarrolladores: tiempo mediano de revisión multiplicado por 5, incidentes por PR multiplicados por 3, +66.2 % de épicas junto con +861 % de código descartado y reescrito (churn). El volumen de ejecución aumenta mientras la verificación se convierte en la restricción determinante (un 31.3 % más de PR fusionados sin revisión), lo que evidencia un traslado del costo hacia la revisión y una concentración de la autoridad allí donde se define la verificación."
     },
     "claims[#claim-4].evidence[16].summary": {
       "h": "3cb082e494",
@@ -637,7 +637,7 @@
     },
     "claims[#claim-5a].rationale": {
       "h": "c627cbcc3b",
-      "t": "Los equipos pequeños ya premian la amplitud. La IA lo acentúa al reducir drásticamente el coste de las tareas que antes justificaban a especialistas (código repetitivo, interfaces estándar, pruebas rutinarias). El resultado son roles menos numerosos y más amplios, no un estrato intermedio vaciado."
+      "t": "Los equipos pequeños ya premian la amplitud. La IA lo acentúa al reducir drásticamente el costo de las tareas que antes justificaban a especialistas (código repetitivo, interfaces estándar, pruebas rutinarias). El resultado son roles menos numerosos y más amplios, no un estrato intermedio vaciado."
     },
     "claims[#claim-5a].supportingSignals[0]": {
       "h": "06c85709ec",
@@ -753,7 +753,7 @@
     },
     "claims[#claim-5b].rationale": {
       "h": "44e9e1dc32",
-      "t": "Las grandes organizaciones tienen incentivos estructurales para especializarse y estratificarse. La IA podría reforzarlo al abaratar la ejecución júnior (sin eliminarla) y concentrar el juicio y la autonomía en la cúspide, entre quienes definen los harness, las especificaciones y los regímenes de validación. (La cuestión distinta de si automatizar el trabajo de nivel de entrada estrecha la cantera de talento sénior se sigue ahora en la tesis 5c)."
+      "t": "Las grandes organizaciones tienen incentivos estructurales para especializarse y estratificarse. La IA podría reforzarlo al abaratar la ejecución júnior (sin eliminarla) y concentrar el juicio y la autonomía en la cúspide, entre quienes definen los harness, las especificaciones y los regímenes de validación. (La cuestión distinta de si automatizar el trabajo de nivel inicial estrecha la cantera de talento sénior se sigue ahora en la tesis 5c)."
     },
     "claims[#claim-5b].supportingSignals[0]": {
       "h": "e2c0c8b6ec",
@@ -865,7 +865,7 @@
     },
     "claims[#claim-5c].statement": {
       "h": "5cb199733c",
-      "t": "Cuando la IA automatiza las tareas de nivel inicial con las que los perfiles júnior se formaban tradicionalmente el criterio, la cantera que produce generalistas sénior puede estrecharse. Eso reduce la capacidad a largo plazo aunque el empleo agregado se mantenga y no se destruyan empleos de forma directa."
+      "t": "Cuando la IA automatiza las tareas de nivel inicial con las que los perfiles júnior desarrollaban tradicionalmente su criterio, la cantera que produce generalistas sénior puede estrecharse. Eso reduce la capacidad a largo plazo aunque el empleo agregado se mantenga y no se destruyan empleos de forma directa."
     },
     "claims[#claim-5c].rationale": {
       "h": "3a07f8d0f4",
@@ -965,7 +965,7 @@
     },
     "claims[#claim-6].title": {
       "h": "d2062bdc45",
-      "t": "La autonomía segura requiere una intención experimentada y una validación explícita"
+      "t": "La autonomía segura requiere una intención madura y una validación explícita"
     },
     "claims[#claim-6].statement": {
       "h": "4dd968c8dc",
@@ -1061,7 +1061,7 @@
     },
     "claims[#claim-6].evidence[6].summary": {
       "h": "2d5131e120",
-      "t": "Recorrido consolidado del asistente de IA de Klarna. Implantación inicial: la IA atendía 2/3 de los chats, sustituyó el equivalente a 700 agentes, redujo el tiempo de resolución de 11 minutos a menos de 2 y se proyectaba un ahorro de 40 millones de dólares. Marcha atrás posterior: dar un peso excesivo al costo y la velocidad provocó problemas de calidad del servicio y pérdida de clientes, lo que llevó a un modelo híbrido con personas. Ejemplo canónico de autonomía sin intención experimentada que optimiza métricas locales mientras empeora los resultados reales."
+      "t": "Recorrido consolidado del asistente de IA de Klarna. Implantación inicial: la IA atendía 2/3 de los chats, sustituyó el equivalente a 700 agentes, redujo el tiempo de resolución de 11 minutos a menos de 2 y se proyectaba un ahorro de 40 millones de dólares. Marcha atrás posterior: dar un peso excesivo al costo y la velocidad provocó problemas de calidad del servicio y pérdida de clientes, lo que llevó a un modelo híbrido con personas. Ejemplo canónico de autonomía sin intención madura que optimiza métricas locales mientras empeora los resultados reales."
     },
     "claims[#claim-6].evidence[7].summary": {
       "h": "4bb80e768f",
@@ -1085,7 +1085,7 @@
     },
     "claims[#claim-6].evidence[12].summary": {
       "h": "195bb35837",
-      "t": "El proponente de TerminalBench-2 muestra depuración causal (aísla factores de confusión entre iteraciones), preparación del entorno (instantánea antes de actuar) y un razonamiento explícito para evitar riesgos. Ilustra la “intención experimentada” en un nivel meta."
+      "t": "El proponente de TerminalBench-2 muestra depuración causal (aísla factores de confusión entre iteraciones), preparación del entorno (instantánea antes de actuar) y un razonamiento explícito para evitar riesgos. Ilustra la “intención madura” en un nivel meta."
     },
     "claims[#claim-6].evidence[13].summary": {
       "h": "bb8a653cf3",
@@ -1149,11 +1149,11 @@
     },
     "statusRules.promotionThreshold": {
       "h": "ef94c2758a",
-      "t": "Al menos 2 fuentes independientes de nivel A O 1 de nivel A + 2 de nivel B respaldan directamente el mecanismo de la tesis. Se ha examinado al menos 1 fuente creíble en contra. La tesis cuenta con al menos una métrica operativa medible internamente."
+      "t": "Al menos 2 fuentes independientes de nivel A, o bien 1 de nivel A + 2 de nivel B respaldan directamente el mecanismo de la tesis. Se ha examinado al menos 1 fuente creíble en contra. La tesis cuenta con al menos una métrica operativa medible internamente."
     },
     "statusRules.demotionThreshold": {
       "h": "c19299d436",
-      "t": "Un resultado de nivel A contradice la tesis en el ámbito declarado de la doctrina y no puede redefinirse su alcance sin vaciarla de contenido. O las mediciones internas van sistemáticamente en sentido contrario a la predicción durante 2 trimestres consecutivos. O la tesis no puede traducirse en predicciones observables."
+      "t": "Un resultado de nivel A contradice la tesis en el ámbito declarado de la doctrina y no puede redefinirse su alcance sin vaciarla de contenido; o bien las mediciones internas van sistemáticamente en sentido contrario a la predicción durante 2 trimestres consecutivos; o bien la tesis no puede traducirse en predicciones observables."
     },
     "statusRules.splitRule": {
       "h": "2fecc747ee",

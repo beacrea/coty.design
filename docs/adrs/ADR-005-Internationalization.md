@@ -58,7 +58,8 @@ The portfolio targets Swiss, German, Austrian, and broader Central European audi
      - French and German typography;
      - fact preservation: URLs, markdown links, years, and markdown markers must survive transcreation.
    - Direction (bidi) is out of scope while every locale is LTR; add tests before adding an RTL locale.
-   - After deploying, also run the public URLs through the W3C Internationalization Checker (https://validator.w3.org/i18n-checker/). It needs a reachable URL, so it can't run in CI against localhost.
+   - `npm run i18n:w3c` (`scripts/w3c-i18n-check.mjs`, in CI after the build) emulates the checker's per-page tests on `dist/`: charset within the first 1024 bytes, no BOM, well-formed `lang`, hreflang self-reference, `x-default`, reciprocity and target-language agreement, canonical.
+   - After deploying, also run the public URLs through the W3C Internationalization Checker (https://validator.w3.org/i18n-checker/) for what depends on the host: the `Content-Type` charset and `Content-Language` headers.
 
 8. **Regional variants are derived, not translated (v1.1).**
    `de-CH` (`/de-ch`) is built from `de` by rule-based transforms (`src/lib/i18n/regional.ts`): ß → ss, „…“ → «…», ‚…‘ → ‹…›, 4.867 → 4’867.
@@ -78,6 +79,13 @@ The portfolio targets Swiss, German, Austrian, and broader Central European audi
     Google Fonts' Source Sans 3 subsets lack U+2011 (non-breaking hyphen), U+202F (French narrow no-break space), and ← →, so those characters rendered in a fallback system font in every locale.
     Subsets are now built from Adobe's 3.052 release (`scripts/subset-fonts.sh`) at the same size, renamed internally per the OFL Reserved Font Name clause.
     A glyph-coverage test guards every locale.
+13. **Spanish (`/es`), one neutral locale (v1.2).**
+    Neutral international Spanish for Latin America and US Hispanics that reads naturally in Spain; every `es-*` browser negotiates to it, and `og:locale` is `es_LA`.
+    The reader is addressed as *usted*. Where neutral Spanish splits, the Latin American form wins everywhere (*costo*, *portafolio*).
+    Typography: “…”, an em dash attached to the aside (*—así—*, a new `parentheticalDash: 'attached'` style), mandatory ¿ ¡, and RAE/ASALE numbers (26.08; 4 867 with a no-break space; 26 %).
+    No derived `es-ES`: revisit only if Spanish readers flag vocabulary that neutral choices can't solve.
+14. **French stays one locale for Québec too (v1.2).**
+    `/fr` avoids France-only anglicisms and vocabulary instead of adding `fr-CA` (see `reviews/2026-12-04-fr-CA-assessment.md`).
 
 ## Consequences
 

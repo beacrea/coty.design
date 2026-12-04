@@ -38,6 +38,9 @@ jobs:
       - name: Build + static prerender (all locales)
         run: npm run build
 
+      - name: W3C i18n checker emulation (charset, lang, hreflang)
+        run: npm run i18n:w3c
+
       - name: Tests (SEO, hreflang, locale negotiation)
         run: npm test
 

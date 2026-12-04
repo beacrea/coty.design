@@ -20,7 +20,7 @@ export const es: Messages = {
     capabilities: {
       heading: 'En qué trabajo',
       items: [
-        'Visión de producto, estrategia y arquitectura para plataformas complejas con múltiples partes',
+        'Visión de producto, estrategia y arquitectura para plataformas complejas con múltiples partes interesadas',
         'Diseño de flujos de trabajo con IA, para impulsar un uso productivo y responsable de la IA en productos reales',
         'Infraestructura de diseño: sistemas escalables, arquitectura de componentes y alineación entre diseño e ingeniería',
         'Humanizar sistemas complejos, para que la tecnología resulte realmente útil y coherente para las personas a las que sirve',
@@ -31,7 +31,7 @@ export const es: Messages = {
     bio: {
       heading: 'Perfil',
       items: [
-        'Cofundador y Director of Innovation en Underline. Dirijo un skunkworks (trabajo de innovación en gran medida autónomo, al margen de la operación diaria) centrado en nuevas tecnologías, productos y servicios sobre la primera red de fibra óptica de acceso abierto con financiación privada de EE. UU.: abarca estrategia de producto, investigación y desarrollo en IA, diseño de producto e ingeniería de diseño. Antes, dirigí el producto en Underline durante más de cinco años.',
+        'Cofundador y Director of Innovation en Underline. Dirijo un skunkworks (trabajo de innovación en gran medida autónomo, al margen de la operación diaria) centrado en nuevas tecnologías, productos y servicios sobre la primera red de fibra óptica de acceso abierto de EE. UU. con financiación privada: abarca estrategia de producto, investigación y desarrollo en IA, diseño de producto e ingeniería de diseño. Antes, dirigí el producto en Underline durante más de cinco años.',
         'Nuestra misión es que la infraestructura esencial sea accesible, competitiva y responda a necesidades humanas reales.',
         'Mi trabajo parte de una formación en informática, a la que se suman dos décadas de liderazgo en producto y diseño. En cada proyecto busco rigor técnico, empatía y espíritu emprendedor.',
         'En todos los ámbitos, una misma idea orienta mi enfoque: los sistemas críticos —infraestructura, finanzas, datos— deben ser accesibles para las personas que dependen de ellos.',
@@ -53,7 +53,7 @@ export const es: Messages = {
         },
         {
           label: 'Sectores',
-          items: ['Infraestructura', 'Fintech', 'Tecnología cívica', 'Sector empresarial', 'Sistemas de IA'],
+          items: ['Infraestructura', 'Fintech', 'Tecnología cívica', 'Software empresarial', 'Sistemas de IA'],
         },
       ],
     },
@@ -159,7 +159,7 @@ export const es: Messages = {
       Active: 'Activa',
       Emerging: 'Emergente',
       Supported: 'Respaldada',
-      'Strongly supported': 'Fuertemente respaldada',
+      'Strongly supported': 'Sólidamente respaldada',
       Contentious: 'Controvertida',
       'Refuted (for now)': 'Refutada (por ahora)',
       Retired: 'Retirada',

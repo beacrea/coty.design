@@ -16,6 +16,7 @@
     "validate-agent": "tsx scripts/validate-agent.ts",
     "i18n": "tsx scripts/i18n.ts",
     "i18n:check": "tsx scripts/i18n.ts check",
+    "i18n:w3c": "node scripts/w3c-i18n-check.mjs dist",
     "lighthouse:local": "lighthouse http://localhost:5000 --chrome-flags='--headless --no-sandbox --disable-gpu' --output=json --output=html --output-path=./lighthouse-report --quiet",
     "lighthouse:prod": "lighthouse https://coty.design --chrome-flags='--headless --no-sandbox --disable-gpu' --output=json --output=html --output-path=./lighthouse-report --quiet",
     "test:i18n": "tsx --test tests/i18n/*.test.ts",
