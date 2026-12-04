@@ -228,8 +228,16 @@
       "t": "Februar 2015–Januar 2017"
     },
     "careerTimeline[4].significance": {
-      "h": "6b3652d4da",
-      "t": "Startup für mobile Apps aus Kansas City, aufgebaut auf der Cognitive-Computing-Plattform von IBM Watson. Die App analysierte Leistungsdaten von NFL-Spielern für Fantasy Football (ein in den USA verbreitetes Sportmanagerspiel); nach einem späteren Pivot ging es darum, mit Computer Vision Verletzungen im Schulsport (Highschool) zu reduzieren. Mit IBM Watson bestand eine formelle Partnerschaft mit eigenem Relationship Manager. Eine Kickstarter-Kampagne erreichte ihr Finanzierungsziel innerhalb von 24 Stunden und fand Beachtung in den großen Tech-Medien. Für Beasley war dies die erste substanzielle Produktarbeit mit KI: Er entwickelte bereits 2015 Cognitive-Computing-Anwendungen, lange vor der aktuellen KI-Welle."
+      "h": "d5ef0a8067",
+      "t": "Sportanalyse-Startup aus Kansas City, aufgebaut auf der Cognitive-Computing-Plattform von IBM Watson. Die Plattform analysierte Leistungsdaten von NFL-Spielern für Fantasy Football (ein in den USA verbreitetes Sportmanagerspiel); nach einem späteren Pivot ging es darum, mit Computer Vision Verletzungen im Schulsport (Highschool) zu reduzieren. Mit IBM Watson bestand eine formelle Partnerschaft mit eigenem Relationship Manager. Eine Kickstarter-Kampagne erreichte ihr Finanzierungsziel innerhalb von 24 Stunden und fand Beachtung in den großen Tech-Medien. Für Beasley war dies die erste substanzielle Produktarbeit mit KI: Er entwickelte bereits 2015 Cognitive-Computing-Anwendungen, lange vor der aktuellen KI-Welle."
+    },
+    "careerTimeline[4].achievements[0]": {
+      "h": "7784ef72ea",
+      "t": "Verantwortete in einem sechsköpfigen Team Interface-Design, Produktfunktionen, Branding und Marketing; die responsive Web-App lieferte automatisch erzeugte Insight-Karten und eine zusammenfassende Empfehlung, den „Edge Score“"
+    },
+    "careerTimeline[4].achievements[1]": {
+      "h": "7267a8aba8",
+      "t": "Sprach 2015 auf Einladung von IBM auf der World of Watson in New York über den Einsatz von Cognitive Computing im Fantasy-Sport"
     },
     "careerTimeline[4].aiRelevance": {
       "h": "bbe8d116fe",
@@ -274,6 +282,14 @@
     "careerTimeline[6].significance": {
       "h": "519f7ff64f",
       "t": "Fintech-Startup mit Sitz in San Francisco und Kansas City, gegründet 2012. Ziel war es, Investitionen in US-Kommunalanleihen (Municipal Bonds) für alle zu öffnen – mit einem Marktplatz für Privatanleger in einem Markt mit einem Emissionsvolumen von 400 Milliarden US-Dollar pro Jahr."
+    },
+    "careerTimeline[6].achievements[0]": {
+      "h": "c64485f21d",
+      "t": "Definierte die Produktvision und das erste Designsystem einer B2B-Analyseplattform für Kommunalanleihen (2018). Erprobt wurde sie in einer hauseigenen Vermögensverwaltung mit drei Personen, die innerhalb eines Jahres Anleiheportfolios von mehr als 150 Millionen US-Dollar verwaltete"
+    },
+    "careerTimeline[6].achievements[1]": {
+      "h": "beb2474c55",
+      "t": "Leitete 2019 ein zwölfköpfiges Produktteam (Design, Engineering, Daten und Community) durch Neighborlys Neuausrichtung auf Open-Access-Breitband, mit Kampagnen zur Nachfragebündelung in Stockton (Kalifornien) sowie in der Region Katahdin und in South Portland (Maine): 446 Anmeldungen (89 % des Ziels von 500) und 82 Freiwillige in zehn Monaten. Vorbestellungen wurden nie freigeschaltet, weil die dafür nötige Finanzierung nicht zustande kam"
     },
     "careerTimeline[6].milestone": {
       "h": "0cf006f821",

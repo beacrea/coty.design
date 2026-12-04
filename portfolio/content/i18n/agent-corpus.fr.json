@@ -228,8 +228,16 @@
       "t": "février 2015–janvier 2017"
     },
     "careerTimeline[4].significance": {
-      "h": "6b3652d4da",
-      "t": "Startup de Kansas City développant une application mobile sur la plateforme d’informatique cognitive IBM Watson. Elle analysait les données de performance des joueurs de la NFL (ligue professionnelle de football américain) pour le fantasy football — un jeu de gestion d’équipe virtuelle très répandu aux États-Unis — puis, après un pivot, s’est tournée vers la réduction des blessures dans le sport au lycée grâce à la vision par ordinateur. Le partenariat formel avec IBM Watson prévoyait un interlocuteur dédié. La campagne Kickstarter a atteint son objectif de financement en 24 heures, avec une couverture dans les grands médias tech. C’est le premier travail substantiel de Beasley sur un produit d’IA : des applications d’informatique cognitive dès 2015, bien avant la vague actuelle de l’IA."
+      "h": "d5ef0a8067",
+      "t": "Startup d’analyse sportive de Kansas City, bâtie sur la plateforme d’informatique cognitive IBM Watson. Elle analysait les données de performance des joueurs de la NFL (ligue professionnelle de football américain) pour le fantasy football — un jeu de gestion d’équipe virtuelle très répandu aux États-Unis — puis, après un pivot, s’est tournée vers la réduction des blessures dans le sport au lycée grâce à la vision par ordinateur. Le partenariat formel avec IBM Watson prévoyait un interlocuteur dédié. La campagne Kickstarter a atteint son objectif de financement en 24 heures, avec une couverture dans les grands médias tech. C’est le premier travail substantiel de Beasley sur un produit d’IA : des applications d’informatique cognitive dès 2015, bien avant la vague actuelle de l’IA."
+    },
+    "careerTimeline[4].achievements[0]": {
+      "h": "7784ef72ea",
+      "t": "A pris en charge le design d’interface, les fonctionnalités produit, l’image de marque et le marketing au sein d’une équipe de six personnes ; l’application web responsive proposait des cartes d’analyse générées automatiquement et une recommandation synthétique, l’« Edge Score »"
+    },
+    "careerTimeline[4].achievements[1]": {
+      "h": "7267a8aba8",
+      "t": "Invité par IBM à intervenir à World of Watson 2015, à New York, sur l’usage de l’informatique cognitive dans le sport fantasy"
     },
     "careerTimeline[4].aiRelevance": {
       "h": "bbe8d116fe",
@@ -274,6 +282,14 @@
     "careerTimeline[6].significance": {
       "h": "519f7ff64f",
       "t": "Fintech fondée en 2012, implantée à San Francisco et à Kansas City, dont la mission était de démocratiser l’investissement en obligations municipales (emprunts émis par les collectivités locales américaines) : elle construisait une place de marché pour les particuliers sur un marché qui pèse 400 milliards de dollars par an."
+    },
+    "careerTimeline[6].achievements[0]": {
+      "h": "c64485f21d",
+      "t": "A défini la vision produit et le premier design system d’une plateforme B2B d’analyse d’obligations municipales (2018), éprouvée en interne par une société de gestion de trois personnes qui gérait, en un an, plus de 150 millions de dollars de portefeuilles obligataires"
+    },
+    "careerTimeline[6].achievements[1]": {
+      "h": "beb2474c55",
+      "t": "En 2019, a dirigé une équipe produit de douze personnes (design, ingénierie, données et communauté) lors du recentrage de Neighborly sur le haut débit en accès ouvert, avec des campagnes d’agrégation de la demande à Stockton (Californie) ainsi que dans la région de Katahdin et à South Portland (Maine) : 446 inscriptions (89 % d’un objectif de 500) et 82 bénévoles en dix mois. Les précommandes n’ont jamais été ouvertes, faute du financement nécessaire"
     },
     "careerTimeline[6].milestone": {
       "h": "0cf006f821",

@@ -228,8 +228,16 @@
       "t": "februari 2015–januari 2017"
     },
     "careerTimeline[4].significance": {
-      "h": "6b3652d4da",
-      "t": "Startup uit Kansas City die een mobiele app bouwde op het cognitive-computingplatform van IBM Watson. De app analyseerde prestatiedata van NFL-spelers voor fantasy football (een in de VS populair managerspel) en richtte zich na een latere koerswijziging op het verminderen van blessures in de Amerikaanse middelbareschoolsport met computer vision. Er was een formeel partnerschap met IBM Watson, met een eigen relatiemanager. Een Kickstarter-campagne haalde het financieringsdoel binnen 24 uur en kreeg aandacht van grote techmedia. Dit was Beasleys eerste serieuze werk aan AI-producten: cognitive-computingtoepassingen in 2015, ruim voor de huidige AI-golf."
+      "h": "d5ef0a8067",
+      "t": "Sportanalysestartup uit Kansas City, gebouwd op het cognitive-computingplatform van IBM Watson. Het platform analyseerde prestatiedata van NFL-spelers voor fantasy football (een in de VS populair managerspel) en richtte zich na een latere koerswijziging op het verminderen van blessures in de Amerikaanse middelbareschoolsport met computer vision. Er was een formeel partnerschap met IBM Watson, met een eigen relatiemanager. Een Kickstarter-campagne haalde het financieringsdoel binnen 24 uur en kreeg aandacht van grote techmedia. Dit was Beasleys eerste serieuze werk aan AI-producten: cognitive-computingtoepassingen in 2015, ruim voor de huidige AI-golf."
+    },
+    "careerTimeline[4].achievements[0]": {
+      "h": "7784ef72ea",
+      "t": "Verantwoordelijk voor interfacedesign, productfunctionaliteit, branding en marketing in een team van zes; de responsive webapp leverde automatisch gegenereerde inzichtkaarten en één samenvattend advies, de “Edge Score”"
+    },
+    "careerTimeline[4].achievements[1]": {
+      "h": "7267a8aba8",
+      "t": "Op uitnodiging van IBM spreker op World of Watson 2015 in New York over de inzet van cognitive computing in fantasysport"
     },
     "careerTimeline[4].aiRelevance": {
       "h": "bbe8d116fe",
@@ -274,6 +282,14 @@
     "careerTimeline[6].significance": {
       "h": "519f7ff64f",
       "t": "Fintechstartup uit San Francisco en Kansas City, opgericht in 2012 met als missie beleggen in Amerikaanse gemeenteobligaties (municipal bonds) voor iedereen toegankelijk te maken. Daarvoor bouwde het bedrijf een marktplaats voor particuliere beleggers in de municipal-bondmarkt van $400 miljard per jaar."
+    },
+    "careerTimeline[6].achievements[0]": {
+      "h": "c64485f21d",
+      "t": "Bepaalde de productvisie en het eerste designsystem van een B2B-analyseplatform voor gemeenteobligaties (2018), beproefd binnen een eigen vermogensbeheerder van drie mensen die binnen een jaar meer dan 150 miljoen dollar aan obligatieportefeuilles beheerde"
+    },
+    "careerTimeline[6].achievements[1]": {
+      "h": "beb2474c55",
+      "t": "Leidde in 2019 een productteam van twaalf mensen (design, engineering, data en community) door de koerswijziging van Neighborly naar open-access breedband, met campagnes om vraag te bundelen in Stockton (Californië) en in de regio Katahdin en in South Portland (Maine): 446 aanmeldingen (89% van een doel van 500) en 82 vrijwilligers in tien maanden. Voorbestellingen gingen nooit open, omdat de financiering die daarvoor nodig was er niet kwam"
     },
     "careerTimeline[6].milestone": {
       "h": "0cf006f821",

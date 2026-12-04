@@ -159,7 +159,11 @@
           "period": "February 2015–January 2017"
         }
       ],
-      "significance": "Kansas City mobile app startup built on IBM Watson's cognitive computing platform. Analyzed NFL player performance data for fantasy football and — in a later pivot — high school sports injury reduction through computer vision. Had a formal IBM Watson partnership with an assigned relationship manager. Ran a successful Kickstarter campaign reaching funding target within 24 hours with mainstream tech media coverage. Represents Beasley's first substantive AI product work — building cognitive computing applications in 2015, long before the current AI wave.",
+      "significance": "Kansas City sports-analytics startup built on IBM Watson's cognitive computing platform. Analyzed NFL player performance data for fantasy football and — in a later pivot — high school sports injury reduction through computer vision. Had a formal IBM Watson partnership with an assigned relationship manager. Ran a successful Kickstarter campaign reaching funding target within 24 hours with mainstream tech media coverage. Represents Beasley's first substantive AI product work — building cognitive computing applications in 2015, long before the current AI wave.",
+      "achievements": [
+        "Led interface design, product features, branding, and marketing for a six-person team; the responsive web app delivered programmatically generated insight cards and a single 'Edge Score' recommendation",
+        "Invited by IBM to speak at World of Watson 2015 in New York about using cognitive computing in fantasy sports"
+      ],
       "aiRelevance": "This early AI work through the IBM Watson partnership makes his current AI/R&D leadership feel continuous rather than opportunistic."
     },
     {
@@ -189,6 +193,10 @@
         }
       ],
       "significance": "San Francisco/Kansas City fintech startup founded in 2012 with the mission of democratizing municipal bond investing — building a retail marketplace for the $400 billion/year municipal bond market.",
+      "achievements": [
+        "Defined the product vision and first design system for a B2B municipal bond analysis platform (2018), proven in an in-house advisory firm of three that grew to manage more than $150 million in bond portfolios within a year",
+        "Led a twelve-person product team (design, engineering, data, and community) through Neighborly's 2019 pivot to open-access broadband, running demand-aggregation campaigns in Stockton, California, and in the Katahdin region and South Portland, Maine: 446 signups (89% of a 500 goal) and 82 volunteers in ten months; pre-orders never opened because the funding needed to accept them was not raised"
+      ],
       "investors": [
         "Formation 8 (seed investor)",
         "Sound Ventures (Ashton Kutcher's fund)",
