@@ -1,6 +1,6 @@
 ---
 title: "Internationalization: German and French transcreation"
-version: "1.0.0"
+version: "1.1.0"
 status: "Accepted"
 date: "2026-12-04"
 authors:
@@ -59,6 +59,25 @@ The portfolio targets Swiss, German, Austrian, and broader Central European audi
      - fact preservation: URLs, markdown links, years, and markdown markers must survive transcreation.
    - Direction (bidi) is out of scope while every locale is LTR; add tests before adding an RTL locale.
    - After deploying, also run the public URLs through the W3C Internationalization Checker (https://validator.w3.org/i18n-checker/). It needs a reachable URL, so it can't run in CI against localhost.
+
+8. **Regional variants are derived, not translated (v1.1).**
+   `de-CH` (`/de-ch`) is built from `de` by rule-based transforms (`src/lib/i18n/regional.ts`): ß → ss, „…“ → «…», ‚…‘ → ‹…›, 4.867 → 4’867.
+   The region cue is the region subtag of `Accept-Language` / `navigator.languages`; `gsw` maps to `de-CH`. IP geolocation is never used.
+   Austrian and Belgian/Swiss French differences are too small for separate URLs.
+9. **Region-aware display formatting (v1.1).**
+   Dates on screen use the reader's regional locale when it matches the page language (`de-AT` → "Jänner", `en-GB` → "23 June 2026").
+   This is display chrome, not indexed text, so it may differ per visitor without its own URL.
+10. **Dutch (`/nl`) for Amsterdam (v1.1).**
+    Dutch is fully transcreated: direct, understated register; the reader addressed as *je*.
+11. **Adding languages is a standard procedure (v1.1).**
+    - One catalog file per language.
+    - Typography as data (`typography.ts`) enforced by a generic suite.
+    - Authored and derived locales are distinguished in the registry.
+    - Step-by-step guide: `portfolio/content/i18n/ADDING-A-LANGUAGE.md`.
+12. **Self-built font subsets (v1.1).**
+    Google Fonts' Source Sans 3 subsets lack U+2011 (non-breaking hyphen), U+202F (French narrow no-break space), and ← →, so those characters rendered in a fallback system font in every locale.
+    Subsets are now built from Adobe's 3.052 release (`scripts/subset-fonts.sh`) at the same size, renamed internally per the OFL Reserved Font Name clause.
+    A glyph-coverage test guards every locale.
 
 ## Consequences
 

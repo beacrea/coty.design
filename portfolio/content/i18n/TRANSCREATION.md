@@ -1,14 +1,15 @@
-# Transcreation guide: German and French
+# Transcreation guide
 
-coty.design ships in English (source), German (`/de`), and French (`/fr`).
+coty.design ships in English (source), German (`/de`), Swiss German (`/de-ch`, derived), French (`/fr`), and Dutch (`/nl`).
+To add a language or regional variant, follow [`ADDING-A-LANGUAGE.md`](ADDING-A-LANGUAGE.md). For semantic review, see [`QA-REVIEW.md`](QA-REVIEW.md).
 Non-English copy is **transcreated**: it is rewritten for European readers, not translated literally.
 This file is the brief for every human or agent who touches site copy.
 
-## Rule: every English change ships with its DE and FR rewrites
+## Rule: every English change ships with its rewrites in every authored language
 
 Any change to English, user- or agent-facing, must update German and French in the same change:
 
-| English source | DE / FR counterpart | How |
+| English source | Counterparts (`de`, `fr`, `nl`; `de-CH` is derived automatically) | How |
 |---|---|---|
 | `src/lib/i18n/messages.ts` → `en` | same file → `de`, `fr` | TypeScript types (`Messages = typeof en`) fail the build on a missing key. Wording drift is not caught, so review by hand. |
 | `content/agent-corpus.json` (llms.txt, llms-full.txt, dossier) | `content/i18n/agent-corpus.{de,fr}.json` | overlay workflow below |
@@ -57,6 +58,15 @@ The audiences are Switzerland first, then Germany, Austria, and Central Europe b
   Translate when a natural native term exists.
 - **Keep headings and list items short, idiomatic, and parallel**, and do not follow English word order.
 
+### Per-language audience notes
+
+- **German (`de`)** for Germany, Austria, and Switzerland as one text: sober and precise, the reader addressed as *Sie*.
+- **Swiss German (`de-CH`)** is *derived*, never edited: ß → ss, „…“ → «…», ‚…‘ → ‹…›, 4.867 → 4’867 (`src/lib/i18n/regional.ts`). Write `de` normally.
+  If a proper name must keep its ß, add it to `SWISS_SS_EXCEPTIONS`.
+- **French (`fr`)** for France, Romandie, and Belgium: neutral international French, the reader addressed as *vous*, numbers in digits (avoids *septante*/*soixante-dix*).
+- **Dutch (`nl`)** for Amsterdam and the Netherlands, also readable in Flanders. Direct and understated (*doe maar normaal*): plain statements, short sentences, no bragging. The reader is addressed as *je*.
+  Readers are fluent in English, so English tech terms practitioners use stay English. Write *designsystem* as one word.
+
 ## Language of parts: mark foreign-language passages
 
 When a German or French string keeps a verbatim passage in another language, mostly English quotes and English titles, mark it with a Pandoc-style span:
@@ -74,55 +84,55 @@ Seine Antwort: „[developing infrastructure for cheap, available Internet acces
 
 ## Typography
 
-| | German | French |
-|---|---|---|
-| Quotes | „…“ (Germany/Austria standard; see the note below on Swiss «…») | « … » with narrow no-break spaces inside (U+202F) |
-| Nested quotes | ‚…‘ | “…” inside « … » |
-| Ellipsis | … (one character) | … (one character) |
-| Ranges | unspaced en dash: 2019–heute | unspaced en dash: 2019–aujourd’hui |
-| Before `: ; ? ! %` | no space | narrow no-break space U+202F |
-| Apostrophe | ’ | ’ |
-| Parenthetical dash | spaced en dash ` – `, never an em dash | spaced em dash ` — ` |
-| Decimals / thousands | 26,08 % · 4.867 | 26,08 % · 4 867 |
-| Numbers | digits | digits only (avoids soixante-dix / septante) |
-| Sharp s | standard ß (the norm in DE and AT; readily read in CH) | n/a |
-| Serial comma | none (an English-only rule) | none |
+The enforceable source of truth is `src/lib/i18n/typography.ts`. `tests/i18n/typography.i18n.test.ts` applies each profile to every UI string, label, and translated content string. This table summarizes it; Swiss German is the German column after the `de-CH` transform.
 
-Straight `"` and `'` are never used in German or French prose.
-`tests/i18n/catalog.i18n.test.ts` enforces this table for the UI catalogs and for every overlay entry.
+| | German | French | Dutch |
+|---|---|---|---|
+| Quotes | „…“ (`de-CH`: «…») | « … » with narrow no-break spaces inside (U+202F) | “…” |
+| Nested quotes | ‚…‘ | “…” inside « … » | ‘…’ |
+| Ellipsis | … (one character) | … (one character) | … |
+| Ranges | unspaced en dash: 2019–heute | unspaced en dash: 2019–aujourd’hui | unspaced en dash: 2019–heden |
+| Before `: ; ? ! %` | no space | narrow no-break space U+202F | no space (also none before %) |
+| Apostrophe | ’ | ’ | ’ |
+| Parenthetical dash | spaced en dash ` – `, never an em dash | spaced em dash ` — ` | spaced en dash ` – ` |
+| Decimals / thousands | 26,08 % · 4.867 | 26,08 % · 4 867 | 26,08% · 4.867 |
+| Numbers | digits | digits only (avoids soixante-dix / septante) | digits for ≥ 10 |
+| Sharp s | standard ß (the norm in DE and AT; readily read in CH) | n/a | n/a |
+| Serial comma | none (an English-only rule) | none | none |
+
+Straight `"` and `'` are never used in German, French, or Dutch prose.
 URLs, code, and `[…]{lang=en}` spans are exempt, because English punctuation is correct inside an English quote.
 
-**Swiss note:** Swiss Standard German traditionally uses «…» without inner spaces.
-The site uses „…“ for one German variant across DACH, matching the ß decision.
-A future `de-CH` variant would switch both: ß → ss and „…“ → «…».
+**Swiss German:** `/de-ch` applies the Swiss conventions automatically («…», ss, 4’867).
+`/de` keeps the Germany/Austria standard („…“, ß).
 
 In `messages.ts`, glue widows with ` ` before the last word and use `‑` for non-breaking hyphens, as the English does.
 In `agent-labels.ts`, put a colon after a label with `${L.colon}`, never a literal `:`, so French gets its narrow no-break space.
 
 ## Glossary
 
-| English | Deutsch | Français |
-|---|---|---|
-| Doctrine | Doktrin | doctrine |
-| claim (doctrine) | These | affirmation |
-| statement / rationale | Aussage / Begründung | énoncé / justification |
-| supporting signals | stützende Signale | signaux favorables |
-| challenges | Einwände | objections |
-| evidence | Evidenz, Belege | preuves |
-| Tier A–D | Stufe A–D | niveau A–D |
-| evaluation criteria | Bewertungskriterien | critères d’évaluation |
-| Proposed / Active / Emerging / Supported / Strongly supported / Contentious / Refuted (for now) / Retired | Vorgeschlagen / Aktiv / Aufkommend / Gestützt / Stark gestützt / Umstritten / Vorerst widerlegt / Zurückgezogen | Proposée / Active / Émergente / Étayée / Fortement étayée / Controversée / Réfutée (pour l’instant) / Retirée |
-| Early validation | Frühe Validierung | Validation précoce |
-| harness (agent harness) | Harness (kept in English) | harnais |
-| Ontological Orchestration | Ontologische Orchestrierung | orchestration ontologique |
-| AI, AI-assisted development | KI, KI-gestützte (Software-)Entwicklung | IA, développement (logiciel) assisté par l’IA |
-| design system / design tokens | Designsystem / Design-Tokens | design system / design tokens |
-| product architect | Produktarchitekt | architecte produit |
-| co-founder | Mitgründer | cofondateur |
-| open-access fiber network | Open-Access-Glasfasernetz | réseau de fibre optique en accès ouvert |
-| civic fintech | Fintech für Kommunalfinanzierung / öffentlichen Sektor | fintech pour le financement des collectivités |
-| execution / throughput | Umsetzung / Durchsatz | exécution / débit |
-| operating model | Operating Model | modèle opérationnel |
-| quarterly | vierteljährlich | trimestrielle |
-| present (in "2019–present") | heute | aujourd’hui |
-| engineer (software) | Entwickler | ingénieur, développeur |
+| English | Deutsch | Français | Nederlands |
+|---|---|---|---|
+| Doctrine | Doktrin | doctrine | doctrine |
+| claim (doctrine) | These | affirmation | stelling |
+| statement / rationale | Aussage / Begründung | énoncé / justification | kernbewering / onderbouwing |
+| supporting signals | stützende Signale | signaux favorables | ondersteunende signalen |
+| challenges | Einwände | objections | tegenargumenten |
+| evidence | Evidenz, Belege | preuves | bewijs |
+| Tier A–D | Stufe A–D | niveau A–D | niveau A–D |
+| evaluation criteria | Bewertungskriterien | critères d’évaluation | evaluatiecriteria |
+| Proposed / Active / Emerging / Supported / Strongly supported / Contentious / Refuted (for now) / Retired | Vorgeschlagen / Aktiv / Aufkommend / Gestützt / Stark gestützt / Umstritten / Vorerst widerlegt / Zurückgezogen | Proposée / Active / Émergente / Étayée / Fortement étayée / Controversée / Réfutée (pour l’instant) / Retirée | Voorgesteld / Actief / Opkomend / Ondersteund / Sterk ondersteund / Omstreden / Voorlopig weerlegd / Ingetrokken |
+| Early validation | Frühe Validierung | Validation précoce | Vroege validatie |
+| harness (agent harness) | Harness (kept in English) | harnais | harness |
+| Ontological Orchestration | Ontologische Orchestrierung | orchestration ontologique | ontologische orkestratie |
+| AI, AI-assisted development | KI, KI-gestützte (Software-)Entwicklung | IA, développement (logiciel) assisté par l’IA | AI, AI-ondersteunde (software)ontwikkeling |
+| design system / design tokens | Designsystem / Design-Tokens | design system / design tokens | designsystem / design tokens |
+| product architect | Produktarchitekt | architecte produit | productarchitect |
+| co-founder | Mitgründer | cofondateur | medeoprichter |
+| open-access fiber network | Open-Access-Glasfasernetz | réseau de fibre optique en accès ouvert | open-access glasvezelnetwerk |
+| civic fintech | Fintech für Kommunalfinanzierung / öffentlichen Sektor | fintech pour le financement des collectivités | fintech voor de publieke sector |
+| execution / throughput | Umsetzung / Durchsatz | exécution / débit | uitvoering / doorvoer |
+| operating model | Operating Model | modèle opérationnel | operating model |
+| quarterly | vierteljährlich | trimestrielle | per kwartaal |
+| present (in "2019–present") | heute | aujourd’hui | heden |
+| engineer (software) | Entwickler | ingénieur, développeur | engineer, ontwikkelaar |

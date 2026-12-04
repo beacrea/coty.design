@@ -22,7 +22,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import test, { describe } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { AGENT_DOCUMENTS, LOCALES, LOCALE_META, PAGE_BASE_PATHS, localizePath, parseLocalePath, type Locale } from '../../src/lib/i18n/locales.js';
+import { AGENT_DOCUMENTS, LOCALES, LOCALE_META, PAGE_BASE_PATHS, localizePath, localizedAsset, parseLocalePath, type Locale } from '../../src/lib/i18n/locales.js';
 import { getMessages } from '../../src/lib/i18n/messages.js';
 import { getDoctrineClaimSlugs } from '../../server/lib/og-meta.js';
 
@@ -53,7 +53,7 @@ function visibleText(html: string): string {
 
 describe('control: build artifacts exist (otherwise results below are invalid)', () => {
   test('dist/ has been built with the static prerender', () => {
-    assert.ok(fs.existsSync(fileFor('/de')), 'run `npm run build` first');
+    assert.ok(LOCALES.every((l) => fs.existsSync(fileFor(localizePath('/', l)))), 'run `npm run build` first');
   });
 });
 
@@ -113,7 +113,7 @@ for (const locale of LOCALES) {
       });
 
       test(`${label}: llms.txt link points to this locale's document`, () => {
-        const expected = locale === 'en' ? '/llms.txt' : `/${locale}/llms.txt`;
+        const expected = localizedAsset('llms.txt', locale);
         assert.match(html, new RegExp(`rel="describedby" type="text/markdown" href="${expected.replace(/[/.]/g, '\\$&')}"`));
       });
 
@@ -132,7 +132,7 @@ for (const locale of LOCALES) {
           assert.deepEqual(leaks, []);
         });
 
-        test(`${label}: internal links stay inside the /${locale} locale`, () => {
+        test(`${label}: internal links stay inside the ${localizePath('/', locale)} locale`, () => {
           const body = html.slice(html.indexOf('<body'));
           const hrefs = [...body.matchAll(/href="(\/[^"]*)"/g)].map((m) => m[1]).filter((h) => !/\.\w+$/.test(h));
           assert.deepEqual(hrefs.filter((h) => parseLocalePath(h).locale !== locale), []);
@@ -145,8 +145,8 @@ for (const locale of LOCALES) {
 describe('language of parts (WCAG 3.1.2)', () => {
   test('language switcher entries carry their own lang/hreflang (checked in component source)', () => {
     const src = fs.readFileSync(path.resolve(DIST, '../src/components/LanguageSwitcher.svelte'), 'utf-8');
-    assert.match(src, /hreflang=\{code\}/);
-    assert.match(src, /lang=\{code\}/);
+    assert.match(src, /hreflang=\{LOCALE_META\[code\]\.htmlLang\}/);
+    assert.match(src, /lang=\{LOCALE_META\[code\]\.htmlLang\}/);
   });
 });
 
@@ -166,7 +166,7 @@ describe('sitemap', () => {
 describe('sitemap resources', () => {
   for (const locale of LOCALES) {
     for (const file of AGENT_DOCUMENTS) {
-      const loc = `${BASE}${locale === 'en' ? '' : `/${locale}`}/${file}`;
+      const loc = `${BASE}${localizedAsset(file, locale)}`;
       test(`sitemap: lists ${loc}`, () => {
         assert.ok(fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf-8').includes(`<loc>${loc}</loc>`));
       });
@@ -186,11 +186,11 @@ describe('404', () => {
 describe('agent documents', () => {
   for (const locale of LOCALES) {
     for (const file of AGENT_DOCUMENTS) {
-      const rel = locale === 'en' ? file : `${locale}/${file}`;
+      const rel = localizedAsset(file, locale).slice(1);
       test(`${rel}: links to its counterparts in the other locales`, () => {
         const md = fs.readFileSync(path.join(DIST, rel), 'utf-8');
         for (const other of LOCALES.filter((l) => l !== locale)) {
-          assert.ok(md.includes(`${BASE}${other === 'en' ? '' : `/${other}`}/${file}`), `missing ${other}`);
+          assert.ok(md.includes(`${BASE}${localizedAsset(file, other)}`), `missing ${other}`);
         }
       });
     }

@@ -8,7 +8,7 @@ import path from 'node:path';
 import test, { describe } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { LANG_SPAN, langSegments, langSpansToHtml, stripLangSpans } from '../../src/lib/i18n/inline-lang.js';
-import { TRANSLATED_LOCALES, isLocale } from '../../src/lib/i18n/locales.js';
+import { AUTHORED_TRANSLATED_LOCALES, TRANSLATED_LOCALES, isLocale, localizedAsset, localizePath } from '../../src/lib/i18n/locales.js';
 import { OVERLAY_DIR, SOURCES, type ContentKind } from '../../server/lib/i18n.js';
 import { renderDossierHtml } from '../../server/routes/dossier.js';
 
@@ -34,8 +34,9 @@ describe('inline-lang helpers', () => {
 
 describe('content markup is well-formed', () => {
   for (const kind of Object.keys(SOURCES) as ContentKind[]) {
-    for (const locale of TRANSLATED_LOCALES) {
-      const entries = JSON.parse(fs.readFileSync(path.join(OVERLAY_DIR, `${kind}.${locale}.json`), 'utf-8')).entries as Record<string, { t: string }>;
+    for (const locale of AUTHORED_TRANSLATED_LOCALES) {
+      const file = path.join(OVERLAY_DIR, `${kind}.${locale}.json`);
+      const entries = (fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf-8')).entries : {}) as Record<string, { t: string }>;
       test(`${kind}.${locale}: every "{lang=" belongs to a complete [text]{lang=xx} span`, () => {
         const bad = Object.entries(entries).filter(([, e]) => (e.t.match(/\{lang=/g) ?? []).length !== (e.t.match(LANG_SPAN) ?? []).length);
         assert.deepEqual(bad.map(([k]) => k), []);
@@ -59,6 +60,8 @@ describe('known English passages are marked', () => {
     ['de', 'Startups: Made in Kansas City'],
     ['fr', 'Startups: Made in Kansas City'],
     ['fr', 'AI-powered Rotten Tomatoes for fantasy football'],
+    ['de-CH', 'developing infrastructure for cheap, available Internet access worldwide'],
+    ['nl', 'developing infrastructure for cheap, available Internet access worldwide'],
   ] as const;
   for (const [locale, quote] of cases) {
     test(`${locale} dossier: "${quote.slice(0, 40)}…" is inside <span lang="en">`, () => {
@@ -78,11 +81,11 @@ describe('outputs', () => {
     });
     for (const file of ['llms.txt', 'llms-full.txt']) {
       test(`${locale}/${file}: no raw span markup (Markdown gets bare text)`, () => {
-        assert.doesNotMatch(fs.readFileSync(path.join(DIST, locale, file), 'utf-8'), /\{lang=/);
+        assert.doesNotMatch(fs.readFileSync(path.join(DIST, localizedAsset(file, locale)), 'utf-8'), /\{lang=/);
       });
     }
     test(`${locale} prerendered claim page: cited source titles carry lang="en"`, () => {
-      const html = fs.readFileSync(path.join(DIST, locale, 'doctrine/execution-constraint/index.html'), 'utf-8');
+      const html = fs.readFileSync(path.join(DIST, localizePath('/doctrine/execution-constraint', locale), 'index.html'), 'utf-8');
       assert.match(html, /<(a href="[^"]*"|cite) lang="en">/);
     });
   }

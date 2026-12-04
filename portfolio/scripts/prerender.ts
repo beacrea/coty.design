@@ -18,7 +18,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { AGENT_DOCUMENTS, LOCALES, PAGE_BASE_PATHS, TRANSLATED_LOCALES, localizePath, localizedAsset } from '../src/lib/i18n/locales.js';
+import { AGENT_DOCUMENTS, LOCALES, LOCALE_META, PAGE_BASE_PATHS, TRANSLATED_LOCALES, localizePath, localizedAsset } from '../src/lib/i18n/locales.js';
 import { loadLocalizedCorpus } from '../server/lib/corpus.js';
 import { generateLlmsTxt, generateLlmsFullTxt } from '../server/routes/llms-txt.js';
 import { buildSitemapXml } from '../server/routes/sitemap.js';
@@ -73,7 +73,7 @@ for (const locale of LOCALES) {
 
 // English doctrine.jsonld is already copied from public/ by Vite.
 for (const locale of TRANSLATED_LOCALES) {
-  write(`${locale}/doctrine.jsonld`, JSON.stringify({ ...loadDoctrine(locale), inLanguage: locale }));
+  write(localizedAsset('doctrine.jsonld', locale).slice(1), JSON.stringify({ ...loadDoctrine(locale), inLanguage: LOCALE_META[locale].htmlLang }));
 }
 
 write('sitemap.xml', buildSitemapXml());

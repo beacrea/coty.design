@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { SOURCES, auditOverlay, readOverlay, type ContentKind } from '../server/lib/i18n.js';
-import { TRANSLATED_LOCALES } from '../src/lib/i18n/locales.js';
+import { AUTHORED_TRANSLATED_LOCALES as TRANSLATED_LOCALES } from '../src/lib/i18n/locales.js';
 import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);

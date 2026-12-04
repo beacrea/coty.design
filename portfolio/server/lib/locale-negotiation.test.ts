@@ -4,7 +4,11 @@ import { negotiateLocale } from '../../src/lib/i18n/locales.js';
 import { localeRedirectMiddleware } from '../middleware/locale-negotiation.js';
 
 test('negotiateLocale collapses regions and honors q-weights', () => {
-  assert.equal(negotiateLocale('de-CH,de;q=0.9,en;q=0.8'), 'de');
+  assert.equal(negotiateLocale('de-CH,de;q=0.9,en;q=0.8'), 'de-CH');
+  assert.equal(negotiateLocale('gsw-CH,de;q=0.8'), 'de-CH');
+  assert.equal(negotiateLocale('de-AT,de;q=0.9'), 'de');
+  assert.equal(negotiateLocale('nl-NL,nl;q=0.9,en;q=0.8'), 'nl');
+  assert.equal(negotiateLocale('nl-BE'), 'nl');
   assert.equal(negotiateLocale('fr-BE,fr;q=0.9'), 'fr');
   assert.equal(negotiateLocale('en-US,en;q=0.9,de;q=0.8'), 'en');
   assert.equal(negotiateLocale('it-CH,it;q=0.9,fr;q=0.7,en;q=0.5'), 'fr');
@@ -32,7 +36,7 @@ const firefox = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14.5; rv:128.0) Gecko/20
 test('humans on English pages follow their browser language', () => {
   const r = run('/doctrine/execution-constraint', { 'accept-language': 'de-CH,de;q=0.9', 'user-agent': firefox });
   assert.equal(r.status, 302);
-  assert.equal(r.location, '/de/doctrine/execution-constraint');
+  assert.equal(r.location, '/de-ch/doctrine/execution-constraint');
   assert.equal(r.headers.vary, 'Accept-Language, Cookie');
   assert.equal(run('/', { 'accept-language': 'fr-CH', 'user-agent': firefox }).location, '/fr');
 });

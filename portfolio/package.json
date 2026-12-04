@@ -18,7 +18,8 @@
     "i18n:check": "tsx scripts/i18n.ts check",
     "lighthouse:local": "lighthouse http://localhost:5000 --chrome-flags='--headless --no-sandbox --disable-gpu' --output=json --output=html --output-path=./lighthouse-report --quiet",
     "lighthouse:prod": "lighthouse https://coty.design --chrome-flags='--headless --no-sandbox --disable-gpu' --output=json --output=html --output-path=./lighthouse-report --quiet",
-    "test:i18n": "tsx --test tests/i18n/*.test.ts"
+    "test:i18n": "tsx --test tests/i18n/*.test.ts",
+    "fonts:subset": "bash scripts/subset-fonts.sh"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^6.2.4",

@@ -8,40 +8,78 @@
  * crawlable, cacheable, linkable URL — which is what hreflang expects.
  */
 
-export const LOCALES = ['en', 'de', 'fr'] as const;
+export const LOCALES = ['en', 'de', 'de-CH', 'fr', 'nl'] as const;
 export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = 'en';
 export const TRANSLATED_LOCALES = LOCALES.filter((l) => l !== DEFAULT_LOCALE) as Exclude<Locale, 'en'>[];
 
-export const LOCALE_META: Record<Locale, { nativeName: string; ogLocale: string; htmlLang: string }> = {
-  en: { nativeName: 'English', ogLocale: 'en_US', htmlLang: 'en' },
-  de: { nativeName: 'Deutsch', ogLocale: 'de_DE', htmlLang: 'de' },
-  fr: { nativeName: 'Français', ogLocale: 'fr_FR', htmlLang: 'fr' },
+/**
+ * Regional variants derived mechanically from an authored locale (no overlay
+ * files of their own): `de-CH` = `de` + Swiss orthography and typography, see
+ * src/lib/i18n/regional.ts. Only authored locales are transcreated.
+ */
+export const DERIVED_LOCALES = { 'de-CH': 'de' } as const satisfies Partial<Record<Locale, Locale>>;
+export type DerivedLocale = keyof typeof DERIVED_LOCALES;
+export type AuthoredLocale = Exclude<Locale, DerivedLocale>;
+export const AUTHORED_TRANSLATED_LOCALES = TRANSLATED_LOCALES.filter((l) => !(l in DERIVED_LOCALES)) as Exclude<AuthoredLocale, 'en'>[];
+
+export function isDerivedLocale(locale: Locale): locale is DerivedLocale {
+  return locale in DERIVED_LOCALES;
+}
+
+/** The authored locale whose content a locale is built from (`de-CH` → `de`). */
+export function authoredLocale(locale: Locale): AuthoredLocale {
+  return isDerivedLocale(locale) ? DERIVED_LOCALES[locale] : (locale as AuthoredLocale);
+}
+
+export interface LocaleMeta {
+  nativeName: string;
+  /** Short code for the switcher. */
+  switcherLabel: string;
+  ogLocale: string;
+  /** BCP 47 tag for <html lang>, hreflang, Content-Language. */
+  htmlLang: string;
+  /** URL prefix segment ('' for the default locale). Lowercase by convention. */
+  segment: string;
+}
+
+export const LOCALE_META: Record<Locale, LocaleMeta> = {
+  en: { nativeName: 'English', switcherLabel: 'EN', ogLocale: 'en_US', htmlLang: 'en', segment: '' },
+  de: { nativeName: 'Deutsch', switcherLabel: 'DE', ogLocale: 'de_DE', htmlLang: 'de', segment: 'de' },
+  'de-CH': { nativeName: 'Deutsch (Schweiz)', switcherLabel: 'DE\u2011CH', ogLocale: 'de_CH', htmlLang: 'de-CH', segment: 'de-ch' },
+  fr: { nativeName: 'Français', switcherLabel: 'FR', ogLocale: 'fr_FR', htmlLang: 'fr', segment: 'fr' },
+  nl: { nativeName: 'Nederlands', switcherLabel: 'NL', ogLocale: 'nl_NL', htmlLang: 'nl', segment: 'nl' },
 };
+
+const BY_SEGMENT = new Map(LOCALES.filter((l) => l !== DEFAULT_LOCALE).map((l) => [LOCALE_META[l].segment, l]));
 
 export function isLocale(value: unknown): value is Locale {
   return typeof value === 'string' && (LOCALES as readonly string[]).includes(value);
 }
 
-/** Split `/de/doctrine/x` into `{ locale: 'de', path: '/doctrine/x' }`. */
+/** Split `/de-ch/doctrine/x` into `{ locale: 'de-CH', path: '/doctrine/x' }`. */
 export function parseLocalePath(pathname: string): { locale: Locale; path: string } {
-  const match = pathname.match(/^\/([a-z]{2})(?=\/|$)(.*)$/);
-  if (match && isLocale(match[1]) && match[1] !== DEFAULT_LOCALE) {
-    return { locale: match[1], path: match[2] || '/' };
-  }
+  const match = pathname.match(/^\/([a-z]{2}(?:-[a-z]{2})?)(?=\/|$)(.*)$/);
+  const locale = match ? BY_SEGMENT.get(match[1]) : undefined;
+  if (match && locale) return { locale, path: match[2] || '/' };
   return { locale: DEFAULT_LOCALE, path: pathname || '/' };
+}
+
+/** URL prefix for a locale: '' for English, `/de-ch` for Swiss German. */
+export function localePrefix(locale: Locale): string {
+  return locale === DEFAULT_LOCALE ? '' : `/${LOCALE_META[locale].segment}`;
 }
 
 /** Inverse of parseLocalePath: `('/doctrine', 'fr')` → `/fr/doctrine`. */
 export function localizePath(path: string, locale: Locale): string {
   const clean = path.startsWith('/') ? path : `/${path}`;
   if (locale === DEFAULT_LOCALE) return clean;
-  return clean === '/' ? `/${locale}` : `/${locale}${clean}`;
+  return clean === '/' ? localePrefix(locale) : `${localePrefix(locale)}${clean}`;
 }
 
 /** Path of the llms.txt-family document for a locale (`/llms.txt`, `/de/llms-full.txt`). */
 export function localizedAsset(file: string, locale: Locale): string {
-  return locale === DEFAULT_LOCALE ? `/${file}` : `/${locale}/${file}`;
+  return `${localePrefix(locale)}/${file}`;
 }
 
 /** Cookie set when a visitor explicitly picks a language; outranks Accept-Language. */
@@ -61,12 +99,29 @@ export function negotiateLocale(header: string | undefined | null): Locale | nul
       const [tag, ...params] = part.trim().split(';');
       const q = params.map((p) => p.trim()).find((p) => p.startsWith('q='));
       const weight = q ? Number(q.slice(2)) : 1;
-      return { lang: tag.trim().toLowerCase().split('-')[0], weight: Number.isFinite(weight) ? weight : 0, index };
+      return { tag: tag.trim().toLowerCase(), weight: Number.isFinite(weight) ? weight : 0, index };
     })
-    .filter((e) => e.lang && e.weight > 0)
+    .filter((e) => e.tag && e.weight > 0)
     .sort((a, b) => b.weight - a.weight || a.index - b.index);
-  const hit = ranked.find((e) => isLocale(e.lang));
-  return hit ? (hit.lang as Locale) : null;
+  for (const { tag } of ranked) {
+    const hit = matchTag(tag);
+    if (hit) return hit;
+  }
+  return null;
+}
+
+/**
+ * Best locale for one language tag: an exact regional match (`de-ch` → de-CH),
+ * else the base language (`de-at` → de, `fr-ch` → fr). Swiss German dialect
+ * tags (`gsw`, `gsw-CH`) map to de-CH: readers of Schweizerdeutsch write
+ * Swiss Standard German.
+ */
+function matchTag(tag: string): Locale | null {
+  const exact = LOCALES.find((l) => l.toLowerCase() === tag);
+  if (exact) return exact;
+  const [lang] = tag.split('-');
+  if (lang === 'gsw') return 'de-CH';
+  return isLocale(lang) ? lang : null;
 }
 
 /**

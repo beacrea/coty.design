@@ -1,7 +1,8 @@
 <script lang="ts">
   import LangText from '../LangText.svelte';
   import { theme } from '../../stores/theme';
-  import { navigateTo, t, href, locale } from '../../stores/router';
+  import { navigateTo, t, href, locale, formatLocale } from '../../stores/router';
+  import { formatIsoDate } from '../../lib/i18n/regional';
   import type { Claim } from '../../lib/doctrine';
   import { sortEvidence, getTierColor, getTierColorDark, getRoleColor, getRoleColorDark } from '../../lib/doctrine';
   import StatusBadge from './StatusBadge.svelte';
@@ -35,10 +36,10 @@
     return $t.doctrine.roles[role] ?? role;
   }
 
-  function formatCitation(ev: { sourceAuthor?: string; sourceDate?: string }): string {
+  function formatCitation(ev: { sourceAuthor?: string; sourceDate?: string }, fmt: string): string {
     const parts: string[] = [];
     if (ev.sourceAuthor) parts.push(ev.sourceAuthor);
-    if (ev.sourceDate) parts.push(ev.sourceDate);
+    if (ev.sourceDate) parts.push(formatIsoDate(ev.sourceDate, fmt));
     return parts.join(', ');
   }
 </script>
@@ -126,8 +127,8 @@
                 <cite lang={sourceLang}>{ev.sourceTitle}</cite>
               {/if}
             </h3>
-            {#if formatCitation(ev)}
-              <p class="ev-citation">{formatCitation(ev)}</p>
+            {#if formatCitation(ev, $formatLocale)}
+              <p class="ev-citation">{formatCitation(ev, $formatLocale)}</p>
             {/if}
             {#if ev.sourceUrl}
               <p class="ev-url"><a href={ev.sourceUrl} target="_blank" rel="noopener noreferrer">{ev.sourceUrl}</a></p>

@@ -15,14 +15,14 @@
       <li>
         <a
           href={localizePath($basePath, code)}
-          hreflang={code}
-          lang={code}
+          hreflang={LOCALE_META[code].htmlLang}
+          lang={LOCALE_META[code].htmlLang}
           title={LOCALE_META[code].nativeName}
           aria-current={code === $locale ? 'page' : undefined}
           data-route
           on:click={() => remember(code)}
         >
-          <span aria-hidden="true">{code.toUpperCase()}</span>
+          <span aria-hidden="true">{LOCALE_META[code].switcherLabel}</span>
           <span class="sr-only">{LOCALE_META[code].nativeName}</span>
         </a>
       </li>

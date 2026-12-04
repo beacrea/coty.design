@@ -15,7 +15,7 @@ import { syncDoctrine } from './routes/sync-doctrine.js';
 import { logAgentVisit, initAnalyticsDb } from './middleware/analytics.js';
 import { registerRoute, mountRegisteredRoutes } from './lib/routes.js';
 import { resolvePageMeta, injectMetaTags, injectDoctrinePage, getIndexHtml, HOME_META, NOT_FOUND_META, loadDoctrine } from './lib/og-meta.js';
-import { TRANSLATED_LOCALES, LOCALE_META, localizedAsset, parseLocalePath, negotiateLocale } from '../src/lib/i18n/locales.js';
+import { TRANSLATED_LOCALES, LOCALE_META, isLocale, localePrefix, localizedAsset, parseLocalePath, negotiateLocale } from '../src/lib/i18n/locales.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -57,19 +57,20 @@ registerRoute({ path: '/doctrine', method: 'get', handlers: [], noindex: false, 
 registerRoute({ path: '/llms.txt', method: 'get', handlers: [serveLlmsTxt], noindex: false, changefreq: 'monthly', priority: 0.8 });
 registerRoute({ path: '/llms-full.txt', method: 'get', handlers: [serveLlmsFullTxt], noindex: false, changefreq: 'monthly', priority: 0.7 });
 for (const locale of TRANSLATED_LOCALES) {
-  registerRoute({ path: `/${locale}`, method: 'get', handlers: [], noindex: false, changefreq: 'monthly', priority: 0.9, mountManually: true });
-  registerRoute({ path: `/${locale}/doctrine`, method: 'get', handlers: [], noindex: false, changefreq: 'monthly', priority: 0.7, mountManually: true });
-  registerRoute({ path: `/${locale}/llms.txt`, method: 'get', handlers: [llmsTxtHandler(locale)], noindex: false, changefreq: 'monthly', priority: 0.7 });
-  registerRoute({ path: `/${locale}/llms-full.txt`, method: 'get', handlers: [llmsFullTxtHandler(locale)], noindex: false, changefreq: 'monthly', priority: 0.6 });
+  const prefix = localePrefix(locale);
+  registerRoute({ path: prefix, method: 'get', handlers: [], noindex: false, changefreq: 'monthly', priority: 0.9, mountManually: true });
+  registerRoute({ path: `${prefix}/doctrine`, method: 'get', handlers: [], noindex: false, changefreq: 'monthly', priority: 0.7, mountManually: true });
+  registerRoute({ path: `${prefix}/llms.txt`, method: 'get', handlers: [llmsTxtHandler(locale)], noindex: false, changefreq: 'monthly', priority: 0.7 });
+  registerRoute({ path: `${prefix}/llms-full.txt`, method: 'get', handlers: [llmsFullTxtHandler(locale)], noindex: false, changefreq: 'monthly', priority: 0.6 });
 }
 
 // Localized doctrine JSON-LD for the client (English stays a static file in public/).
 for (const locale of TRANSLATED_LOCALES) {
-  app.get(`/${locale}/doctrine.jsonld`, (_req, res) => {
+  app.get(localizedAsset('doctrine.jsonld', locale), (_req, res) => {
     res.setHeader('Content-Type', 'application/ld+json; charset=utf-8');
-    res.setHeader('Content-Language', locale);
+    res.setHeader('Content-Language', LOCALE_META[locale].htmlLang);
     res.setHeader('Cache-Control', 'public, max-age=300');
-    res.send(JSON.stringify({ ...loadDoctrine(locale), inLanguage: locale }));
+    res.send(JSON.stringify({ ...loadDoctrine(locale), inLanguage: LOCALE_META[locale].htmlLang }));
   });
 }
 
@@ -80,7 +81,7 @@ app.get('/sitemap.xml', serveSitemap);
 app.get('/api/dossier-preview', (req, res) => {
   res.setHeader('X-Robots-Tag', 'noindex, nofollow');
   const lang = String(req.query.lang ?? 'en');
-  serveDossier(req, res, (TRANSLATED_LOCALES as string[]).includes(lang) ? (lang as typeof TRANSLATED_LOCALES[number]) : 'en');
+  serveDossier(req, res, isLocale(lang) ? lang : 'en');
 });
 
 app.use('/.well-known', express.static(path.resolve(__dirname, '../public/.well-known'), {
@@ -94,7 +95,7 @@ app.use(localeRedirectMiddleware);
 if (process.env.NODE_ENV === 'production') {
   const distPath = path.resolve(__dirname, '../dist');
 
-  app.get(['/', ...TRANSLATED_LOCALES.map((l) => `/${l}`)], (req, res, next) => {
+  app.get(['/', ...TRANSLATED_LOCALES.map(localePrefix)], (req, res, next) => {
     if (res.locals.isAIAgent) {
       // Agents aren't redirected; on `/` they get the dossier in their Accept-Language instead.
       const { locale } = parseLocalePath(req.path);
@@ -153,7 +154,7 @@ if (process.env.NODE_ENV === 'production') {
     root: path.resolve(__dirname, '..'),
   });
 
-  app.get(['/', ...TRANSLATED_LOCALES.map((l) => `/${l}`)], (req, res, next) => {
+  app.get(['/', ...TRANSLATED_LOCALES.map(localePrefix)], (req, res, next) => {
     if (res.locals.isAIAgent) {
       // Agents aren't redirected; on `/` they get the dossier in their Accept-Language instead.
       const { locale } = parseLocalePath(req.path);

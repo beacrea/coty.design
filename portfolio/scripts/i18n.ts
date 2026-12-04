@@ -10,7 +10,7 @@
  * re-stamped; it never blesses a translation of text it didn't hand out.
  */
 import fs from 'fs';
-import { TRANSLATED_LOCALES, isLocale, type Locale } from '../src/lib/i18n/locales.js';
+import { AUTHORED_TRANSLATED_LOCALES as TRANSLATED_LOCALES, isDerivedLocale, isLocale, type Locale } from '../src/lib/i18n/locales.js';
 import {
   SOURCES,
   auditOverlay,
@@ -30,6 +30,7 @@ function loadSource(kind: ContentKind): unknown {
 
 function parseTarget(kind?: string, locale?: string): [ContentKind, Locale] {
   if (!kind || !KINDS.includes(kind as ContentKind)) throw new Error(`kind must be one of: ${KINDS.join(', ')}`);
+  if (isLocale(locale) && isDerivedLocale(locale)) throw new Error(`${locale} is derived from another locale (see src/lib/i18n/regional.ts); edit that locale's overlay instead`);
   if (!isLocale(locale) || locale === 'en') throw new Error(`locale must be one of: ${TRANSLATED_LOCALES.join(', ')}`);
   return [kind as ContentKind, locale];
 }

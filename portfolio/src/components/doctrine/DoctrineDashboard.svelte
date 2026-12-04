@@ -1,7 +1,7 @@
 <script lang="ts">
   import LangText from '../LangText.svelte';
   import { theme } from '../../stores/theme';
-  import { t, href, locale } from '../../stores/router';
+  import { t, href, formatLocale } from '../../stores/router';
   import { formatDate } from '../../lib/i18n/messages';
   import LanguageSwitcher from '../LanguageSwitcher.svelte';
   import type { DoctrineData } from '../../lib/doctrine';
@@ -26,7 +26,7 @@
     <div class="doctrine-meta">
       <span>v{data.version.replace('v', '')}</span>
       <span>·</span>
-      <span>{$t.doctrine.updated(formatDate(data.dateModified, $locale))}</span>
+      <span>{$t.doctrine.updated(formatDate(data.dateModified, $formatLocale))}</span>
       <span>·</span>
       <span>{$t.doctrine.reviewShort(data.reviewCadence)}</span>
     </div>

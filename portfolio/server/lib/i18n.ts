@@ -19,7 +19,8 @@ import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import type { Locale } from '../../src/lib/i18n/locales.js';
+import { authoredLocale, isDerivedLocale, type Locale } from '../../src/lib/i18n/locales.js';
+import { deriveRegional } from '../../src/lib/i18n/regional.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '../..');
@@ -194,6 +195,8 @@ function mtime(file: string): number {
  */
 export function loadLocalized<T>(kind: ContentKind, locale: Locale, loadSource: () => T): T {
   if (locale === 'en') return loadSource();
+  // Regional variants (de-CH) have no overlay: derive from their authored locale.
+  if (isDerivedLocale(locale)) return deriveRegional(loadLocalized(kind, authoredLocale(locale), loadSource), locale);
   const stamp = `${mtime(SOURCES[kind])}:${mtime(overlayPath(kind, locale))}`;
   const cacheKey = `${kind}:${locale}`;
   const hit = cache.get(cacheKey);
