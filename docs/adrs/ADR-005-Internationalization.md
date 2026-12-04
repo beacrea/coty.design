@@ -60,6 +60,7 @@ The portfolio targets Swiss, German, Austrian, and broader Central European audi
    - Direction (bidi) is out of scope while every locale is LTR; add tests before adding an RTL locale.
    - `npm run i18n:w3c` (`scripts/w3c-i18n-check.mjs`, in CI after the build) emulates the checker's per-page tests on `dist/`: charset within the first 1024 bytes, no BOM, well-formed `lang`, hreflang self-reference, `x-default`, reciprocity and target-language agreement, canonical.
    - After deploying, also run the public URLs through the W3C Internationalization Checker (https://validator.w3.org/i18n-checker/) for what depends on the host: the `Content-Type` charset and `Content-Language` headers.
+     Done on 2026-12-04 for the Replit deploy: all six locale homepages report no issues (`portfolio/content/i18n/reviews/2026-12-04-live-deploy.md`). Repeat it after moving to a new host.
 
 8. **Regional variants are derived, not translated (v1.1).**
    `de-CH` (`/de-ch`) is built from `de` by rule-based transforms (`src/lib/i18n/regional.ts`): ß → ss, „…“ → «…», ‚…‘ → ‹…›, 4.867 → 4’867.
@@ -95,6 +96,8 @@ The portfolio targets Swiss, German, Austrian, and broader Central European audi
   Reintroduce UA-based serving with an edge function if needed.
 
 ## Migration checklist (off Replit)
+
+The current Replit deploy (Express) is verified in `portfolio/content/i18n/reviews/2026-12-04-live-deploy.md`. Use that record as the acceptance list for the new host: the same URLs, status codes, headers, and redirects.
 
 - [ ] Deploy `portfolio/dist` (static) or run `npm start` (Express) on the new host.
 - [ ] Configure trailing-slash behavior for `/de`, `/fr` (see Consequences).
