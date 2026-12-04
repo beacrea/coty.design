@@ -9,7 +9,7 @@
     },
     "description": {
       "h": "7bf563ff55",
-      "t": "Un ensemble structuré d’affirmations sur la manière dont le développement assisté par l’IA modifie la nature du travail. Chacune s’accompagne d’hypothèses explicites, de preuves et de contre-preuves, ainsi que de critères d’évaluation. Les preuves sont classées sur une grille de qualité à 4 niveaux : A = travaux évalués par les pairs ou benchmarks, B = recherche d’éditeurs avec méthodologie, C = journalisme de qualité, D = anecdotes. Une affirmation est promue ou rétrogradée selon des seuils explicites ; lorsque les résultats divergent selon le contexte, une règle de scission s’applique."
+      "t": "Un ensemble structuré d’affirmations sur la manière dont le développement assisté par l’IA modifie la nature du travail. Chacune s’accompagne d’hypothèses explicites, de preuves et de contre-preuves, ainsi que de critères d’évaluation. Les preuves sont classées sur une grille de qualité à 4 niveaux : A = travaux évalués par les pairs ou bancs d’essai, B = recherche d’éditeurs avec méthodologie, C = journalisme de qualité, D = anecdotes. Une affirmation est promue ou rétrogradée selon des seuils explicites ; lorsque les résultats divergent selon le contexte, une règle de scission s’applique."
     },
     "status": {
       "h": "fc3459491f",
@@ -101,7 +101,7 @@
     },
     "claims[#claim-1].observations[0].notes[0]": {
       "h": "01ae732b26",
-      "t": "Nouvelles preuves de niveau A portant sur le mécanisme. Yeverechyahu et al. (arXiv:2409.08379), à partir d’une expérience naturelle causale opposant Python et R, montrent que Copilot accroît les contributions open source de 28-40 %, l’essentiel relevant de l’incrémental plutôt que du substantiel. Liu et al. (304k commits) constatent que plus de 15 % des commits produits par l’IA introduisent des problèmes : le coût se reporte sur la vérification."
+      "t": "Nouvelles preuves de niveau A portant sur le mécanisme. Yeverechyahu et al. (arXiv:2409.08379), à partir d’une expérience naturelle causale opposant Python et R, montrent que Copilot accroît les contributions aux logiciels à code source ouvert de 28-40 %, l’essentiel relevant de l’incrémental plutôt que du substantiel. Liu et al. (304k commits) constatent que plus de 15 % des validations de code produites par l’IA introduisent des problèmes : le coût se reporte sur la vérification."
     },
     "claims[#claim-1].observations[0].notes[1]": {
       "h": "72114c2d00",
@@ -109,7 +109,7 @@
     },
     "claims[#claim-1].observations[0].notes[2]": {
       "h": "284784cf8e",
-      "t": "Limite de périmètre : l’exécution bon marché se vérifie surtout sur des projets greenfield et s’érode en production contrainte (Constraint Decay, arXiv:2605.06445 : le taux d’assertions réussies chute d’environ 30 points entre la tâche de référence et la tâche entièrement spécifiée). Signal de freinage : la délégation complète des tâches plafonne à 0-20 % (Anthropic Agentic Coding Trends)."
+      "t": "Limite de périmètre : l’exécution bon marché se vérifie surtout sur des projets entièrement nouveaux et s’érode en production contrainte (Constraint Decay, arXiv:2605.06445 : le taux d’assertions réussies chute d’environ 30 points entre la tâche de référence et la tâche entièrement spécifiée). Signal de freinage : la délégation complète des tâches plafonne à 0-20 % (Anthropic Agentic Coding Trends)."
     },
     "claims[#claim-1].observations[0].notes[3]": {
       "h": "6e9ada226a",
@@ -185,11 +185,11 @@
     },
     "claims[#claim-1].evidence[14].summary": {
       "h": "ffeef4f282",
-      "t": "Expérience naturelle causale (Python pris en charge par Copilot, R non) : l’accès à Copilot augmente les contributions open source de 28-40 %, et les contributions incrémentales progressent nettement plus que les contributions substantielles. C’est la preuve la plus solide, sur le mécanisme lui-même, que le coût d’exécution baisse et que la valeur se concentre sur le choix de ce qu’il faut construire."
+      "t": "Expérience naturelle causale (Python pris en charge par Copilot, R non) : l’accès à Copilot augmente les contributions aux logiciels à code source ouvert de 28-40 %, et les contributions incrémentales progressent nettement plus que les contributions substantielles. C’est la preuve la plus solide, sur le mécanisme lui-même, que le coût d’exécution baisse et que la valeur se concentre sur le choix de ce qu’il faut construire."
     },
     "claims[#claim-1].evidence[15].summary": {
       "h": "a86176ca3f",
-      "t": "Analyse de 304k commits produits par l’IA : chez chaque assistant, plus de 15 % des commits introduisent au moins un problème, et 24,2 % de ces problèmes subsistent jusqu’à HEAD. Soutien proche du mécanisme : quand l’exécution coûte moins, le coût se reporte sur la vérification et la maintenance."
+      "t": "Analyse de 304k commits produits par l’IA : chez chaque assistant, plus de 15 % des validations de code introduisent au moins un problème, et 24,2 % de ces problèmes subsistent jusqu’à HEAD. Soutien proche du mécanisme : quand l’exécution coûte moins, le coût se reporte sur la vérification et la maintenance."
     },
     "claims[#claim-1].evidence[16].summary": {
       "h": "aec7a24f71",
@@ -197,7 +197,7 @@
     },
     "claims[#claim-1].evidence[17].summary": {
       "h": "d69470d1f5",
-      "t": "Entre la tâche de référence et la tâche entièrement spécifiée, les configurations performantes perdent en moyenne 30 points de taux d’assertions réussies : l’avantage de l’exécution bon marché s’amenuise dans une production chargée de conventions. Objection de périmètre, que l’on peut circonscrire (greenfield vs production contrainte) ; pas de rétrogradation."
+      "t": "Entre la tâche de référence et la tâche entièrement spécifiée, les configurations performantes perdent en moyenne 30 points de taux d’assertions réussies : l’avantage de l’exécution bon marché s’amenuise dans une production chargée de conventions. Objection de périmètre, que l’on peut circonscrire (projet entièrement nouveau vs production contrainte) ; pas de rétrogradation."
     },
     "claims[#claim-1].evidence[18].summary": {
       "h": "3cb082e494",
@@ -273,7 +273,7 @@
     },
     "claims[#claim-2].observations[1].notes[1]": {
       "h": "13a9b410ea",
-      "t": "Les frameworks d’agents (LangChain, CrewAI, Anthropic SDK) exigent tous des schémas explicites d’outils et de ressources. Un agent qui ne partage pas d’ontologie avec son environnement échoue de façon systématique."
+      "t": "Les cadres logiciels pour agents (LangChain, CrewAI, Anthropic SDK) exigent tous des schémas explicites d’outils et de ressources. Un agent qui ne partage pas d’ontologie avec son environnement échoue de façon systématique."
     },
     "claims[#claim-2].observations[1].notes[2]": {
       "h": "f5866947ce",
@@ -293,7 +293,7 @@
     },
     "claims[#claim-2].evidence[3].summary": {
       "h": "9716b37fa1",
-      "t": "Article académique qui formalise les workflows où la spécification fait office de source. Établit le lien avec la programmation par contrat (Design by Contract). Vocabulaires, invariants et contraintes y constituent le « vrai » système, le code n’en étant qu’un sous-produit compilé. Première source de niveau A pour l’affirmation 2. Les agents de codage LLM tirent un bénéfice considérable du SDD, car des spécifications structurées réduisent l’ambiguïté."
+      "t": "Article académique qui formalise les flux de travail où la spécification fait office de source. Établit le lien avec la programmation par contrat (Design by Contract). Vocabulaires, invariants et contraintes y constituent le « vrai » système, le code n’en étant qu’un sous-produit compilé. Première source de niveau A pour l’affirmation 2. Les agents de codage LLM tirent un bénéfice considérable du SDD, car des spécifications structurées réduisent l’ambiguïté."
     },
     "claims[#claim-2].evidence[4].summary": {
       "h": "f3c5387d58",
@@ -333,7 +333,7 @@
     },
     "claims[#claim-2].evidence[13].summary": {
       "h": "b5230e9cfa",
-      "t": "Une référence mono-agent solide fait jeu égal avec les workflows multi-agents. Objection circonscriptible, avec la même réserve que pour Tran & Kiela : elle porte sur l’économie de l’orchestration multi-agents, non sur le mécanisme d’ontologie partagée."
+      "t": "Une référence mono-agent solide fait jeu égal avec les flux de travail multi-agents. Objection circonscriptible, avec la même réserve que pour Tran & Kiela : elle porte sur l’économie de l’orchestration multi-agents, non sur le mécanisme d’ontologie partagée."
     },
     "claims[#claim-2].evidence[14].summary": {
       "h": "cf902f57b5",
@@ -445,7 +445,7 @@
     },
     "claims[#claim-3].evidence[9].summary": {
       "h": "4afaafd6f6",
-      "t": "L’article Codex/HumanEval. Introduit un benchmark de correction fonctionnelle (164 problèmes). Montre que les spécifications en langage naturel ne contraignent pas suffisamment la correction : un code d’apparence juste ne l’est souvent pas. Multiplier les échantillons aide, sans combler l’écart."
+      "t": "L’article Codex/HumanEval. Introduit un banc d’essai de correction fonctionnelle (164 problèmes). Montre que les spécifications en langage naturel ne contraignent pas suffisamment la correction : un code d’apparence juste ne l’est souvent pas. Multiplier les échantillons aide, sans combler l’écart."
     },
     "claims[#claim-3].evidence[10].summary": {
       "h": "5d9913cc16",
@@ -457,7 +457,7 @@
     },
     "claims[#claim-3].evidence[12].summary": {
       "h": "8f6a5f1999",
-      "t": "Avec des prompts vagues, le score est de 54,80 %, contre 70,80 % avec des spécifications complètes, soit une pénalité d’environ 16 points sur Sonnet 4.5 ; un dispositif tenant compte de l’incertitude ramène à la parité (69,40 %, p=0.458 par rapport à FULL). Preuve directe, sur le mécanisme, que l’ambiguïté dégrade le résultat et qu’une clarification explicite le rétablit."
+      "t": "Avec des requêtes vagues, le score est de 54,80 %, contre 70,80 % avec des spécifications complètes, soit une pénalité d’environ 16 points sur Sonnet 4.5 ; un dispositif tenant compte de l’incertitude ramène à la parité (69,40 %, p=0.458 par rapport à FULL). Preuve directe, sur le mécanisme, que l’ambiguïté dégrade le résultat et qu’une clarification explicite le rétablit."
     },
     "claims[#claim-3].evidence[13].summary": {
       "h": "2920265219",
@@ -465,7 +465,7 @@
     },
     "claims[#claim-3].evidence[14].summary": {
       "h": "a5f2a2d7a6",
-      "t": "Un guidage par la spécification améliore le Pass@1 de 29,60 % à 93,55 % en relatif, sur 4 LLM et 5 benchmarks (gain de 55,67 % sur APPS par rapport à la meilleure référence). ICSE 2026. Soutien direct, sur le mécanisme : des spécifications plus nettes augmentent fortement la correction."
+      "t": "Un guidage par la spécification améliore le Pass@1 de 29,60 % à 93,55 % en relatif, sur 4 LLM et 5 bancs d’essai (gain de 55,67 % sur APPS par rapport à la meilleure référence). ICSE 2026. Soutien direct, sur le mécanisme : des spécifications plus nettes augmentent fortement la correction."
     },
     "claims[#claim-3].evidence[15].summary": {
       "h": "35ed34ac66",
@@ -477,7 +477,7 @@
     },
     "claims[#claim-3].evidence[17].summary": {
       "h": "44dfe77198",
-      "t": "Les développeurs expérimentés contraignent et spécifient délibérément au lieu de rédiger des prompts libres. Soutien contextuel : pour les praticiens, la spécification précise est la discipline qui permet de garder la maîtrise."
+      "t": "Les développeurs expérimentés contraignent et spécifient délibérément au lieu de rédiger des requêtes libres. Soutien contextuel : pour les praticiens, la spécification précise est la discipline qui permet de garder la maîtrise."
     },
     "claims[#claim-4].title": {
       "h": "2d7dcbd799",
@@ -533,11 +533,11 @@
     },
     "claims[#claim-4].observations[1].notes[0]": {
       "h": "05185f789d",
-      "t": "« Planifier, puis exécuter » est désormais le schéma par défaut des workflows agentiques. Le mode planification de Claude Code, les agents de type Devin et Copilot Workspace séparent tous structurellement la personne qui définit l’intention et les contraintes de l’agent qui exécute. L’autorité revient de façon manifeste à celui qui fixe le plan et les critères d’acceptation."
+      "t": "« Planifier, puis exécuter » est désormais le schéma par défaut des flux de travail agentiques. Le mode planification de Claude Code, les agents de type Devin et Copilot Workspace séparent tous structurellement la personne qui définit l’intention et les contraintes de l’agent qui exécute. L’autorité revient de façon manifeste à celui qui fixe le plan et les critères d’acceptation."
     },
     "claims[#claim-4].observations[1].notes[1]": {
       "h": "ddb9bddf20",
-      "t": "Le développement piloté par les spécifications est passé du statut de « schéma intéressant » à celui de « pratique largement débattue » (Thoughtworks, Fowler, éditeurs qui conçoivent des workflows centrés sur la spécification)."
+      "t": "Le développement piloté par les spécifications est passé du statut de « schéma intéressant » à celui de « pratique largement débattue » (Thoughtworks, Fowler, éditeurs qui conçoivent des flux de travail centrés sur la spécification)."
     },
     "claims[#claim-4].observations[1].notes[2]": {
       "h": "148a02db3d",
@@ -573,7 +573,7 @@
     },
     "claims[#claim-4].evidence[7].summary": {
       "h": "9716b37fa1",
-      "t": "Article académique qui formalise les workflows où la spécification fait office de source. Établit le lien avec la programmation par contrat (Design by Contract). Vocabulaires, invariants et contraintes y constituent le « vrai » système, le code n’en étant qu’un sous-produit compilé. Première source de niveau A pour l’affirmation 2. Les agents de codage LLM tirent un bénéfice considérable du SDD, car des spécifications structurées réduisent l’ambiguïté."
+      "t": "Article académique qui formalise les flux de travail où la spécification fait office de source. Établit le lien avec la programmation par contrat (Design by Contract). Vocabulaires, invariants et contraintes y constituent le « vrai » système, le code n’en étant qu’un sous-produit compilé. Première source de niveau A pour l’affirmation 2. Les agents de codage LLM tirent un bénéfice considérable du SDD, car des spécifications structurées réduisent l’ambiguïté."
     },
     "claims[#claim-4].evidence[8].summary": {
       "h": "624ee47f25",
@@ -589,7 +589,7 @@
     },
     "claims[#claim-4].evidence[11].summary": {
       "h": "778f3dc002",
-      "t": "Nature Communications. Analyse empirique de 3 765 benchmarks d’IA. Les benchmarks ne se contentent pas de mesurer le progrès : ils l’orientent. Analogie directe avec la conception de harnais : qui définit les critères d’évaluation décide de ce que « gagner » veut dire."
+      "t": "Nature Communications. Analyse empirique de 3 765 bancs d’essai d’IA. Ces bancs d’essai ne se contentent pas de mesurer le progrès : ils l’orientent. Analogie directe avec la conception de harnais : qui définit les critères d’évaluation décide de ce que « gagner » veut dire."
     },
     "claims[#claim-4].evidence[12].summary": {
       "h": "b80b14596d",
@@ -633,7 +633,7 @@
     },
     "claims[#claim-5a].statement": {
       "h": "63b2288288",
-      "t": "Dans les projets greenfield, les startups et les petites équipes, l’IA rend les fonctions d’exécution étroitement définies non rentables plus vite qu’elle ne crée de nouveaux rôles spécialisés. La demande se déplace vers des généralistes capables de jugement architectural."
+      "t": "Dans les projets entièrement nouveaux, les jeunes entreprises et les petites équipes, l’IA rend les fonctions d’exécution étroitement définies non rentables plus vite qu’elle ne crée de nouveaux rôles spécialisés. La demande se déplace vers des généralistes capables de jugement architectural."
     },
     "claims[#claim-5a].rationale": {
       "h": "c627cbcc3b",
@@ -645,7 +645,7 @@
     },
     "claims[#claim-5a].supportingSignals[1]": {
       "h": "b199c0ef6e",
-      "t": "Dans les startups et les petites équipes produit, les retours de terrain décrivent de façon constante des rôles au périmètre de plus en plus large."
+      "t": "Dans les jeunes entreprises et les petites équipes produit, les retours de terrain décrivent de façon constante des rôles au périmètre de plus en plus large."
     },
     "claims[#claim-5a].supportingSignals[2]": {
       "h": "0fd1e30ef5",
@@ -681,7 +681,7 @@
     },
     "claims[#claim-5a].observations[0].notes[2]": {
       "h": "eca2b32688",
-      "t": "La lacune principale demeure : aucune étude de niveau A n’isole le mécanisme de convergence dans les projets greenfield ou les petites équipes. Plusieurs sources nuancent le propos (Giray : « redéfinir plutôt que remplacer » ; IEEE : 61 % des employeurs ne remplacent pas les postes de débutants) et contredisent la notion forte d’obsolescence."
+      "t": "La lacune principale demeure : aucune étude de niveau A n’isole le mécanisme de convergence dans les projets entièrement nouveaux ou les petites équipes. Plusieurs sources nuancent le propos (Giray : « redéfinir plutôt que remplacer » ; IEEE : 61 % des employeurs ne remplacent pas les postes de débutants) et contredisent la notion forte d’obsolescence."
     },
     "claims[#claim-5a].observations[0].notes[3]": {
       "h": "e8070bde50",
@@ -781,7 +781,7 @@
     },
     "claims[#claim-5b].challenges[2]": {
       "h": "0ea5f8d700",
-      "t": "Certaines entreprises font état d’une *hausse* des recrutements juniors pour des rôles assistés par l’IA (annotation de données, prompt engineering, validation)."
+      "t": "Certaines entreprises font état d’une *hausse* des recrutements juniors pour des rôles assistés par l’IA (annotation de données, ingénierie des requêtes, validation)."
     },
     "claims[#claim-5b].evaluationCriteria[0]": {
       "h": "4e74ff42a3",
@@ -897,7 +897,7 @@
     },
     "claims[#claim-5c].challenges[2]": {
       "h": "2d4d9a4c1b",
-      "t": "Certaines entreprises recrutent davantage de juniors pour des rôles assistés par l’IA (validation, annotation de données, rédaction de prompts et de spécifications)."
+      "t": "Certaines entreprises recrutent davantage de juniors pour des rôles assistés par l’IA (validation, annotation de données, rédaction de requêtes et de spécifications)."
     },
     "claims[#claim-5c].evaluationCriteria[0]": {
       "h": "5664a52ae5",
@@ -1161,7 +1161,7 @@
     },
     "evidenceQualityRubric[0].description": {
       "h": "e2b787f57c",
-      "t": "Travaux évalués par les pairs ou prépublications solides avec méthodes et données ; jeux de données et benchmarks officiels."
+      "t": "Travaux évalués par les pairs ou prépublications solides avec méthodes et données ; jeux de données et bancs d’essai officiels."
     },
     "evidenceQualityRubric[1].description": {
       "h": "1e2403d6fa",

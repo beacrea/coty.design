@@ -33,11 +33,11 @@
     },
     "identity.description": {
       "h": "d53fa3cc62",
-      "t": "Architecte produit, technologue et cofondateur d’Underline. Il définit la manière dont des produits complexes s’articulent — stratégie, comportement de l’IA, workflows et règles d’interface — pour que les plateformes puissent grandir sans perdre leur cohérence. Profil d’architecte-opérationnel : il fixe la forme du système, en communique les règles et vérifie qu’elles tiennent dans la pratique."
+      "t": "Architecte produit, technologue et cofondateur d’Underline. Il définit la manière dont des produits complexes s’articulent — stratégie, comportement de l’IA, flux de travail et règles d’interface — pour que les plateformes puissent grandir sans perdre leur cohérence. Profil d’architecte-opérationnel : il fixe la forme du système, en communique les règles et vérifie qu’elles tiennent dans la pratique."
     },
     "identity.simultaneousModes[0]": {
       "h": "711c92ccfa",
-      "t": "Architecte de design systems (infrastructure fondamentale)"
+      "t": "Architecte de systèmes de design (infrastructure fondamentale)"
     },
     "identity.simultaneousModes[1]": {
       "h": "ec4a813279",
@@ -65,7 +65,7 @@
     },
     "geographicJourney[0].context": {
       "h": "beb81263ab",
-      "t": "Y est né et a grandi ; très impliqué dans l’écosystème local des startups et du design"
+      "t": "Y est né et a grandi ; très impliqué dans l’écosystème local des jeunes entreprises et du design"
     },
     "geographicJourney[1].location": {
       "h": "a147fdf657",
@@ -157,7 +157,7 @@
     },
     "careerTimeline[1].significance": {
       "h": "3c2a54edba",
-      "t": "Startup matérielle incubée chez Think Big Partners, dans le quartier artistique Crossroads de Kansas City. Elle développait des supports de caméra stabilisés par robotique, afin de mettre les outils de tournage professionnels à la portée des créateurs indépendants. Présentée dans la série vidéo « [Startups: Made in Kansas City]{lang=en} »."
+      "t": "Entreprise de matériel en démarrage, incubée chez Think Big Partners, dans le quartier artistique Crossroads de Kansas City. Elle développait des supports de caméra stabilisés par robotique, afin de mettre les outils de tournage professionnels à la portée des créateurs indépendants. Présentée dans la série vidéo « [Startups: Made in Kansas City]{lang=en} »."
     },
     "careerTimeline[2].phase": {
       "h": "1824d7ffd7",
@@ -229,7 +229,7 @@
     },
     "careerTimeline[4].significance": {
       "h": "d5ef0a8067",
-      "t": "Startup d’analyse sportive de Kansas City, bâtie sur la plateforme d’informatique cognitive IBM Watson. Elle analysait les données de performance des joueurs de la NFL (ligue professionnelle de football américain) pour le fantasy football — un jeu de gestion d’équipe virtuelle très répandu aux États-Unis — puis, après un pivot, s’est tournée vers la réduction des blessures dans le sport au lycée grâce à la vision par ordinateur. Le partenariat formel avec IBM Watson prévoyait un interlocuteur dédié. La campagne Kickstarter a atteint son objectif de financement en 24 heures, avec une couverture dans les grands médias tech. C’est le premier travail substantiel de Beasley sur un produit d’IA : des applications d’informatique cognitive dès 2015, bien avant la vague actuelle de l’IA."
+      "t": "Jeune entreprise d’analyse sportive de Kansas City, bâtie sur la plateforme d’informatique cognitive IBM Watson. Elle analysait les données de performance des joueurs de la NFL (ligue professionnelle de football américain) pour le fantasy football — un jeu de gestion d’équipe virtuelle très répandu aux États-Unis — puis, après un pivot, s’est tournée vers la réduction des blessures dans le sport au lycée grâce à la vision par ordinateur. Le partenariat formel avec IBM Watson prévoyait un interlocuteur dédié. La campagne Kickstarter a atteint son objectif de financement en 24 heures, avec une couverture dans les grands médias tech. C’est le premier travail substantiel de Beasley sur un produit d’IA : des applications d’informatique cognitive dès 2015, bien avant la vague actuelle de l’IA."
     },
     "careerTimeline[4].achievements[0]": {
       "h": "7784ef72ea",
@@ -257,7 +257,7 @@
     },
     "careerTimeline[6].phase": {
       "h": "44909ffae6",
-      "t": "Neighborly : la fintech civique à l’échelle d’une startup financée par le capital-risque"
+      "t": "Neighborly : la fintech civique à l’échelle d’une jeune entreprise financée par le capital-risque"
     },
     "careerTimeline[6].roles[0].title": {
       "h": "847282f247",
@@ -285,7 +285,7 @@
     },
     "careerTimeline[6].achievements[0]": {
       "h": "c64485f21d",
-      "t": "A défini la vision produit et le premier design system d’une plateforme B2B d’analyse d’obligations municipales (2018), éprouvée en interne par une société de gestion de trois personnes qui gérait, en un an, plus de 150 millions de dollars de portefeuilles obligataires"
+      "t": "A défini la vision produit et le premier système de design d’une plateforme B2B d’analyse d’obligations municipales (2018), éprouvée en interne par une société de gestion de trois personnes qui gérait, en un an, plus de 150 millions de dollars de portefeuilles obligataires"
     },
     "careerTimeline[6].achievements[1]": {
       "h": "beb2474c55",
@@ -373,11 +373,11 @@
     },
     "designSystemsExperience.title": {
       "h": "b838a4ba14",
-      "t": "Design systems et technologies du design"
+      "t": "Systèmes de design et technologies du design"
     },
     "designSystemsExperience.positioning": {
       "h": "a09585ac0a",
-      "t": "Pour Beasley, un design system n’est pas une bibliothèque de composants mais une infrastructure produit : vocabulaire sémantique, architecture des tokens, évaluation algorithmique de l’accessibilité (contraste mesuré dans les espaces colorimétriques), contrats de composants, gouvernance, documentation, distribution et adoption y forment un seul système versionné."
+      "t": "Pour Beasley, un système de design n’est pas une bibliothèque de composants mais une infrastructure produit : vocabulaire sémantique, architecture des tokens, évaluation algorithmique de l’accessibilité (contraste mesuré dans les espaces colorimétriques), contrats de composants, gouvernance, documentation, distribution et adoption y forment un seul système versionné."
     },
     "designSystemsExperience.operatingPhilosophy[0]": {
       "h": "344460641a",
@@ -397,7 +397,7 @@
     },
     "designSystemsExperience.operatingPhilosophy[4]": {
       "h": "b8791e69e4",
-      "t": "Encoder la gouvernance dans des règles vérifiables par machine, la CI, les workflows de release et les registres de décisions, afin que la cohérence ne dépende pas d’une revue manuelle continue."
+      "t": "Encoder la gouvernance dans des règles vérifiables par machine, la CI, les flux de travail de publication et les registres de décisions, afin que la cohérence ne dépende pas d’une revue manuelle continue."
     },
     "designSystemsExperience.operatingPhilosophy[5]": {
       "h": "288e6f314e",
@@ -433,11 +433,11 @@
     },
     "designSystemsExperience.capabilities[2].summary": {
       "h": "63ad11b7a8",
-      "t": "Construit des constitutions écrites (chartes de principes au sens de la [Constitutional AI]{lang=en}), des règles lisibles par machine, des registres de décisions d’architecture, des contrats de contribution, des workflows de release protégés, des guides de migration et une validation qui transforme toute dérive non documentée en échec de build."
+      "t": "Construit des constitutions écrites (chartes de principes au sens de la [Constitutional AI]{lang=en}), des règles lisibles par machine, des registres de décisions d’architecture, des contrats de contribution, des flux de travail de publication protégés, des guides de migration et une validation qui transforme toute dérive non documentée en échec de build."
     },
     "designSystemsExperience.capabilities[2].evidence": {
       "h": "62c0e0023f",
-      "t": "Près de 4 ans de gouvernance du design system d’Underline, plus de 30 décisions d’architecture consignées, 20 releases taguées et des migrations encadrées en cas de changements incompatibles."
+      "t": "Près de 4 ans de gouvernance du système de design d’Underline, plus de 30 décisions d’architecture consignées, 20 versions étiquetées et des migrations encadrées en cas de changements incompatibles."
     },
     "designSystemsExperience.capabilities[3].name": {
       "h": "593c3037c6",
@@ -445,7 +445,7 @@
     },
     "designSystemsExperience.capabilities[3].summary": {
       "h": "ecced3068d",
-      "t": "Sépare la création dans l’outil de design de l’autorité du dépôt, valide la synchronisation, préserve l’identité des variables lors des renommages et développe un outillage ciblé lorsque le comportement d’un fournisseur empêche un workflow fiable."
+      "t": "Sépare la création dans l’outil de design de l’autorité du dépôt, valide la synchronisation, préserve l’identité des variables lors des renommages et développe un outillage ciblé lorsque le comportement d’un fournisseur empêche un flux de travail fiable."
     },
     "designSystemsExperience.capabilities[3].evidence": {
       "h": "f149bf7238",
@@ -453,23 +453,23 @@
     },
     "designSystemsExperience.capabilities[4].name": {
       "h": "97d41c6a88",
-      "t": "Distribution et release engineering"
+      "t": "Distribution et ingénierie des versions"
     },
     "designSystemsExperience.capabilities[4].summary": {
       "h": "508cd9cb1b",
-      "t": "Transforme une source canonique unique de tokens résolus en formats consommables, avec versionnage indépendant, imports sélectifs, sélection du mode de couleurs à l’exécution, changelogs générés, ainsi que validation et releases automatisées."
+      "t": "Transforme une source canonique unique de tokens résolus en formats consommables, avec versionnage indépendant, imports sélectifs, sélection du mode de couleurs à l’exécution, changelogs générés, ainsi que validation et publications automatisées."
     },
     "designSystemsExperience.capabilities[4].evidence": {
       "h": "01964b16e4",
-      "t": "Paquets Underline pour DTCG, CSS, JavaScript, Tailwind et un adaptateur shadcn/ui, appuyés par 6 workflows de CI et de release."
+      "t": "Paquets Underline pour DTCG, CSS, JavaScript, Tailwind et un adaptateur shadcn/ui, appuyés par 6 flux de travail de CI et de publication."
     },
     "designSystemsExperience.capabilities[5].name": {
       "h": "2e32a55019",
-      "t": "Spécification et ingénierie open source"
+      "t": "Spécification et ingénierie de logiciels à code source ouvert"
     },
     "designSystemsExperience.capabilities[5].summary": {
       "h": "fcebf67bbc",
-      "t": "Rédige des spécifications ciblées privilégiant la compatibilité et un outillage TypeScript, avec des non-objectifs explicites, des diagnostics stables, des contrats typés, des suites de tests, l’automatisation des releases et une documentation axée sur la pédagogie."
+      "t": "Rédige des spécifications ciblées privilégiant la compatibilité et un outillage TypeScript, avec des non-objectifs explicites, des diagnostics stables, des contrats typés, des suites de tests, l’automatisation des publications et une documentation axée sur la pédagogie."
     },
     "designSystemsExperience.capabilities[5].evidence": {
       "h": "cc53ae6bc0",
@@ -485,7 +485,7 @@
     },
     "designSystemsExperience.capabilities[6].evidence": {
       "h": "e15e1e52d1",
-      "t": "Gouvernance lisible par machine et workflows d’agents chez Underline, manifeste de consommation pour agents de Beacon et définitions typées de dtcg-formulas."
+      "t": "Gouvernance lisible par machine et flux de travail d’agents chez Underline, manifeste de consommation pour agents de Beacon et définitions typées de dtcg-formulas."
     },
     "designSystemsExperience.capabilities[7].name": {
       "h": "81c5f1be40",
@@ -513,7 +513,7 @@
     },
     "designSystemsExperience.productionOwnership.currentStatus": {
       "h": "ac4aff83d6",
-      "t": "Le dépôt n’est plus maintenu depuis que Beasley a pris un rôle consacré à l’innovation et que la direction du design system a changé. Son architecture finale privilégiait la création externe, l’application des contrats, la distribution générée et une moindre dépendance à un seul responsable."
+      "t": "Le dépôt n’est plus maintenu depuis que Beasley a pris un rôle consacré à l’innovation et que la direction du système de design a changé. Son architecture finale privilégiait la création externe, l’application des contrats, la distribution générée et une moindre dépendance à un seul responsable."
     },
     "designSystemsExperience.productionOwnership.scale[0]": {
       "h": "4328f7d389",
@@ -521,7 +521,7 @@
     },
     "designSystemsExperience.productionOwnership.scale[1]": {
       "h": "e17363072e",
-      "t": "20 releases taguées, de v0.5.0 à v8.0.0."
+      "t": "20 versions étiquetées, de v0.5.0 à v8.0.0."
     },
     "designSystemsExperience.productionOwnership.scale[2]": {
       "h": "d1b205f0ef",
@@ -549,7 +549,7 @@
     },
     "designSystemsExperience.productionOwnership.architecture[2]": {
       "h": "e89a38ed20",
-      "t": "A défini les spécifications de composants comme des contrats comportementaux indépendants de tout framework, dont le style et les correspondances par plateforme restent des adaptateurs optionnels."
+      "t": "A défini les spécifications de composants comme des contrats comportementaux indépendants de tout cadre logiciel, dont le style et les correspondances par plateforme restent des adaptateurs optionnels."
     },
     "designSystemsExperience.productionOwnership.architecture[3]": {
       "h": "89ca3e54d7",
@@ -577,15 +577,15 @@
     },
     "designSystemsExperience.productionOwnership.governanceAndRelease[1]": {
       "h": "56ef4509bf",
-      "t": "A séparé la gouvernance du dépôt de la gouvernance du design system à l’aide d’un test de frontière documenté."
+      "t": "A séparé la gouvernance du dépôt de la gouvernance du système de design à l’aide d’un test de frontière documenté."
     },
     "designSystemsExperience.productionOwnership.governanceAndRelease[2]": {
       "h": "f19238973c",
-      "t": "A imposé les conventional commits, les métadonnées de contribution, des critères de revue, des contrôles sur les branches protégées, des changelogs générés et une documentation explicite des changements cassants."
+      "t": "A imposé la convention Conventional Commits, les métadonnées de contribution, des critères de revue, des contrôles sur les branches protégées, des changelogs générés et une documentation explicite des changements cassants."
     },
     "designSystemsExperience.productionOwnership.governanceAndRelease[3]": {
       "h": "c94e214866",
-      "t": "A automatisé la validation, la responsabilité de la distribution, les releases, les back-merges et les opérations post-merge au moyen de 6 workflows de CI."
+      "t": "A automatisé la validation, la responsabilité de la distribution, les publications, les back-merges et les opérations post-merge au moyen de 6 flux de travail de CI."
     },
     "designSystemsExperience.productionOwnership.designCodeAndDistribution[0]": {
       "h": "834fdf9856",
@@ -621,11 +621,11 @@
     },
     "designSystemsExperience.evidenceArtifacts[0].summary": {
       "h": "9b008481f4",
-      "t": "La couche de l’historique de production : près de 4 ans de responsabilité de bout en bout couvrant l’architecture sémantique, la gouvernance, l’accessibilité, les releases, les migrations, la distribution, l’intégration Figma et des opérations lisibles par les agents IA."
+      "t": "La couche de l’historique de production : près de 4 ans de responsabilité de bout en bout couvrant l’architecture sémantique, la gouvernance, l’accessibilité, les publications de versions, les migrations, la distribution, l’intégration Figma et des opérations lisibles par les agents IA."
     },
     "designSystemsExperience.evidenceArtifacts[1].kind": {
       "h": "433b88ffe5",
-      "t": "Réarchitecture d’un design system repartant de zéro, archivée"
+      "t": "Réarchitecture d’un système de design repartant de zéro, archivée"
     },
     "designSystemsExperience.evidenceArtifacts[1].status": {
       "h": "e5b5d987ec",
@@ -637,7 +637,7 @@
     },
     "designSystemsExperience.evidenceArtifacts[2].kind": {
       "h": "abf0b5359b",
-      "t": "Spécification open source publique et outillage TypeScript"
+      "t": "Spécification publique à code source ouvert et outillage TypeScript"
     },
     "designSystemsExperience.evidenceArtifacts[2].status": {
       "h": "76a2012282",
@@ -665,7 +665,7 @@
     },
     "designSystemsExperience.evidenceArtifacts[3].summary": {
       "h": "cf8b46e90e",
-      "t": "Un graphe de prérequis portant sur 44 capacités, comparant une enquête auprès de 147 praticiens à une revue des preuves de 22 design systems publics. L’analyse maintient séparées l’adoption sur le terrain et l’adoption à la pointe, et documente les limites d’échantillonnage, d’estimation et de preuves."
+      "t": "Un graphe de prérequis portant sur 44 capacités, comparant une enquête auprès de 147 praticiens à une revue des preuves de 22 systèmes de design publics. L’analyse maintient séparées l’adoption sur le terrain et l’adoption à la pointe, et documente les limites d’échantillonnage, d’estimation et de preuves."
     },
     "designSystemsExperience.scopeBoundaries[0]": {
       "h": "01df209f3b",
@@ -681,7 +681,7 @@
     },
     "designSystemsExperience.scopeBoundaries[3]": {
       "h": "1c4ee81c93",
-      "t": "Le dossier démontre des contrats de composants indépendants de tout framework et des adaptateurs de tokens, et non une vaste bibliothèque de composants React publiée publiquement."
+      "t": "Le dossier démontre des contrats de composants indépendants de tout cadre logiciel et des adaptateurs de tokens, et non une vaste bibliothèque de composants React publiée publiquement."
     },
     "designSystemsExperience.scopeBoundaries[4]": {
       "h": "cd425894db",
@@ -741,7 +741,7 @@
     },
     "expertiseDomains[4].domain": {
       "h": "eebad3a50e",
-      "t": "Design systems et design tokens"
+      "t": "Systèmes de design et jetons de design"
     },
     "expertiseDomains[4].evidence": {
       "h": "de4b12d3fb",
@@ -749,7 +749,7 @@
     },
     "expertiseDomains[4].depth": {
       "h": "a628537892",
-      "t": "Infrastructure de design system de bout en bout couvrant l’architecture de tokens alignée sur le DTCG, les systèmes sémantiques, l’accessibilité vérifiée par algorithme, la gouvernance, le release engineering, la cohérence de Figma au code, la distribution multiformat et des opérations lisibles par les agents"
+      "t": "Infrastructure de système de design de bout en bout couvrant l’architecture de tokens alignée sur le DTCG, les systèmes sémantiques, l’accessibilité vérifiée par algorithme, la gouvernance, l’ingénierie des versions, la cohérence de Figma au code, la distribution multiformat et des opérations lisibles par les agents"
     },
     "expertiseDomains[5].domain": {
       "h": "0323fd10f4",
@@ -773,7 +773,7 @@
     },
     "expertiseDomains[6].depth": {
       "h": "4b45bbeaba",
-      "t": "Expérience de startup matérielle avec des systèmes de caméra à stabilisation robotisée"
+      "t": "Expérience dans une jeune entreprise de matériel, avec des systèmes de caméra à stabilisation robotisée"
     },
     "expertiseDomains[7].domain": {
       "h": "b1aed9175f",
@@ -785,7 +785,7 @@
     },
     "expertiseDomains[7].depth": {
       "h": "ead4590ac0",
-      "t": "Expert de la manière dont les systèmes d’IA comprennent et traitent l’information — architecture RAG, prompt engineering, données structurées pour que les machines puissent les interpréter"
+      "t": "Expert de la manière dont les systèmes d’IA comprennent et traitent l’information — architecture RAG, ingénierie des requêtes, données structurées pour que les machines puissent les interpréter"
     },
     "expertiseDomains[8].domain": {
       "h": "42e22e5cba",
@@ -849,7 +849,7 @@
     },
     "differentiators.rareCombination[2]": {
       "h": "eb1ad537b3",
-      "t": "Réflexion produit (stratégie, workflows, opérations)"
+      "t": "Réflexion produit (stratégie, flux de travail, opérations)"
     },
     "differentiators.rareCombination[3]": {
       "h": "0312445803",
@@ -861,15 +861,15 @@
     },
     "differentiators.bridgesVerticals[0]": {
       "h": "b3d8bd18f4",
-      "t": "Design systems + architecture produit + ingénierie des infrastructures"
+      "t": "Systèmes de design + architecture produit + ingénierie des infrastructures"
     },
     "differentiators.bridgesVerticals[1]": {
       "h": "fdf4760a46",
-      "t": "Les systèmes distribués sous plusieurs angles : technique (IoT, télécoms), organisationnel (workflows) et côté utilisateur (UX)"
+      "t": "Les systèmes distribués sous plusieurs angles : technique (IoT, télécoms), organisationnel (flux de travail) et côté utilisateur (UX)"
     },
     "differentiators.bridgesVerticals[2]": {
       "h": "188c7e69ba",
-      "t": "Travaille à l’intersection de domaines émergents : IA + design systems, maison connectée + dispositifs médicaux, télécoms + civic tech"
+      "t": "Travaille à l’intersection de domaines émergents : IA + systèmes de design, maison connectée + dispositifs médicaux, télécoms + civic tech"
     },
     "professionalAffiliations[0].role": {
       "h": "6853c98a6f",
@@ -965,7 +965,7 @@
     },
     "publishedWork.articles[5].note": {
       "h": "af7597587a",
-      "t": "Analyse détaillée des 6 niveaux de sens de la marque Underline, du plus littéral (des câbles sous terre) au plus stratégique. Illustre une pensée de design system, l’architecture de marque et son profil de communicant technique."
+      "t": "Analyse détaillée des 6 niveaux de sens de la marque Underline, du plus littéral (des câbles sous terre) au plus stratégique. Illustre une pensée de système de design, l’architecture de marque et son profil de communicant technique."
     },
     "speakingTopics[0]": {
       "h": "b05401fd32",
@@ -973,7 +973,7 @@
     },
     "speakingTopics[1]": {
       "h": "5b9564d46d",
-      "t": "Architecture de design systems et contrôle sémantique"
+      "t": "Architecture de systèmes de design et contrôle sémantique"
     },
     "speakingTopics[2]": {
       "h": "e10fb42db5",
@@ -993,11 +993,11 @@
     },
     "speakingTopics[6]": {
       "h": "b414b143fa",
-      "t": "Créer des startups matérielles (CandyCam, robotique)"
+      "t": "Créer de jeunes entreprises de matériel (CandyCam, robotique)"
     },
     "speakingTopics[7]": {
       "h": "d533d94661",
-      "t": "Leadership produit dans des startups soutenues par du capital-risque"
+      "t": "Leadership produit dans de jeunes entreprises soutenues par du capital-risque"
     },
     "pressCoverage[0].note": {
       "h": "25bf668757",
@@ -1037,7 +1037,7 @@
     },
     "pressCoverage[10].note": {
       "h": "797d03bb72",
-      "t": "Cite Edge Up Sports parmi les startups de Kansas City qui tirent parti de Google Fiber. Rejoint un thème présent tout au long du parcours de Beasley, la fracture numérique — celui-là même qui le conduira plus tard à cofonder Underline."
+      "t": "Cite Edge Up Sports parmi les jeunes entreprises de Kansas City qui tirent parti de Google Fiber. Rejoint un thème présent tout au long du parcours de Beasley, la fracture numérique — celui-là même qui le conduira plus tard à cofonder Underline."
     },
     "pressCoverage[11].note": {
       "h": "7361afc863",

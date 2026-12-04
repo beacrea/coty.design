@@ -5,84 +5,109 @@
       "en": "[Cc]o-?[Ff]ounder",
       "de": "Mitgründer|Mitbegründer",
       "fr": "cofondat",
-      "nl": "medeoprichter"
+      "nl": "medeoprichter",
+      "es": "cofundador"
     },
     {
       "en": "\\bTier [ABCD]\\b",
       "de": "Stufe",
       "fr": "[Nn]iveau",
-      "nl": "[Nn]iveau"
+      "nl": "[Nn]iveau",
+      "es": "[Nn]ivel"
     },
     {
       "en": "\\bStrongly supported\\b",
       "de": "[Ss]tark gestützt",
       "fr": "[Ff]ortement étayée",
-      "nl": "[Ss]terk ondersteund"
+      "nl": "[Ss]terk ondersteund",
+      "es": "[Ff]uertemente respaldad"
     },
     {
       "en": "\\bat Emerging\\b|\\bto Emerging\\b|Emerging\\)",
       "de": "Aufkommend",
       "fr": "Émergente",
-      "nl": "Opkomend"
+      "nl": "Opkomend",
+      "es": "Emergente"
     },
     {
       "en": "\\bopen-access\\b",
       "de": "Open-Access",
       "fr": "accès ouvert",
-      "nl": "open[- ]access"
+      "nl": "open[- ]access",
+      "es": "acceso abierto"
     },
     {
       "en": "\\bmunicipal bonds?\\b",
       "de": "Kommunalanleihe",
       "fr": "obligat\\p{L}* municipal",
-      "nl": "gemeenteobligatie|municipal[- ]bond"
+      "nl": "gemeenteobligatie|municipal[- ]bond",
+      "es": "bonos? municipal"
     },
     {
       "en": "\\bfantasy football\\b",
       "de": "Fantasy[- ]Football",
       "fr": "fantasy football",
-      "nl": "fantasy football"
+      "nl": "fantasy football",
+      "es": "fantasy football"
     },
     {
       "en": "\\bOntological Orchestration\\b|\\bontological orchestration\\b",
       "de": "ontologische\\p{L}* Orchestrierung",
       "fr": "orchestration ontologique",
-      "nl": "ontologische orkestratie"
+      "nl": "ontologische orkestratie",
+      "es": "orquestación ontológica"
     },
     {
       "en": "(?<!repository |repository-side resolvers as |structural )\\b[Aa]uthority\\b",
       "de": "Autorität",
       "fr": "autorité",
       "nl": "gezag",
-      "note": "Organizational authority (claim 4). The technical \"source of truth\" sense (repository authority) is excluded and rendered as maßgeblich / référence / bron."
+      "note": "Organizational authority (claim 4). The technical \"source of truth\" sense (repository authority) is excluded and rendered as maßgeblich / référence / bron.",
+      "es": "autoridad"
     },
     {
       "en": "\\b[Cc]ivic\\s([Tt]ech|[Ff]intech|[Pp]roduct)",
       "de": "Civic",
       "fr": "civi",
       "nl": "civic",
-      "note": "Civic tech = private companies building for citizens and municipalities, not government. \"Public sector\" (öffentlicher Sektor, publieke sector) reads as working for government (nl agent-corpus review, 2026-12)."
+      "note": "Civic tech = private companies building for citizens and municipalities, not government. \"Public sector\" (öffentlicher Sektor, publieke sector) reads as working for government (nl agent-corpus review, 2026-12).",
+      "es": "cívic|[Cc]ivic"
     },
     {
       "en": "\\b[Cc]onstitutions?\\b",
       "de": "Verfassung",
       "fr": "constitution",
       "nl": "constituti",
-      "note": "AI-governance sense (Constitutional AI): a written charter of principles an AI system or agent is held to. Terms follow DACH, French, and Dutch tech press coverage of Claude’s constitution (2026). Dutch: constitutie, as B2B tech press (Techzine) uses it; grondwet reads as a national constitution."
+      "note": "AI-governance sense (Constitutional AI): a written charter of principles an AI system or agent is held to. Terms follow DACH, French, and Dutch tech press coverage of Claude’s constitution (2026). Dutch: constitutie, as B2B tech press (Techzine) uses it; grondwet reads as a national constitution.",
+      "es": "constituci"
     },
     {
       "en": "[Cc]omputed accessibility|[Aa]ccessibility computation",
       "de": "[Aa]lgorithmisch geprüfte Barrierefreiheit",
       "fr": "algorithm",
       "nl": "[Aa]lgoritmisch getoetste toegankelijkheid",
-      "note": "Accessibility assessed algorithmically (contrast in colour spaces, visual analysis), per the author, 2026-12. Rendered as accessibility checked by algorithms; a bare \"algorithmic accessibility\" reads as accessibility of algorithms."
+      "note": "Accessibility assessed algorithmically (contrast in colour spaces, visual analysis), per the author, 2026-12. Rendered as accessibility checked by algorithms; a bare \"algorithmic accessibility\" reads as accessibility of algorithms.",
+      "es": "algorítmic"
     },
     {
       "en": "\\b[Tt]wo\\sdecades\\b",
       "de": "zwei Jahrzehnte",
       "fr": "deux décennies",
       "nl": "twee decennia",
-      "note": "Keep the round figure. Twenty years (zwanzig Jahre, vingt ans, twintig jaar) is more exact than the English; the author's leadership dates from about 2008 (2026-12 reconciliation)."
+      "note": "Keep the round figure. Twenty years (zwanzig Jahre, vingt ans, twintig jaar) is more exact than the English; the author's leadership dates from about 2008 (2026-12 reconciliation).",
+      "es": "dos décadas"
+    },
+    {
+      "en": "\\b[Ww]orkflows?\\b",
+      "fr": "flux de travail",
+      "es": "flujos? de trabajo",
+      "note": "fr: OQLF-compatible term, accepted in France too (BL-004). es: neutral Spanish. de/nl keep Workflow."
+    },
+    {
+      "en": "\\b[Dd]esign[\\s-][Ss]ystems?\\b(?! Capability)",
+      "fr": "systèmes? de design",
+      "es": "sistemas? de diseño",
+      "note": "fr: as in France's Système de design de l’État; accepted in Québec (BL-004). The product name Design System Capability Map is excluded. de/nl keep the English compound."
     }
   ]
 }

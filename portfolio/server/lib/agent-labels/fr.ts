@@ -59,7 +59,7 @@ export const fr: AgentLabels = {
   scale: 'Ampleur',
   architecture: 'Architecture et migration',
   accessibility: 'Accessibilité',
-  governance: 'Gouvernance et release engineering',
+  governance: 'Gouvernance et ingénierie des versions',
   designToCode: 'Du design au code et distribution',
   agentCollaboration: 'Collaboration avec des agents',
   evidenceArtifacts: 'Pièces justificatives',

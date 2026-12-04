@@ -5,8 +5,8 @@ export const fr: Messages = {
   meta: {
     title: 'Coty Beasley — Architecte produit, cofondateur d’Underline',
     description:
-      'Architecture produit, workflows augmentés par l’IA et design systems pour plateformes complexes. Portfolio de Coty Beasley, cofondateur d’Underline (États-Unis).',
-    twitterDescription: 'Architecture produit, workflows augmentés par l’IA et design systems pour plateformes complexes.',
+      'Architecture produit, flux de travail augmentés par l’IA et systèmes de design pour plateformes complexes. Portfolio de Coty Beasley, cofondateur d’Underline (États-Unis).',
+    twitterDescription: 'Architecture produit, flux de travail augmentés par l’IA et systèmes de design pour plateformes complexes.',
     doctrineTitleSuffix: 'Coty Beasley',
   },
 
@@ -15,13 +15,13 @@ export const fr: Messages = {
       name: 'Coty Beasley',
       role: 'Architecte produit, technologue, cofondateur',
       summary:
-        'Je veille à ce que les produits complexes fonctionnent comme un tout : stratégie, comportement de l’IA, parcours et règles d’interface s’emboîtent pour que la plateforme puisse grandir sans perdre en lisibilité.',
+        'Je veille à ce que les produits complexes fonctionnent comme un tout : stratégie, comportement de l’IA, flux de travail et règles d’interface s’emboîtent pour que la plateforme puisse grandir sans perdre en lisibilité.',
     },
     capabilities: {
       heading: 'Domaines d’expertise',
       items: [
         'Vision, stratégie et architecture produit pour des plateformes complexes à multiples parties prenantes',
-        'L’IA au service du produit : des workflows qui en font un usage productif et responsable',
+        'L’IA au service du produit : des flux de travail qui en font un usage productif et responsable',
         'Infrastructure de design : systèmes évolutifs, architecture de composants et articulation étroite entre design et développement',
         'Rendre les systèmes complexes compréhensibles et réellement utiles pour celles et ceux qui les utilisent',
         'Modèles opérationnels : organiser la collaboration des équipes produit transverses',
@@ -63,7 +63,7 @@ export const fr: Messages = {
         'Télécommunications et infrastructures réseau',
         'Technologies financières et fintech civique',
         'Plateformes de civic tech et pour les administrations',
-        'Systèmes d’IA, context engineering et workflows intelligents',
+        'Systèmes d’IA, context engineering et flux de travail intelligents',
         'Plateformes médicales et objets connectés',
         'Cartographie numérique, SIG et systèmes spatiaux',
         'Multimédia, interfaces et identités de marque',
@@ -76,7 +76,7 @@ export const fr: Messages = {
       items: [
         'Architecture et stratégie produit',
         'L’IA dans la conception de produits',
-        'Architecture de design systems',
+        'Architecture de systèmes de design',
         'Des infrastructures d’intérêt général',
       ],
     },
