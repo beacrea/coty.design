@@ -800,12 +800,12 @@
       "t": "Dispositifs médicaux et aide à la décision clinique"
     },
     "expertiseDomains[10].evidence": {
-      "h": "23f8798fa4",
-      "t": "Interface d’un appareil de PPC (CPAP) hospitalier ; application au point de soins avec SORA (devenue Redivus Health)"
+      "h": "f64ff0cf93",
+      "t": "Interface du respirateur hospitalier Kona (RBC Corp, 2011) ; première application mobile de SORA, devenue Redivus Health (Principal Designer, 2016)"
     },
     "expertiseDomains[10].depth": {
-      "h": "242c01f8ca",
-      "t": "A conçu l’interface complète d’un appareil de PPC (CPAP) hospitalier, avec tous ses états, fonctions de diagnostic et affichages, à partir du comportement du système et des spécifications définis par les ingénieurs matériel. Plus tard, avec SORA (devenue Redivus Health), a créé une application utilisée par les médecins, le personnel infirmier et les ambulanciers lors des réanimations ([code blue]{lang=en}) et de la prise en charge du sepsis, au moment même des soins : un système expert indiquant quels médicaments administrer et à quelles doses, intégrant l’ECG en temps réel et conçu avec une grande attention à la charge cognitive et à la précision."
+      "h": "74f250e208",
+      "t": "En 2011, avec RBC Corp, a conçu l’interface complète de Kona, un respirateur hospitalier, avec tous ses états, fonctions de diagnostic et affichages, à partir du comportement du système et des spécifications définis par les ingénieurs matériel. En 2016, en tant que Principal Designer mandaté et seul designer de SORA (devenue Redivus Health), a conçu sa première application mobile au cours d’un MVP de six mois : des arbres de décision sous forme de questions qui guident médecins, personnel infirmier et ambulanciers dans la prise en charge du sepsis, de l’AVC et des réanimations ([code blue]{lang=en}) selon les pratiques cliniques établies, ainsi que des minuteurs de médicaments, l’intégration de l’ECG, la documentation des événements et la collaboration d’équipe — testés en laboratoire de simulation et conçus pour rester lisibles en plein soleil. Le MVP lancé s’est concentré sur l’AVC et le sepsis et a été utilisé dans le cadre d’un partenariat avec un hôpital local."
     },
     "expertiseDomains[11].domain": {
       "h": "c8e606bda0",

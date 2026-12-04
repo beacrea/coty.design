@@ -43,7 +43,7 @@ export const en = {
     bio: {
       heading: 'Background',
       items: [
-        'Co‑founder at Underline, where I lead product strategy, AI innovation, and design engineering for the first privately funded open‑access fiber network in the US.',
+        'Co‑founder and Director of Innovation at Underline. I run a skunkworks for new technologies, products, and services built on the first privately funded open‑access fiber network in the US, spanning product strategy, AI R&D, product design, and design engineering. Before that, I led product at Underline for more than five years.',
         'Our mission is to make essential infrastructure accessible, competitive, and responsive to real human needs.',
         'My work is built on a foundation in computer science, combined with two decades in product and design leadership. Each engagement aims for technical rigor, empathy, and entrepreneurship.',
         'Across every domain, one consistent idea shapes my approach: critical systems — infrastructure, finance, data — should be accessible to the people who depend on them.',

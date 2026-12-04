@@ -35,7 +35,7 @@ export const nl: Messages = {
     bio: {
       heading: 'Achtergrond',
       items: [
-        'Medeoprichter van Underline. Daar ben ik verantwoordelijk voor productstrategie, AI‑innovatie en design engineering van het eerste particulier gefinancierde open‑access glasvezelnetwerk in de VS – een netwerk dat voor alle aanbieders op gelijke voorwaarden openstaat.',
+        'Medeoprichter en Director of Innovation bij Underline. In een skunkworks-rol, autonoom en los van de kernactiviteiten, ontwikkel ik nieuwe technologieën, producten en diensten op het eerste particulier gefinancierde open‑access glasvezelnetwerk in de VS: van productstrategie en AI-onderzoek en -ontwikkeling tot productdesign en design engineering. Daarvoor leidde ik ruim vijf jaar het product bij Underline.',
         'Ons doel: basisinfrastructuur die toegankelijk is, echte concurrentie mogelijk maakt en aansluit op wat mensen werkelijk nodig hebben.',
         'Mijn basis is informatica, aangevuld met twintig jaar leidinggeven in product en design. Ik combineer technische grondigheid met empathie en ondernemerschap.',
         'Eén gedachte loopt door al mijn werk: kritieke systemen – infrastructuur, financiën, data – moeten toegankelijk zijn voor de mensen die ervan afhankelijk zijn.',

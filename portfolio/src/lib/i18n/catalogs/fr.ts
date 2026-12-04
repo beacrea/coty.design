@@ -31,7 +31,7 @@ export const fr: Messages = {
     bio: {
       heading: 'Parcours',
       items: [
-        'Cofondateur d’Underline, où je pilote la stratégie produit, l’innovation en IA et le design engineering du premier réseau de fibre optique en accès ouvert financé par des capitaux privés aux États‑Unis — un réseau ouvert à tous les opérateurs aux mêmes conditions.',
+        'Cofondateur et Director of Innovation d’Underline. Dans un rôle de type skunkworks, exercé de façon autonome en marge des activités principales, je développe de nouvelles technologies, produits et services sur le premier réseau de fibre optique en accès ouvert financé par des capitaux privés aux États‑Unis : stratégie produit, recherche et développement en IA, design produit et design engineering. Auparavant, j’ai dirigé le produit d’Underline pendant plus de cinq ans.',
         'Notre objectif : des infrastructures essentielles accessibles, ouvertes à la concurrence et pensées pour les besoins réels des personnes.',
         'Mon travail s’appuie sur une formation en informatique et sur vingt ans de responsabilités en produit et en design. J’y associe rigueur technique, empathie et sens de l’entrepreneuriat.',
         'Un fil conducteur relie toutes mes expériences : les systèmes critiques — infrastructures, finance, données — doivent rester accessibles à celles et ceux qui en dépendent.',

@@ -800,12 +800,12 @@
       "t": "Medische hulpmiddelen en klinische beslissingsondersteuning"
     },
     "expertiseDomains[10].evidence": {
-      "h": "23f8798fa4",
-      "t": "Bedieningsinterface voor een CPAP-apparaat in ziekenhuizen; point-of-care-app met SORA (later Redivus Health)"
+      "h": "f64ff0cf93",
+      "t": "Bedieningsinterface voor het ziekenhuisbeademingsapparaat Kona (RBC Corp, 2011); eerste mobiele app van SORA, later Redivus Health (Principal Designer, 2016)"
     },
     "expertiseDomains[10].depth": {
-      "h": "242c01f8ca",
-      "t": "Ontwierp de volledige bedieningsinterface van een CPAP-apparaat voor ziekenhuizen, met alle toestanden, diagnosefuncties en weergaven, op basis van het systeemgedrag en de specificaties van de hardware-engineers. Bouwde later met SORA (later Redivus Health) een app voor artsen, verpleegkundigen en ambulancepersoneel bij reanimaties ([code blue]{lang=en}) en sepsis, tijdens de behandeling: een expertsysteem dat aangeeft welke medicatie in welke dosering toe te dienen, met realtime ECG-integratie en ontworpen met veel aandacht voor cognitieve belasting en nauwkeurigheid."
+      "h": "74f250e208",
+      "t": "Ontwierp in 2011 samen met RBC Corp de volledige bedieningsinterface van Kona, een beademingsapparaat voor ziekenhuizen, met alle toestanden, diagnosefuncties en weergaven, op basis van het systeemgedrag en de specificaties van de hardware-engineers. Ontwierp in 2016 als ingehuurde Principal Designer en enige designer van SORA (later Redivus Health) in een MVP-traject van zes maanden de eerste mobiele app: beslisbomen in vraagvorm die artsen, verpleegkundigen en ambulancepersoneel volgens de gangbare klinische praktijk door sepsis, beroerte en reanimaties ([code blue]{lang=en}) leiden, plus medicatietimers, ECG-integratie, het vastleggen van gebeurtenissen en samenwerking in het team – getest in simulatielabs en ontworpen om leesbaar te blijven in direct zonlicht. De gelanceerde MVP richtte zich op beroerte en sepsis en werd gebruikt in een samenwerking met een lokaal ziekenhuis."
     },
     "expertiseDomains[11].domain": {
       "h": "c8e606bda0",

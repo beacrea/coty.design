@@ -449,8 +449,8 @@
     },
     {
       "domain": "Medical Devices & Clinical Decision Support",
-      "evidence": "Hospital CPAP machine operator interface; SORA (later Redivus Health) point-of-care app",
-      "depth": "Created the complete operator interface for a hospital CPAP machine, covering every state, diagnostic, and readout, built from the system behaviors and specifications defined by the hardware engineers. Later, with SORA (later rebranded Redivus Health), created an app used by doctors, nurses, and paramedics for code blue and sepsis support at the moment of care: an expert system guiding which drugs to administer and in what doses, reflecting EKG readings in real time, and designed with close attention to cognitive load and accuracy."
+      "evidence": "Kona hospital ventilator operator interface (RBC Corp, 2011); SORA (later Redivus Health) first mobile app, Principal Designer (2016)",
+      "depth": "In 2011, working with RBC Corp, created the complete operator interface for Kona, a hospital ventilator, covering every state, diagnostic, and readout, built from the system behaviors and specifications defined by the hardware engineers. In 2016, as the contracted Principal Designer and sole designer for SORA (later Redivus Health), designed its first mobile app over a six-month MVP: question-based decision trees that guide doctors, nurses, and paramedics through sepsis, stroke, and code blue events using established clinical practice, plus drug timers, EKG integration, event documentation, and team collaboration, tested in simulation labs and designed for readability in direct sunlight. The launched MVP focused on stroke and sepsis and was used in a partnership with a local hospital."
     },
     {
       "domain": "Smart Home & IoT",

@@ -12,7 +12,7 @@ Until an item is resolved, the translations keep the current English meaning. Wh
 
 ## A. English source issues
 
-All resolved; see *Resolved*. Still pending outside this register: the homepage intro wording for the Director of Innovation role.
+All resolved; see *Resolved*.
 
 
 ## B. Meaning questions
@@ -31,6 +31,9 @@ All resolved; see *Resolved*.
 
 | ID | Decision | Date |
 |---|---|---|
+| A7c | Medical evidence corrected from the author's sources: the "CPAP machine" was **Kona**, a hospital ventilator, designed with RBC Corp in 2011; SORA (later Redivus Health) was a 2016 contract as Principal Designer and sole designer on a six-month MVP (decision trees for sepsis, stroke, and code blue; drug timers; EKG integration; documentation; collaboration). The launched MVP focused on stroke and sepsis. The site no longer says the app was used for code blue. Efficacy claims from the author's 2019 portfolio were deliberately left out. Screenshots supplied for context are not published. | 2026-12-04 |
+| E1 | Homepage intro updated (author-confirmed): Director of Innovation, skunkworks scope, and product leadership as past (more than five years). de/fr/nl transcreated and checked blind. | 2026-12-04 |
+| E2 | "This model is common in Europe" (`careerTimeline[7].description`) checked against sources: open-access fiber is widespread in Sweden (around 170 municipal city networks, e.g. Stokab), and Austria requires it for publicly funded networks. Not universal, but "common" is defensible. Kept. | 2026-12-04 |
 | A7b | Smart home is evidenced: a connected-apartment platform **concept** for a property management company (building and unit access, HVAC, lighting, a marketplace for local internet service, consolidated billing with rent), and many personal IoT projects (lighting, HVAC, locks, soil and temperature sensors, irrigation, registered hyperlocal weather stations, extensive Home Assistant development). Follow-up from the author: he was brought on partly for his design and connected-systems experience, and earlier, at MIS Technologies (AV), he developed control interfaces for integrated hardware (relays, shades, projectors); both added. Added as `expertiseDomains[11]` *Smart Home & IoT*; de/fr/nl transcreated and checked blind ("concept" preserved in every language). With A7a, "smart home + medical devices" in `bridgesVerticals[2]` is now supported. | 2026-12-04 |
 | A7a | The author described the medical work: the complete operator interface for a hospital CPAP machine (all states, diagnostics, and readouts, from the hardware engineers' specifications), and, with SORA (later Redivus Health), a point-of-care app for code blue and sepsis support used by doctors, nurses, and paramedics (an expert system for drugs and doses, real-time EKG, designed for cognitive load and accuracy). Added as `expertiseDomains[10]` *Medical Devices & Clinical Decision Support*; de/fr/nl transcreated (code blue glossed as resuscitation; fr PPC (CPAP); nl *medische hulpmiddelen*, the MDR term) and checked blind. | 2026-12-04 |
 | A8 | The author held a combined head-of-product and product-design role in Underline's early days and used the titles fluidly. Converged on **Head of Product**, which matches the title history. `articles[5].bylineContext` now says he wrote it as Co-Founder and Head of Product, a role then also covering product design, and keeps the literal byline ("Head of Design") in parentheses. de/fr/nl updated. | 2026-12-04 |

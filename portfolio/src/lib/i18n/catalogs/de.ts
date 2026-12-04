@@ -31,7 +31,7 @@ export const de: Messages = {
     bio: {
       heading: 'Werdegang',
       items: [
-        'Mitgründer von Underline. Dort verantworte ich Produktstrategie, KI‑Innovation und Design Engineering für das erste privat finanzierte Open‑Access‑Glasfasernetz der USA – ein Netz, das allen Anbietern zu gleichen Bedingungen offensteht.',
+        'Mitgründer und Director of Innovation bei Underline. In einer Skunkworks-Rolle, also weitgehend autonom und abseits des Tagesgeschäfts, entwickle ich neue Technologien, Produkte und Dienste auf dem ersten privat finanzierten Open‑Access‑Glasfasernetz der USA: von der Produktstrategie über KI-Forschung und -Entwicklung bis zu Produktdesign und Design Engineering. Davor habe ich mehr als fünf Jahre lang den Produktbereich bei Underline geleitet.',
         'Unser Ziel: grundlegende Infrastruktur, die zugänglich ist, echten Wettbewerb ermöglicht und sich an den tatsächlichen Bedürfnissen der Menschen orientiert.',
         'Ausgangspunkt meiner Arbeit ist die Informatik, ergänzt durch zwanzig Jahre Führungsverantwortung in Produkt und Design. Ich verbinde technische Gründlichkeit mit Empathie und unternehmerischem Denken.',
         'Ein Gedanke zieht sich durch alle Stationen: Kritische Systeme – Infrastruktur, Finanzen, Daten – müssen für die Menschen zugänglich sein, die auf sie angewiesen sind.',

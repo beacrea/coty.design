@@ -800,12 +800,12 @@
       "t": "Medizintechnik und klinische Entscheidungsunterstützung"
     },
     "expertiseDomains[10].evidence": {
-      "h": "23f8798fa4",
-      "t": "Bedienoberfläche eines CPAP-Geräts für Krankenhäuser; Point-of-Care-App mit SORA (später Redivus Health)"
+      "h": "f64ff0cf93",
+      "t": "Bedienoberfläche des Krankenhaus-Beatmungsgeräts Kona (RBC Corp, 2011); erste mobile App von SORA, später Redivus Health (Principal Designer, 2016)"
     },
     "expertiseDomains[10].depth": {
-      "h": "242c01f8ca",
-      "t": "Gestaltete die vollständige Bedienoberfläche eines CPAP-Geräts für Krankenhäuser mit allen Zuständen, Diagnosefunktionen und Anzeigen, abgeleitet aus dem Systemverhalten und den Spezifikationen der Hardware-Ingenieure. Entwickelte später mit SORA (später in Redivus Health umbenannt) eine App, die Ärzteschaft, Pflege und Rettungsdienst bei Reanimationen ([code blue]{lang=en}) und Sepsis direkt bei der Behandlung unterstützt: ein Expertensystem, das angibt, welche Medikamente in welcher Dosis zu verabreichen sind, EKG-Werte in Echtzeit einbezieht und mit besonderer Sorgfalt im Hinblick auf kognitive Belastung und Genauigkeit gestaltet ist."
+      "h": "74f250e208",
+      "t": "Gestaltete 2011 gemeinsam mit RBC Corp die vollständige Bedienoberfläche von Kona, einem Beatmungsgerät für Krankenhäuser, mit allen Zuständen, Diagnosefunktionen und Anzeigen, abgeleitet aus dem Systemverhalten und den Spezifikationen der Hardware-Ingenieure. Gestaltete 2016 als beauftragter Principal Designer und einziger Designer für SORA (später Redivus Health) in einem sechsmonatigen MVP-Projekt die erste mobile App des Unternehmens: Entscheidungsbäume in Frageform, die Ärzteschaft, Pflege und Rettungsdienst anhand etablierter klinischer Praxis durch Sepsis, Schlaganfall und Reanimation ([code blue]{lang=en}) führen, dazu Medikamenten-Timer, EKG-Einbindung, Ereignisdokumentation und Zusammenarbeit im Team – erprobt in Simulationslaboren und auf Lesbarkeit in direktem Sonnenlicht ausgelegt. Das eingeführte MVP konzentrierte sich auf Schlaganfall und Sepsis und wurde in einer Partnerschaft mit einem örtlichen Krankenhaus eingesetzt."
     },
     "expertiseDomains[11].domain": {
       "h": "c8e606bda0",
