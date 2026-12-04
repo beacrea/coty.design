@@ -105,7 +105,7 @@
     },
     "narrativeThroughLine.evidence[0]": {
       "h": "4669beb42d",
-      "t": "CandyCam machte professionelle Filmtechnik für unabhängige Filmschaffende erschwinglicher"
+      "t": "CandyCam senkte für unabhängige Filmschaffende die Hürden zu professioneller Filmtechnik"
     },
     "narrativeThroughLine.evidence[1]": {
       "h": "68d039b2b1",
@@ -277,11 +277,11 @@
     },
     "careerTimeline[6].milestone": {
       "h": "0cf006f821",
-      "t": "Im Februar 2017 begleitete Neighborly als Underwriter eine Kommunalanleihe über 2 Millionen US-Dollar für Cambridge, Massachusetts (Sitz von Harvard und MIT). Die Anleihe wurde in Tranchen zu 1.000 US-Dollar direkt an die Einwohnerinnen und Einwohner verkauft – die erste Transaktion dieser Art."
+      "t": "Im Februar 2017 übernahm Neighborly als Underwriter die Emission einer Kommunalanleihe über 2 Millionen US-Dollar für Cambridge, Massachusetts (Sitz von Harvard und MIT). Die Anleihe wurde in einer Stückelung von 1.000 US-Dollar direkt an die Einwohnerinnen und Einwohner verkauft – die erste Transaktion dieser Art."
     },
     "careerTimeline[6].outcome": {
       "h": "9edf478d2c",
-      "t": "Beasley trug Führungsverantwortung bei einem historischen Meilenstein der kommunalen Finanzierung – der ersten Kommunalanleihe, die direkt an Privatanleger ging – und stieg bei einem wagniskapitalfinanzierten Fintech im Silicon-Valley-Format rasch auf. Beides belegt substanzielle Erfahrung in der Produktführung."
+      "t": "Beasley trug Führungsverantwortung bei einem historischen Meilenstein der kommunalen Finanzierung – der ersten Kommunalanleihe, die direkt an Privatanleger ging – und stieg bei einem wagniskapitalfinanzierten Fintech im Silicon-Valley-Format rasch auf. Beides spricht für substanzielle Erfahrung in der Produktführung."
     },
     "careerTimeline[7].period": {
       "h": "cd91f02724",
@@ -369,7 +369,7 @@
     },
     "designSystemsExperience.operatingPhilosophy[1]": {
       "h": "377a34ab4b",
-      "t": "Austauschpunkte explizit vorsehen und unabhängige Achsen wie Marke, Farbschema, Dichte und Bildschirm getrennt halten, statt sie der Bequemlichkeit halber zu vermischen."
+      "t": "Explizit festlegen, an welchen Stellen sich Werte austauschen lassen, und unabhängige Achsen wie Marke, Farbschema, Dichte und Bildschirm getrennt halten, statt sie der Bequemlichkeit halber zu vermischen."
     },
     "designSystemsExperience.operatingPhilosophy[2]": {
       "h": "545cbc02c4",
@@ -453,7 +453,7 @@
     },
     "designSystemsExperience.capabilities[5].summary": {
       "h": "fcebf67bbc",
-      "t": "Verfasst eng gefasste, auf Kompatibilität ausgerichtete Spezifikationen und TypeScript-Tooling – mit ausdrücklich benannten Nicht-Zielen, stabilen Diagnosemeldungen, typisierten Verträgen, Testsuiten, Release-Automatisierung und einer Dokumentation, die zuerst erklärt."
+      "t": "Verfasst eng gefasste, auf Kompatibilität ausgerichtete Spezifikationen und TypeScript-Tooling – mit ausdrücklich benannten Nicht-Zielen, stabilen Diagnosemeldungen, typisierten Verträgen, Testsuiten, Release-Automatisierung und einer Dokumentation, bei der das Erklären an erster Stelle steht."
     },
     "designSystemsExperience.capabilities[5].evidence": {
       "h": "cc53ae6bc0",
@@ -605,7 +605,7 @@
     },
     "designSystemsExperience.evidenceArtifacts[0].summary": {
       "h": "be7a03dcb9",
-      "t": "Die Ebene der Produktionsgeschichte: vier Jahre durchgehende Verantwortung für semantische Architektur, Governance, Barrierefreiheit, Releases, Migrationen, Distribution, Figma-Integration und einen für Agents lesbaren Betrieb."
+      "t": "Die Ebene der Produktionsgeschichte: vier Jahre End-to-End-Verantwortung für semantische Architektur, Governance, Barrierefreiheit, Releases, Migrationen, Distribution, Figma-Integration und einen für Agents lesbaren Betrieb."
     },
     "designSystemsExperience.evidenceArtifacts[1].kind": {
       "h": "433b88ffe5",
@@ -649,7 +649,7 @@
     },
     "designSystemsExperience.evidenceArtifacts[3].summary": {
       "h": "cf8b46e90e",
-      "t": "Ein Voraussetzungsgraph mit 44 Fähigkeiten, der eine Umfrage unter 147 Praktikerinnen und Praktikern mit einer Evidenzauswertung von 22 öffentlichen Designsystemen vergleicht. Die Analyse unterscheidet zwischen der Verbreitung in der Breite und an der Spitze und legt die Grenzen von Stichprobe, Schätzung und Evidenz offen."
+      "t": "Ein Voraussetzungsgraph mit 44 Fähigkeiten, der eine Umfrage unter 147 Praktikerinnen und Praktikern mit einer Evidenzauswertung von 22 öffentlichen Designsystemen vergleicht. Die Analyse trennt die Verbreitung im gesamten Feld von der Verbreitung bei den am weitesten fortgeschrittenen Systemen und legt die Grenzen von Stichprobe, Schätzung und Evidenz offen."
     },
     "designSystemsExperience.scopeBoundaries[0]": {
       "h": "01df209f3b",
@@ -733,7 +733,7 @@
     },
     "expertiseDomains[4].depth": {
       "h": "a628537892",
-      "t": "Designsystem-Infrastruktur von Anfang bis Ende: DTCG-konforme Token-Architektur, semantische Systeme, berechnete Barrierefreiheit, Governance, Release Engineering, Kohärenz von Figma bis Code, Distribution in mehreren Formaten und ein für Agents lesbarer Betrieb"
+      "t": "End-to-End-Infrastruktur für Designsysteme: DTCG-konforme Token-Architektur, semantische Systeme, berechnete Barrierefreiheit, Governance, Release Engineering, Kohärenz von Figma bis Code, Distribution in mehreren Formaten und ein für Agents lesbarer Betrieb"
     },
     "expertiseDomains[5].domain": {
       "h": "0323fd10f4",
@@ -781,7 +781,7 @@
     },
     "expertiseDomains[8].depth": {
       "h": "2a9dbc0999",
-      "t": "Mitgründer, der physische Infrastruktur aufbaut – Glasfasernetze für Kommunen in den gesamten USA"
+      "t": "Mitgründer, der physische Infrastruktur aufbaut – Glasfasernetze für Kommunen in verschiedenen Regionen der USA"
     },
     "expertiseDomains[9].domain": {
       "h": "c681bc59c8",
@@ -789,7 +789,7 @@
     },
     "expertiseDomains[9].evidence": {
       "h": "99359462d6",
-      "t": "Gründer von Functional Kansas City, AIGA KC, Rotary Club of Manhattan"
+      "t": "Functional Kansas City (Gründer), AIGA KC, Rotary Club of Manhattan (Kansas, USA)"
     },
     "expertiseDomains[9].depth": {
       "h": "80c4140b31",
