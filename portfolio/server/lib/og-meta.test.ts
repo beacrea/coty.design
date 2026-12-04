@@ -4,7 +4,7 @@ import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import {
-  HOME_META,
+  NOT_FOUND_META,
   injectDoctrinePage,
   injectMetaTags,
   resolvePageMeta,
@@ -22,7 +22,7 @@ function renderProductionResponse(urlPath: string) {
     return {
       status: 404,
       headers: { 'x-robots-tag': 'noindex, nofollow' },
-      body: injectMetaTags(productionHtml, HOME_META),
+      body: injectMetaTags(productionHtml, NOT_FOUND_META),
     };
   }
   return {
@@ -62,4 +62,42 @@ test('invalid doctrine claim remains a noindex 404 response', () => {
   assert.equal(response.headers['x-robots-tag'], 'noindex, nofollow');
   assert.doesNotMatch(response.body, /<h1>Doctrine<\/h1>/);
   assert.doesNotMatch(response.body, /"@type":"CollectionPage"/);
+});
+test('localized home injects lang, hreflang cluster, and localized placeholder', () => {
+  const response = renderProductionResponse('/de');
+
+  assert.equal(response.status, 200);
+  assert.match(response.body, /<html lang="de">/);
+  assert.match(response.body, /<link rel="canonical" href="https:\/\/coty\.design\/de" \/>/);
+  assert.match(response.body, /hreflang="fr" href="https:\/\/coty\.design\/fr"/);
+  assert.match(response.body, /hreflang="x-default" href="https:\/\/coty\.design\/"/);
+  assert.match(response.body, /href="\/de\/llms\.txt"/);
+  assert.match(response.body, /Produktarchitekt/);
+});
+
+test('localized claim renders translated static content with localized URLs', () => {
+  const response = renderProductionResponse('/fr/doctrine/execution-constraint');
+
+  assert.equal(response.status, 200);
+  assert.match(response.body, /<html lang="fr">/);
+  assert.match(response.body, /href="\/fr\/doctrine">← Retour à la doctrine/);
+  assert.match(response.body, /"inLanguage":"fr"/);
+  assert.match(response.body, /https:\/\/coty\.design\/fr\/doctrine\/execution-constraint/);
+  assert.doesNotMatch(response.body, /<h2>Rationale<\/h2>/);
+});
+
+test('unsupported locale prefix is a 404, English paths stay unprefixed', () => {
+  assert.equal(renderProductionResponse('/it').status, 404);
+  assert.equal(resolvePageMeta('/doctrine')?.url, 'https://coty.design/doctrine');
+});
+
+test('injection is idempotent (prerendered index.html doubles as the Express template)', () => {
+  const once = injectDoctrinePage(injectMetaTags(productionHtml, resolvePageMeta('/fr')!), '/fr');
+  const twice = injectDoctrinePage(injectMetaTags(once, resolvePageMeta('/fr')!), '/fr');
+  assert.equal(twice, once);
+  assert.equal((once.match(/hreflang="de"/g) ?? []).length, 1);
+});
+
+test('404 responses advertise no hreflang alternates', () => {
+  assert.doesNotMatch(renderProductionResponse('/nope').body, /hreflang=/);
 });

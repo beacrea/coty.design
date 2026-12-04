@@ -1,6 +1,8 @@
 <script lang="ts">
+  import { t } from '../stores/router';
   import { onMount } from 'svelte';
   import { fetchLatestVersion } from '../lib/github-version';
+  import LanguageSwitcher from './LanguageSwitcher.svelte';
 
   export let legal: string;
   export let version: string;
@@ -15,7 +17,8 @@
 
 <footer class="footer animate-entrance">
   <span class="legal">{legal}</span>
-  <a href={versionUrl} target="_blank" rel="noopener noreferrer" class="version">{version}<span class="sr-only"> (opens in new tab)</span></a>
+  <LanguageSwitcher />
+  <a href={versionUrl} target="_blank" rel="noopener noreferrer" class="version">{version}<span class="sr-only">{$t.ui.opensInNewTab}</span></a>
 </footer>
 
 <style>
@@ -23,6 +26,8 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75em 1.5em;
     padding-top: var(--section-spacing);
   }
 

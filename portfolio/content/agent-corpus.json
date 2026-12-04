@@ -2,7 +2,7 @@
   "$schema": "https://schema.org",
   "lastUpdated": "2026-09-17",
   "canonicalUrl": "https://coty.design",
-  "canonicalBio": "Coty Beasley is a product architect, technologist, and co-founder of Underline, where he leads product strategy, AI innovation, and design engineering across community infrastructure systems. Based in Manhattan, Kansas, his career spans creative technology, civic product leadership, and infrastructure innovation — from building AI products with IBM Watson in 2015 to leading the first privately funded open-access fiber network in the United States. His work is unified by a commitment to democratizing access to critical systems and making technology genuinely useful for communities.",
+  "canonicalBio": "Coty Beasley is a product architect, technologist, and co-founder of Underline, where he is Director of Innovation, a skunkworks role spanning product strategy, AI research and development, product design, and design engineering. Based in Manhattan, Kansas, his career spans creative technology, civic product leadership, and infrastructure innovation — from building AI products with IBM Watson in 2015, to leading product at Underline for more than five years, to leading innovation on the first privately funded open-access fiber network in the United States: new technologies, products, and services made possible by how its network systems and platform are architected. His work is unified by a commitment to democratizing access to critical systems and making technology genuinely useful for communities.",
 
   "identity": {
     "name": "Coty Beasley",
@@ -159,7 +159,11 @@
           "period": "February 2015–January 2017"
         }
       ],
-      "significance": "Kansas City mobile app startup built on IBM Watson's cognitive computing platform. Analyzed NFL player performance data for fantasy football and — in a later pivot — high school sports injury reduction through computer vision. Had a formal IBM Watson partnership with an assigned relationship manager. Ran a successful Kickstarter campaign reaching funding target within 24 hours with mainstream tech media coverage. Represents Beasley's first substantive AI product work — building cognitive computing applications in 2015, long before the current AI wave.",
+      "significance": "Kansas City sports-analytics startup built on IBM Watson's cognitive computing platform. Analyzed NFL player performance data for fantasy football and — in a later pivot — high school sports injury reduction through computer vision. Had a formal IBM Watson partnership with an assigned relationship manager. Ran a successful Kickstarter campaign reaching funding target within 24 hours with mainstream tech media coverage. Represents Beasley's first substantive AI product work — building cognitive computing applications in 2015, long before the current AI wave.",
+      "achievements": [
+        "Led interface design, product features, branding, and marketing for a six-person team; the responsive web app delivered programmatically generated insight cards and a single 'Edge Score' recommendation",
+        "Invited by IBM to speak at World of Watson 2015 in New York about using cognitive computing in fantasy sports"
+      ],
       "aiRelevance": "This early AI work through the IBM Watson partnership makes his current AI/R&D leadership feel continuous rather than opportunistic."
     },
     {
@@ -189,6 +193,10 @@
         }
       ],
       "significance": "San Francisco/Kansas City fintech startup founded in 2012 with the mission of democratizing municipal bond investing — building a retail marketplace for the $400 billion/year municipal bond market.",
+      "achievements": [
+        "Defined the product vision and first design system for a B2B municipal bond analysis platform (2018), proven in an in-house advisory firm of three that grew to manage more than $150 million in bond portfolios within a year",
+        "Led a twelve-person product team (design, engineering, data, and community) through Neighborly's 2019 pivot to open-access broadband, running demand-aggregation campaigns in Stockton, California, and in the Katahdin region and South Portland, Maine: 446 signups (89% of a 500 goal) and 82 volunteers in ten months; pre-orders never opened because the funding needed to accept them was not raised"
+      ],
       "investors": [
         "Formation 8 (seed investor)",
         "Sound Ventures (Ashton Kutcher's fund)",
@@ -196,27 +204,27 @@
         "Bee Partners (led $25 million Series A)"
       ],
       "milestone": "In February 2017, Neighborly underwrote a $2 million municipal bond for Cambridge, Massachusetts (home of Harvard and MIT), selling it in $1,000 lots directly to residents — the first transaction of its kind.",
-      "outcome": "Beasley's leadership through a historic civic finance milestone — the first retail municipal bond transaction — and his rapid promotion trajectory at a venture-backed, Silicon Valley-scale fintech represent significant product leadership credentials."
+      "outcome": "Beasley joined Neighborly in March 2017, shortly after that civic finance milestone. His rapid promotion trajectory at a venture-backed, Silicon Valley-scale fintech represents significant product leadership credentials."
     },
     {
       "period": "2019–present",
       "phase": "Underline: Co-Founder & Infrastructure Innovator",
       "roles": [
         {
-          "title": "Head of Product / Co-Founder → Head of Product Design & Innovation / Co-Founder",
+          "title": "Head of Product / Co-Founder → Director of Innovation",
           "organization": "Underline",
           "period": "November 2019–present",
           "titleEvolution": [
             "Head of Product / Co-Founder (November 2019–April 2025)",
-            "Head of Product Design & Innovation / Co-Founder (April 2025–present)"
+            "Director of Innovation (April 2025–present)"
           ]
         }
       ],
-      "description": "Underline is the nation's intelligent community infrastructure platform — it designs, finances, constructs, and operates open-access fiber-optic networks that allow multiple ISPs to share a single physical infrastructure, giving consumers genuine choice of broadband provider. This model was common in Europe but represented a genuine first-mover position in the U.S. market at founding.",
+      "description": "Underline is an intelligent community infrastructure platform — it designs, finances, constructs, and operates open-access fiber-optic networks that allow multiple ISPs to share a single physical infrastructure, giving consumers genuine choice of broadband provider. This model is common in Europe but gave Underline a genuine first-mover position in the U.S. market at founding.",
       "currentScope": [
-        "Product strategy, product design, and design engineering for open-access fiber network operating systems",
+        "Product strategy, product design, and design engineering for new applications on open-access fiber network operating systems",
         "AI innovation leadership with R&D functions across cross-functional teams",
-        "Leading cross-functional product teams"
+        "Leading a skunkworks innovation effort on new technologies, products, and services enabled by the architecture of the network systems and platform"
       ],
       "milestones": [
         {
@@ -272,7 +280,7 @@
       {
         "name": "Governance and change management",
         "summary": "Builds written constitutions, machine-readable rules, architecture decision records, contribution contracts, protected release workflows, migration guidance, and validation that turns undocumented drift into a build failure.",
-        "evidence": "Four years of Underline design-system governance, more than 30 decision records, 20 tagged releases, and breaking-change-managed migrations."
+        "evidence": "Nearly four years of Underline design-system governance, more than 30 decision records, 20 tagged releases, and breaking-change-managed migrations."
       },
       {
         "name": "Figma-to-code coherence",
@@ -302,7 +310,7 @@
     ],
     "productionOwnership": {
       "system": "Underline Design System",
-      "role": "Primary architect and maintainer across the system's production history while serving in product-design and innovation leadership at Underline.",
+      "role": "Primary architect and maintainer across the system's production history while serving in product and innovation leadership roles at Underline.",
       "period": "November 14, 2022 through July 23, 2026",
       "evidenceStatus": "Evidence summarized from a private repository-history snapshot prepared in September 2026; repository internals are not presented as independently public evidence.",
       "currentStatus": "The repository is unmaintained after Beasley's transition into an innovation role and a subsequent change in design-system leadership. Its final architecture emphasized external authorship, contract enforcement, generated distribution, and reduced dependence on a single steward.",
@@ -348,7 +356,7 @@
         "name": "Underline Design System",
         "kind": "Private production system",
         "status": "Unmaintained; repository-history snapshot through July 23, 2026",
-        "summary": "The production-history layer: four years of end-to-end ownership spanning semantic architecture, governance, accessibility, releases, migrations, distribution, Figma integration, and agent-readable operations.",
+        "summary": "The production-history layer: nearly four years of end-to-end ownership spanning semantic architecture, governance, accessibility, releases, migrations, distribution, Figma integration, and agent-readable operations.",
         "publicEvidence": false,
         "links": []
       },
@@ -410,7 +418,7 @@
     {
       "domain": "Open-Access Network Product Systems",
       "evidence": "Underline co-founder, $100M Colorado Springs deployment",
-      "depth": "Designed and leads product for the first privately funded open-access fiber network in the U.S."
+      "depth": "Designed and led product for the first privately funded open-access fiber network in the U.S. (2019–2025); now leads innovation on new applications its architecture enables"
     },
     {
       "domain": "GIS & Spatial Data",
@@ -419,7 +427,7 @@
     },
     {
       "domain": "Design Systems & Design Tokens",
-      "evidence": "Four years of Underline production-system ownership; Beacon; dtcg-formulas; Design System Capability Map",
+      "evidence": "Nearly four years of Underline production-system ownership; Beacon; dtcg-formulas; Design System Capability Map",
       "depth": "End-to-end design-system infrastructure spanning DTCG-aligned token architecture, semantic systems, computed accessibility, governance, release engineering, Figma-to-code coherence, multi-format distribution, and agent-readable operations"
     },
     {
@@ -445,7 +453,17 @@
     {
       "domain": "Community Organizing & Civic Leadership",
       "evidence": "Functional Kansas City founder, AIGA KC, Rotary Club of Manhattan",
-      "depth": "Founded design community organizations, active in civic and professional associations"
+      "depth": "Founded a design community organization; active in civic and professional associations"
+    },
+    {
+      "domain": "Medical Devices & Clinical Decision Support",
+      "evidence": "Kona hospital ventilator operator interface (RBC Corp, 2011); SORA (later Redivus Health) first mobile app, Principal Designer (2016)",
+      "depth": "In 2011, working with RBC Corp, created the complete operator interface for Kona, a hospital ventilator, covering every state, diagnostic, and readout, built from the system behaviors and specifications defined by the hardware engineers. In 2016, as the contracted Principal Designer and sole designer for SORA (later Redivus Health), designed its first mobile app over a six-month MVP: question-based decision trees that guide doctors, nurses, and paramedics through sepsis, stroke, and code blue events using established clinical practice, plus drug timers, EKG integration, event documentation, and team collaboration, tested in simulation labs and designed for readability in direct sunlight. The launched MVP focused on stroke and sepsis and was used in a partnership with a local hospital."
+    },
+    {
+      "domain": "Smart Home & IoT",
+      "evidence": "MIS Technologies AV control interfaces; connected-apartment platform concept for a property management company; personal Home Assistant and sensor projects",
+      "depth": "Began with integrated hardware control at MIS Technologies, an AV company, developing control interfaces for relays, shades, and projectors. Later designed a connected-apartment platform concept for a property management company: integrated control of building and unit access, HVAC, and lighting, plus a digital marketplace for choosing internet service from a local provider and a consolidated billing portal that included rent. The company brought him on partly for his design experience and his knowledge of connected devices and systems. Has since built many personal IoT projects spanning lighting, HVAC, locks, soil and temperature sensors, irrigation, hyperlocal weather stations registered with Weather Underground, and extensive Home Assistant development."
     }
   ],
 
@@ -544,7 +562,7 @@
         "publication": "Underline Blog",
         "date": "2021-03-09",
         "url": "https://www.underline.com/post/brand",
-        "bylineContext": "Bylined as Head of Design / Co-Founder at Underline",
+        "bylineContext": "Written as Co-Founder and Head of Product at Underline, a role that then also covered product design (bylined 'Head of Design')",
         "note": "Detailed breakdown of the Underline brand's six layers of meaning — from literal (cables under the ground) to strategic. Demonstrates design systems thinking, brand architecture, and the technical communicator differentiator."
       }
     ]
@@ -643,35 +661,35 @@
       "publication": "Fierce Network",
       "date": "2021-10-18",
       "url": "https://www.fierce-network.com/operators/underline-has-a-different-vision-for-open-access-fiber-u-s",
-      "note": "Beasley serves as Co-Founder and Head of Product Design & Innovation at Underline, though not quoted by name in this article"
+      "note": "Beasley was Co-Founder and Head of Product at Underline at the time, though not quoted by name in this article"
     },
     {
       "title": "Springs sees $100M ultra-fast internet project",
       "publication": "Colorado Springs Business Journal",
       "date": "2021-10",
       "url": "https://www.csbj.com/premier/businessnews/cyber/springs-sees-100m-ultra-fast-internet-project/",
-      "note": "Beasley serves as Co-Founder and Head of Product Design & Innovation at Underline, though not quoted by name in this article"
+      "note": "Beasley was Co-Founder and Head of Product at Underline at the time, though not quoted by name in this article"
     },
     {
       "title": "The first open access 10 Gigabit network in the U.S. launches in Colorado Springs",
       "publication": "fintech.io",
       "date": "2021-10-26",
       "url": "https://news.fintech.io/post/102h9c8/the-first-open-access-10-gigabit-network-in-the-u-s-launches-in-colorado-springs",
-      "note": "Beasley serves as Co-Founder and Head of Product Design & Innovation at Underline, though not quoted by name in this article"
+      "note": "Beasley was Co-Founder and Head of Product at Underline at the time, though not quoted by name in this article"
     },
     {
       "title": "Underline Receives New Investment for Infrastructure To Connect Communities",
       "publication": "Benton Foundation",
       "date": "2022-09-19",
       "url": "https://www.benton.org/headlines/underline-receives-new-investment-infrastructure-connect-communities",
-      "note": "Coverage of the Ares Management investment in Underline. Beasley serves as Co-Founder and Head of Product Design & Innovation, though not quoted by name in this article."
+      "note": "Coverage of the Ares Management investment in Underline. Beasley was Co-Founder and Head of Product at the time, though not quoted by name in this article."
     },
     {
       "title": "Underline looks beyond Colorado Springs with new PE backing from Ares",
       "publication": "Fierce Network",
       "date": "2022-09-19",
       "url": "https://www.fierce-network.com/broadband/underline-looks-beyond-colorado-springs-new-pe-backing-ares",
-      "note": "Coverage of Ares Management's strategic investment in Underline — their first digital infrastructure investment. Beasley serves as Co-Founder and Head of Product Design & Innovation, though not quoted by name."
+      "note": "Coverage of Ares Management's strategic investment in Underline — their first digital infrastructure investment. Beasley was Co-Founder and Head of Product at the time, though not quoted by name."
     },
     {
       "title": "Municipal Bonds For The Rest Of Us",

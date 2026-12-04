@@ -68,6 +68,11 @@ A pixel-perfect clone of coty.design portfolio built with Svelte + Vite. This pr
 6. **AI Detection**: isbot library for crawler detection
 7. **Accessibility**: Skip-to-content link, focus-visible states, prefers-reduced-motion support, WCAG contrast ratios
 
+## Internationalization (DE/FR)
+
+The portfolio ships in English, German (`/de`), and French (`/fr`). Every English content change must ship with German and French transcreations.
+The canonical rules are in `AGENTS.md`, `portfolio/content/i18n/TRANSCREATION.md`, and `docs/adrs/ADR-005-Internationalization.md`; this file only points to them.
+
 ## User Preferences
 - Use Svelte (not React)
 - OKLCH color space is required

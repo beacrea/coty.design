@@ -1,5 +1,7 @@
 import fs from 'fs';
 import path from 'path';
+import { SOURCES, auditOverlay, readOverlay, type ContentKind } from '../server/lib/i18n.js';
+import { AUTHORED_TRANSLATED_LOCALES as TRANSLATED_LOCALES } from '../src/lib/i18n/locales.js';
 import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -109,6 +111,17 @@ function run() {
 
   const bioWordCount = corpus.canonicalBio?.split(/\s+/).length || 0;
   check('Bio length 50-120 words', bioWordCount >= 50 && bioWordCount <= 120, `${bioWordCount} words (target: 60-90)`);
+
+  // Translation overlays must track the English. A stale/missing entry silently
+  // falls back to English at runtime, so surface it here. See content/i18n/TRANSCREATION.md.
+  for (const kind of ['agent-corpus', 'doctrine'] as ContentKind[]) {
+    const source = JSON.parse(fs.readFileSync(SOURCES[kind], 'utf-8'));
+    for (const locale of TRANSLATED_LOCALES) {
+      const r = auditOverlay(kind, source, readOverlay(kind, locale));
+      check(`i18n ${kind}.${locale} in sync`, r.missing.length === 0 && r.stale.length === 0,
+        `${r.translated}/${r.total} current (missing ${r.missing.length}, stale ${r.stale.length}) — run npm run i18n:check`);
+    }
+  }
 
   printResults();
 

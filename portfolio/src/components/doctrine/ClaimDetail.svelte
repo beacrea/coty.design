@@ -1,22 +1,27 @@
 <script lang="ts">
+  import LangText from '../LangText.svelte';
   import { theme } from '../../stores/theme';
-  import { navigateTo } from '../../stores/router';
+  import { navigateTo, t, href, locale, formatLocale } from '../../stores/router';
+  import { formatIsoDate } from '../../lib/i18n/regional';
   import type { Claim } from '../../lib/doctrine';
   import { sortEvidence, getTierColor, getTierColorDark, getRoleColor, getRoleColorDark } from '../../lib/doctrine';
   import StatusBadge from './StatusBadge.svelte';
   import ConfidenceBar from './ConfidenceBar.svelte';
+  import LanguageSwitcher from '../LanguageSwitcher.svelte';
 
   export let claim: Claim;
   export let statusDefinitions: Record<string, string> = {};
 
   $: isDark = $theme === 'dark';
+  // Cited sources keep their original (English) titles; mark them on DE/FR pages.
+  $: sourceLang = $locale === 'en' ? undefined : 'en';
   $: sortedEvidence = sortEvidence(claim.evidence);
   $: supportingCount = claim.evidence.filter(e => e.role === 'supporting').length;
   $: challengingCount = claim.evidence.filter(e => e.role === 'challenging').length;
   $: contextualCount = claim.evidence.filter(e => e.role === 'contextual').length;
 
   function goBack() {
-    navigateTo('/doctrine');
+    navigateTo($href('/doctrine'));
   }
 
   function tierColors(tier: string) {
@@ -28,70 +33,65 @@
   }
 
   function roleLabel(role: string): string {
-    const labels: Record<string, string> = {
-      supporting: 'Supporting',
-      challenging: 'Challenging',
-      contextual: 'Contextual',
-    };
-    return labels[role] ?? role;
+    return $t.doctrine.roles[role] ?? role;
   }
 
-  function formatCitation(ev: { sourceAuthor?: string; sourceDate?: string }): string {
+  function formatCitation(ev: { sourceAuthor?: string; sourceDate?: string }, fmt: string): string {
     const parts: string[] = [];
     if (ev.sourceAuthor) parts.push(ev.sourceAuthor);
-    if (ev.sourceDate) parts.push(ev.sourceDate);
+    if (ev.sourceDate) parts.push(formatIsoDate(ev.sourceDate, fmt));
     return parts.join(', ');
   }
 </script>
 
 <div class="claim-detail" class:dark={isDark}>
   <nav class="back-nav">
-    <a href="/doctrine" data-route on:click|preventDefault={goBack} aria-label="Back to doctrine">← Back to Doctrine</a>
+    <a href={$href('/doctrine')} data-route on:click|preventDefault={goBack} aria-label={$t.doctrine.backToDoctrineAria}>{$t.doctrine.backToDoctrine}</a>
   </nav>
 
   <header class="claim-header">
     <div class="header-top">
-      <span class="claim-number">Claim #{claim.claimNumber}</span>
+      <span class="claim-number">{$t.doctrine.claimNumber(claim.claimNumber)}</span>
       <StatusBadge status={claim.status} />
     </div>
     <h1 class="claim-title">{claim.title}</h1>
     {#if claim.splitFrom}
       <p class="split-note">
-        Split from <strong>{claim.splitFrom}</strong> in {claim.splitVersion}
+        {$t.doctrine.splitFrom} <strong>{claim.splitFrom}</strong> {$t.doctrine.splitIn} {claim.splitVersion}
       </p>
     {/if}
   </header>
 
   <section class="statement-card">
-    <h2 class="section-label">Statement</h2>
-    <p class="statement-text">{claim.statement}</p>
+    <h2 class="section-label">{$t.doctrine.statement}</h2>
+    <p class="statement-text"><LangText text={claim.statement} /></p>
   </section>
 
   <section class="rationale-card">
-    <h2 class="section-label">Rationale</h2>
-    <p class="rationale-text">{claim.rationale}</p>
+    <h2 class="section-label">{$t.doctrine.rationale}</h2>
+    <p class="rationale-text"><LangText text={claim.rationale} /></p>
   </section>
 
   <section class="confidence-section">
-    <h2 class="section-label">Confidence Level</h2>
+    <h2 class="section-label">{$t.doctrine.confidenceLevel}</h2>
     <ConfidenceBar status={claim.status} {statusDefinitions} />
   </section>
 
   <div class="evidence-columns">
     <section class="evidence-col">
-      <h2 class="section-label">Supporting Signals ({claim.supportingSignals.length})</h2>
+      <h2 class="section-label">{$t.doctrine.supportingSignals} ({claim.supportingSignals.length})</h2>
       <ul class="signal-list supporting">
         {#each claim.supportingSignals as signal}
-          <li>{signal}</li>
+          <li><LangText text={signal} /></li>
         {/each}
       </ul>
     </section>
 
     <section class="evidence-col">
-      <h2 class="section-label">Challenges ({claim.challenges.length})</h2>
+      <h2 class="section-label">{$t.doctrine.challenges} ({claim.challenges.length})</h2>
       <ul class="signal-list challenges">
         {#each claim.challenges as challenge}
-          <li>{challenge}</li>
+          <li><LangText text={challenge} /></li>
         {/each}
       </ul>
     </section>
@@ -100,11 +100,11 @@
   {#if sortedEvidence.length > 0}
     <section class="evidence-section">
       <h2 class="section-label">
-        Evidence ({sortedEvidence.length})
+        {$t.doctrine.evidence} ({sortedEvidence.length})
         <span class="evidence-breakdown">
-          {#if supportingCount > 0}<span class="eb-supporting">{supportingCount} supporting</span>{/if}
-          {#if challengingCount > 0}<span class="eb-challenging">{challengingCount} challenging</span>{/if}
-          {#if contextualCount > 0}<span class="eb-contextual">{contextualCount} contextual</span>{/if}
+          {#if supportingCount > 0}<span class="eb-supporting">{$t.doctrine.roleCount(supportingCount, roleLabel('supporting'))}</span>{/if}
+          {#if challengingCount > 0}<span class="eb-challenging">{$t.doctrine.roleCount(challengingCount, roleLabel('challenging'))}</span>{/if}
+          {#if contextualCount > 0}<span class="eb-contextual">{$t.doctrine.roleCount(contextualCount, roleLabel('contextual'))}</span>{/if}
         </span>
       </h2>
       <div class="evidence-items">
@@ -113,7 +113,7 @@
             <div class="ev-header">
               <div class="ev-badges">
                 <span class="tier-badge" style="background-color: {tierColors(ev.tier).bg}; color: {tierColors(ev.tier).fg};">
-                  Tier {ev.tier}
+                  {$t.doctrine.tier(ev.tier)}
                 </span>
                 <span class="role-indicator" style="color: {roleColor(ev.role).fg};">
                   {roleLabel(ev.role)}
@@ -122,19 +122,19 @@
             </div>
             <h3 class="ev-title">
               {#if ev.sourceUrl}
-                <a href={ev.sourceUrl} target="_blank" rel="noopener noreferrer">{ev.sourceTitle}</a>
+                <a href={ev.sourceUrl} target="_blank" rel="noopener noreferrer" lang={sourceLang}>{ev.sourceTitle}</a>
               {:else}
-                {ev.sourceTitle}
+                <cite lang={sourceLang}>{ev.sourceTitle}</cite>
               {/if}
             </h3>
-            {#if formatCitation(ev)}
-              <p class="ev-citation">{formatCitation(ev)}</p>
+            {#if formatCitation(ev, $formatLocale)}
+              <p class="ev-citation">{formatCitation(ev, $formatLocale)}</p>
             {/if}
             {#if ev.sourceUrl}
               <p class="ev-url"><a href={ev.sourceUrl} target="_blank" rel="noopener noreferrer">{ev.sourceUrl}</a></p>
             {/if}
             {#if ev.summary}
-              <p class="ev-summary">{ev.summary}</p>
+              <p class="ev-summary"><LangText text={ev.summary} /></p>
             {/if}
           </div>
         {/each}
@@ -144,13 +144,13 @@
 
   {#if claim.observations.length > 0}
     <section class="observations-section">
-      <h2 class="section-label">Observations</h2>
+      <h2 class="section-label">{$t.doctrine.observations}</h2>
       {#each claim.observations as obs}
         <div class="observation-card">
           <h3 class="obs-period">{obs.period}</h3>
           <ul class="obs-notes">
             {#each obs.notes as note}
-              <li>{note}</li>
+              <li><LangText text={note} /></li>
             {/each}
           </ul>
         </div>
@@ -160,17 +160,35 @@
 
   {#if claim.evaluationCriteria.length > 0}
     <section class="criteria-section">
-      <h2 class="section-label">Evaluation Criteria</h2>
+      <h2 class="section-label">{$t.doctrine.evaluationCriteria}</h2>
       <ul class="criteria-list">
         {#each claim.evaluationCriteria as criterion}
-          <li>{criterion}</li>
+          <li><LangText text={criterion} /></li>
         {/each}
       </ul>
     </section>
   {/if}
+  <footer class="claim-footer">
+    <LanguageSwitcher />
+  </footer>
 </div>
 
 <style>
+  /* <cite> marks the source title semantically; keep the existing visual weight. */
+  .ev-title cite {
+    font-style: inherit;
+  }
+
+  .claim-footer {
+    padding-top: 24px;
+    margin-top: var(--section-spacing);
+    border-top: 1px solid var(--surface-card-border);
+  }
+
+  .claim-footer :global(.language-switcher ul) {
+    justify-content: center;
+  }
+
   .claim-detail {
     max-width: var(--content-max-width);
     margin: 0 auto;
@@ -331,6 +349,11 @@
   :global(.dark) .eb-supporting { color: oklch(0.70 0.16 145); }
   :global(.dark) .eb-challenging { color: oklch(0.70 0.16 25); }
   :global(.dark) .eb-contextual { color: oklch(0.70 0.10 200); }
+
+  /* Keep each "13 supporting" count with its label (and its leading separator) when the line wraps. */
+  .evidence-breakdown span {
+    white-space: nowrap;
+  }
 
   .evidence-breakdown span + span::before {
     content: ' · ';

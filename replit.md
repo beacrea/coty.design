@@ -46,6 +46,11 @@ docs/
 - **ADRs (Architecture Decision Records)** — Technical implementation decisions
 - **DERs (Design Era Records)** — Design philosophy, strategy, and evolution across major versions
 
+## Internationalization (DE/FR)
+
+The portfolio ships in English, German (`/de`), and French (`/fr`). Every English content change must ship with German and French transcreations.
+The canonical rules are in `AGENTS.md`, `portfolio/content/i18n/TRANSCREATION.md`, and `docs/adrs/ADR-005-Internationalization.md`; this file only points to them.
+
 ## User Preferences
 
 - Simple language in explanations
@@ -53,7 +58,7 @@ docs/
 - Iterative development approach
 - Ask before making major architectural changes
 - Detailed explanations welcomed
-- Use Oxford (serial) commas in all copy and written content
+- Use Oxford (serial) commas in all English copy and written content (not in German/French transcreations)
 
 ## Current Version
 

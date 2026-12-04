@@ -5,15 +5,17 @@ import http from 'http';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { agentDetectionMiddleware } from './middleware/agent-detection.js';
+import { localeRedirectMiddleware } from './middleware/locale-negotiation.js';
 import { serveDossier } from './routes/dossier.js';
 import { agentPreview } from './routes/agent-preview.js';
 import { agentInsights, agentInsightsData } from './routes/agent-insights.js';
-import { serveLlmsTxt, serveLlmsFullTxt } from './routes/llms-txt.js';
+import { serveLlmsTxt, serveLlmsFullTxt, llmsTxtHandler, llmsFullTxtHandler } from './routes/llms-txt.js';
 import { serveSitemap } from './routes/sitemap.js';
 import { syncDoctrine } from './routes/sync-doctrine.js';
 import { logAgentVisit, initAnalyticsDb } from './middleware/analytics.js';
 import { registerRoute, mountRegisteredRoutes } from './lib/routes.js';
-import { resolvePageMeta, injectMetaTags, injectDoctrinePage, getIndexHtml, HOME_META } from './lib/og-meta.js';
+import { resolvePageMeta, injectMetaTags, injectDoctrinePage, getIndexHtml, HOME_META, NOT_FOUND_META, loadDoctrine } from './lib/og-meta.js';
+import { TRANSLATED_LOCALES, LOCALE_META, isLocale, localePrefix, localizedAsset, parseLocalePath, negotiateLocale } from '../src/lib/i18n/locales.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -34,7 +36,9 @@ app.use((req, res, next) => {
     && !req.path.startsWith('/api/')
     && !/\.\w+$/.test(req.path);
   if (acceptsHtml || isPageRequest) {
-    res.setHeader('Link', '</llms.txt>; rel="describedby"; type="text/markdown"; title="LLM-readable site description"');
+    const { locale } = parseLocalePath(req.path);
+    res.setHeader('Link', `<${localizedAsset('llms.txt', locale)}>; rel="describedby"; type="text/markdown"; title="LLM-readable site description"`);
+    res.setHeader('Content-Language', LOCALE_META[locale].htmlLang);
   }
   next();
 });
@@ -52,6 +56,23 @@ registerRoute({ path: '/api/agent-insights', method: 'get', handlers: [agentInsi
 registerRoute({ path: '/doctrine', method: 'get', handlers: [], noindex: false, changefreq: 'monthly', priority: 0.8, mountManually: true });
 registerRoute({ path: '/llms.txt', method: 'get', handlers: [serveLlmsTxt], noindex: false, changefreq: 'monthly', priority: 0.8 });
 registerRoute({ path: '/llms-full.txt', method: 'get', handlers: [serveLlmsFullTxt], noindex: false, changefreq: 'monthly', priority: 0.7 });
+for (const locale of TRANSLATED_LOCALES) {
+  const prefix = localePrefix(locale);
+  registerRoute({ path: prefix, method: 'get', handlers: [], noindex: false, changefreq: 'monthly', priority: 0.9, mountManually: true });
+  registerRoute({ path: `${prefix}/doctrine`, method: 'get', handlers: [], noindex: false, changefreq: 'monthly', priority: 0.7, mountManually: true });
+  registerRoute({ path: `${prefix}/llms.txt`, method: 'get', handlers: [llmsTxtHandler(locale)], noindex: false, changefreq: 'monthly', priority: 0.7 });
+  registerRoute({ path: `${prefix}/llms-full.txt`, method: 'get', handlers: [llmsFullTxtHandler(locale)], noindex: false, changefreq: 'monthly', priority: 0.6 });
+}
+
+// Localized doctrine JSON-LD for the client (English stays a static file in public/).
+for (const locale of TRANSLATED_LOCALES) {
+  app.get(localizedAsset('doctrine.jsonld', locale), (_req, res) => {
+    res.setHeader('Content-Type', 'application/ld+json; charset=utf-8');
+    res.setHeader('Content-Language', LOCALE_META[locale].htmlLang);
+    res.setHeader('Cache-Control', 'public, max-age=300');
+    res.send(JSON.stringify({ ...loadDoctrine(locale), inLanguage: LOCALE_META[locale].htmlLang }));
+  });
+}
 
 mountRegisteredRoutes(app);
 
@@ -59,7 +80,8 @@ app.get('/sitemap.xml', serveSitemap);
 
 app.get('/api/dossier-preview', (req, res) => {
   res.setHeader('X-Robots-Tag', 'noindex, nofollow');
-  serveDossier(req, res);
+  const lang = String(req.query.lang ?? 'en');
+  serveDossier(req, res, isLocale(lang) ? lang : 'en');
 });
 
 app.use('/.well-known', express.static(path.resolve(__dirname, '../public/.well-known'), {
@@ -68,16 +90,19 @@ app.use('/.well-known', express.static(path.resolve(__dirname, '../public/.well-
 
 app.use(logAgentVisit);
 app.use(agentDetectionMiddleware);
+app.use(localeRedirectMiddleware);
 
 if (process.env.NODE_ENV === 'production') {
   const distPath = path.resolve(__dirname, '../dist');
 
-  app.get('/', (req, res, next) => {
+  app.get(['/', ...TRANSLATED_LOCALES.map(localePrefix)], (req, res, next) => {
     if (res.locals.isAIAgent) {
-      return serveDossier(req, res);
+      // Agents aren't redirected; on `/` they get the dossier in their Accept-Language instead.
+      const { locale } = parseLocalePath(req.path);
+      return serveDossier(req, res, req.path === '/' ? negotiateLocale(req.headers['accept-language']) ?? locale : locale);
     }
     res.setHeader('Cache-Control', 'no-cache, must-revalidate');
-    const meta = resolvePageMeta('/');
+    const meta = resolvePageMeta(req.path) ?? HOME_META;
     const html = getIndexHtml(distPath);
     const injected = injectDoctrinePage(injectMetaTags(html, meta), req.path);
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
@@ -89,7 +114,11 @@ if (process.env.NODE_ENV === 'production') {
     immutable: true,
   }));
 
+  // index/redirect off: page routes (incl. prerendered dist/de/index.html etc.)
+  // are rendered dynamically below; this only serves real files.
   app.use(express.static(distPath, {
+    index: false,
+    redirect: false,
     maxAge: '1h',
     setHeaders: (res, filePath) => {
       if (filePath.endsWith('.html')) {
@@ -106,7 +135,7 @@ if (process.env.NODE_ENV === 'production') {
     const html = getIndexHtml(distPath);
     if (!meta) {
       res.status(404).setHeader('X-Robots-Tag', 'noindex, nofollow');
-      const injected = injectMetaTags(html, HOME_META);
+      const injected = injectMetaTags(html, NOT_FOUND_META);
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
       return res.send(injected);
     }
@@ -125,9 +154,11 @@ if (process.env.NODE_ENV === 'production') {
     root: path.resolve(__dirname, '..'),
   });
 
-  app.get('/', (req, res, next) => {
+  app.get(['/', ...TRANSLATED_LOCALES.map(localePrefix)], (req, res, next) => {
     if (res.locals.isAIAgent) {
-      return serveDossier(req, res);
+      // Agents aren't redirected; on `/` they get the dossier in their Accept-Language instead.
+      const { locale } = parseLocalePath(req.path);
+      return serveDossier(req, res, req.path === '/' ? negotiateLocale(req.headers['accept-language']) ?? locale : locale);
     }
     next();
   });
@@ -151,7 +182,7 @@ if (process.env.NODE_ENV === 'production') {
         res.setHeader('Content-Type', 'text/html; charset=utf-8');
         if (!meta) {
           res.status(404).setHeader('X-Robots-Tag', 'noindex, nofollow');
-          return res.send(injectMetaTags(html, HOME_META));
+          return res.send(injectMetaTags(html, NOT_FOUND_META));
         }
         res.send(injectDoctrinePage(injectMetaTags(html, meta), req.path));
       })

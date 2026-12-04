@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../stores/router';
   export let heading: string;
   export let description: string;
   export let buttonText: string;
@@ -15,7 +16,7 @@
     </a>
   {:else}
     <a href={buttonUrl} target="_blank" rel="noopener noreferrer" class="cta-button">
-      {buttonText}<span class="sr-only"> (opens in new tab)</span>
+      {buttonText}<span class="sr-only">{$t.ui.opensInNewTab}</span>
     </a>
   {/if}
 </section>

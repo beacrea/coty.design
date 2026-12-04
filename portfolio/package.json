@@ -6,15 +6,22 @@
   "scripts": {
     "dev": "tsx server/index.ts",
     "dev:vite": "vite --host 0.0.0.0 --port 5001",
-    "build": "vite build",
+    "build": "vite build && tsx scripts/prerender.ts",
     "test:doctrine-seo": "tsx --test server/lib/og-meta.test.ts",
+    "test": "tsx --test server/lib/og-meta.test.ts server/lib/locale-negotiation.test.ts tests/i18n/*.test.ts",
     "start": "NODE_ENV=production tsx server/index.ts",
     "preview": "vite preview",
     "migrate-sqlite-to-pg": "tsx scripts/migrate-sqlite-to-pg.ts",
     "validate-corpus": "tsx scripts/validate-corpus.ts",
     "validate-agent": "tsx scripts/validate-agent.ts",
+    "i18n": "tsx scripts/i18n.ts",
+    "i18n:check": "tsx scripts/i18n.ts check",
+    "i18n:native": "tsx scripts/native-review-packet.ts",
+    "i18n:w3c": "node scripts/w3c-i18n-check.mjs dist",
     "lighthouse:local": "lighthouse http://localhost:5000 --chrome-flags='--headless --no-sandbox --disable-gpu' --output=json --output=html --output-path=./lighthouse-report --quiet",
-    "lighthouse:prod": "lighthouse https://coty.design --chrome-flags='--headless --no-sandbox --disable-gpu' --output=json --output=html --output-path=./lighthouse-report --quiet"
+    "lighthouse:prod": "lighthouse https://coty.design --chrome-flags='--headless --no-sandbox --disable-gpu' --output=json --output=html --output-path=./lighthouse-report --quiet",
+    "test:i18n": "tsx --test tests/i18n/*.test.ts",
+    "fonts:subset": "bash scripts/subset-fonts.sh"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^6.2.4",

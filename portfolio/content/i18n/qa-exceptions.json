@@ -1,0 +1,48 @@
+{
+  "$comment": "Reviewed exceptions to tests/i18n/semantics.i18n.test.ts. Each entry needs a reason a reviewer can verify. An entry that no longer matches anything fails the suite, so the list stays honest.",
+  "exceptions": [
+    {
+      "check": "numbers",
+      "locale": "nl",
+      "key": "doctrine.claims[#claim-2].observations[0].notes[0]",
+      "value": "5",
+      "reason": "\"~50% lower cost\" is rendered as \"ongeveer de helft van de kosten\" (about half the cost): same quantity, written in words."
+    },
+    {
+      "check": "identical",
+      "locale": "de",
+      "key": "agent-corpus.careerTimeline[6].roles[0].title",
+      "reason": "Chain of English job titles (Principal Product Designer → … → VP of Product). TRANSCREATION.md keeps job titles that are used in English in this market."
+    },
+    {
+      "check": "identical",
+      "locale": "nl",
+      "key": "agent-corpus.careerTimeline[6].roles[0].title",
+      "reason": "Chain of English job titles (Principal Product Designer → … → VP of Product). TRANSCREATION.md keeps job titles that are used in English in this market."
+    },
+    {
+      "check": "identical",
+      "locale": "fr",
+      "key": "agent-corpus.expertiseDomains[0].evidence",
+      "reason": "A list of organization names (Neighborly, Underline, NAIC, Epiq Systems). Proper nouns stay as written."
+    },
+    {
+      "check": "identical",
+      "locale": "nl",
+      "key": "agent-corpus.expertiseDomains[0].evidence",
+      "reason": "A list of organization names (Neighborly, Underline, NAIC, Epiq Systems). Proper nouns stay as written."
+    },
+    {
+      "check": "identical",
+      "locale": "es",
+      "key": "agent-corpus.careerTimeline[6].roles[0].title",
+      "reason": "Chain of English job titles (Principal Product Designer → … → VP of Product). TRANSCREATION.md keeps job titles that are used in English in this market."
+    },
+    {
+      "check": "identical",
+      "locale": "es",
+      "key": "agent-corpus.expertiseDomains[0].evidence",
+      "reason": "A list of organization names (Neighborly, Underline, NAIC, Epiq Systems). Proper nouns stay as written."
+    }
+  ]
+}
