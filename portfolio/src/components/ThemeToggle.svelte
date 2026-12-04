@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../stores/router';
   import { theme } from '../stores/theme';
 
   $: isDark = $theme === 'dark';
@@ -12,7 +13,7 @@
   class="toggle" 
   class:dark={isDark}
   on:click={handleToggle}
-  aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+  aria-label={isDark ? $t.ui.switchToLight : $t.ui.switchToDark}
 >
   {#if isDark}
     <svg class="icon moon" aria-hidden="true" viewBox="3 -1 23 24" fill="none" xmlns="http://www.w3.org/2000/svg">

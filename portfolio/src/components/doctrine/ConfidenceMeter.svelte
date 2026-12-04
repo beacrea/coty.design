@@ -1,5 +1,6 @@
 <script lang="ts">
   import { theme } from '../../stores/theme';
+  import { t } from '../../stores/router';
   import { confidenceLevel, getStatusColor, getStatusColorDark } from '../../lib/doctrine';
 
   export let status: string;
@@ -10,7 +11,7 @@
   $: colors = isDark ? getStatusColorDark(status) : getStatusColor(status);
 </script>
 
-<div class="meter" aria-label="Confidence: {level} of {maxDots}">
+<div class="meter" aria-label={$t.doctrine.confidenceAria(level, maxDots)}>
   {#each Array(maxDots) as _, i}
     <span
       class="dot"

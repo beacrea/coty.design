@@ -46,6 +46,13 @@ docs/
 - **ADRs (Architecture Decision Records)** — Technical implementation decisions
 - **DERs (Design Era Records)** — Design philosophy, strategy, and evolution across major versions
 
+## Internationalization (DE/FR)
+
+The portfolio is served in English (root), German (`/de`), and French (`/fr`), covering the UI, doctrine, llms.txt, llms-full.txt, dossier, meta tags, hreflang, and sitemap.
+**Every English content change must ship with German and French transcreations in the same change.**
+See `AGENTS.md` and `portfolio/content/i18n/TRANSCREATION.md`.
+Check with `cd portfolio && npm run i18n:check && npm run validate-corpus`.
+
 ## User Preferences
 
 - Simple language in explanations
@@ -53,7 +60,7 @@ docs/
 - Iterative development approach
 - Ask before making major architectural changes
 - Detailed explanations welcomed
-- Use Oxford (serial) commas in all copy and written content
+- Use Oxford (serial) commas in all English copy and written content (not in German/French transcreations)
 
 ## Current Version
 

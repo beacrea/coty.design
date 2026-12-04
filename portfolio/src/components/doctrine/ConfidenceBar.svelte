@@ -1,25 +1,21 @@
 <script lang="ts">
   import { theme } from '../../stores/theme';
+  import { t } from '../../stores/router';
+  import type { DoctrineStatus } from '../../lib/i18n/messages';
   import { confidenceLevel } from '../../lib/doctrine';
 
   export let status: string;
   export let statusDefinitions: Record<string, string> = {};
 
-  const segments = [
-    { label: 'Proposed', level: 1 },
-    { label: 'Active', level: 2 },
-    { label: 'Emerging', level: 3 },
-    { label: 'Supported', level: 4 },
-    { label: 'Strongly Supported', level: 5 },
+  // `key` is the canonical (English) status used by statusDefinitions; `label` is display-only.
+  const segmentKeys: { key: DoctrineStatus; level: number }[] = [
+    { key: 'Proposed', level: 1 },
+    { key: 'Active', level: 2 },
+    { key: 'Emerging', level: 3 },
+    { key: 'Supported', level: 4 },
+    { key: 'Strongly supported', level: 5 },
   ];
-
-  const definitionKeys: Record<string, string> = {
-    'Proposed': 'Proposed',
-    'Active': 'Active',
-    'Emerging': 'Emerging',
-    'Supported': 'Supported',
-    'Strongly Supported': 'Strongly supported',
-  };
+  $: segments = segmentKeys.map((s) => ({ ...s, label: $t.doctrine.statuses[s.key] }));
 
   $: currentLevel = confidenceLevel(status);
   $: isDark = $theme === 'dark';
@@ -36,8 +32,7 @@
     }
   }
 
-  function getDefinition(label: string): string {
-    const key = definitionKeys[label] ?? label;
+  function getDefinition(key: string): string {
     return statusDefinitions[key] ?? '';
   }
 
@@ -60,23 +55,23 @@
         class:dark={isDark}
       >
         <div class="segment-fill"></div>
-        {#if getDefinition(seg.label)}
+        {#if getDefinition(seg.key)}
           <button
             class="segment-label has-tooltip"
-            class:tooltip-open={activeTooltip === seg.label}
-            on:click|stopPropagation={() => toggleTooltip(seg.label)}
+            class:tooltip-open={activeTooltip === seg.key}
+            on:click|stopPropagation={() => toggleTooltip(seg.key)}
             on:keydown={handleKeydown}
-            aria-expanded={activeTooltip === seg.label}
+            aria-expanded={activeTooltip === seg.key}
             aria-describedby="tooltip-{seg.level}"
           >
             {seg.label}
             <span
               class="tooltip"
-              class:visible={activeTooltip === seg.label}
+              class:visible={activeTooltip === seg.key}
               id="tooltip-{seg.level}"
               role="tooltip"
             >
-              {getDefinition(seg.label)}
+              {getDefinition(seg.key)}
             </span>
           </button>
         {:else}

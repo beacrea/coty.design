@@ -1,5 +1,7 @@
 <script lang="ts">
   import { theme } from '../../stores/theme';
+  import { t } from '../../stores/router';
+  import type { DoctrineStatus } from '../../lib/i18n/messages';
   import type { Claim } from '../../lib/doctrine';
   import { getStatusColor, getStatusColorDark, confidenceLevel } from '../../lib/doctrine';
 
@@ -39,6 +41,7 @@
   })();
 
   $: total = claims.length;
+  $: statusLabel = (s: string) => $t.doctrine.statuses[s as DoctrineStatus] ?? s;
 
   let openPopover: string | null = null;
   let hoveredPopover: string | null = null;
@@ -122,7 +125,7 @@
       <div
         class="segment"
         style="flex: {group.count}; background-color: {group.color};"
-        title="{group.status}: {group.count}"
+        title="{statusLabel(group.status)}: {group.count}"
       ></div>
     {/each}
   </div>
@@ -130,12 +133,12 @@
     {#each groups as group}
       <div class="legend-item">
         <span class="legend-dot" style="background-color: {group.color};"></span>
-        <span class="legend-label">{group.status} ({group.count})</span>
+        <span class="legend-label">{statusLabel(group.status)} ({group.count})</span>
         {#if group.definition}
           <span class="info-wrapper">
             <button
               class="info-tap-target"
-              aria-label="{group.status} definition"
+              aria-label={$t.doctrine.definitionAria(statusLabel(group.status))}
               aria-expanded={visiblePopover === group.status}
               on:click={(e) => handleIconClick(group.status, e)}
               on:touchstart={(e) => handleIconTouchStart(group.status, e)}

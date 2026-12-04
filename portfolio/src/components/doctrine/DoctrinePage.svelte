@@ -1,7 +1,6 @@
 <script lang="ts">
-  import { onMount } from 'svelte';
   import { theme } from '../../stores/theme';
-  import { route } from '../../stores/router';
+  import { route, locale, t, href } from '../../stores/router';
   import { fetchDoctrine, type DoctrineData } from '../../lib/doctrine';
   import DoctrineDashboard from './DoctrineDashboard.svelte';
   import ClaimDetail from './ClaimDetail.svelte';
@@ -12,15 +11,21 @@
 
   $: isDark = $theme === 'dark';
 
-  onMount(async () => {
+  let requestId = 0;
+  async function load(l: typeof $locale) {
+    const id = ++requestId;
+    loading = data === null;
     try {
-      data = await fetchDoctrine();
+      const next = await fetchDoctrine(l);
+      if (id === requestId) { data = next; error = null; }
     } catch (e) {
-      error = 'Failed to load doctrine data.';
+      if (id === requestId) error = $t.doctrine.loadError;
     } finally {
-      loading = false;
+      if (id === requestId) loading = false;
     }
-  });
+  }
+
+  $: load($locale);
 
   $: currentClaim = (() => {
     if (!data || $route.page !== 'claim-detail' || !$route.claimId) return null;
@@ -31,7 +36,7 @@
 <div class="doctrine-page" class:dark={isDark}>
   {#if loading}
     <div class="loading">
-      <p>Loading doctrine…</p>
+      <p>{$t.doctrine.loading}</p>
     </div>
   {:else if error}
     <div class="error">
@@ -44,9 +49,9 @@
       {:else}
         <div class="not-found">
           <nav class="back-nav">
-            <a href="/doctrine" data-route>← Back to Doctrine</a>
+            <a href={$href('/doctrine')} data-route>{$t.doctrine.backToDoctrine}</a>
           </nav>
-          <p>Claim not found.</p>
+          <p>{$t.doctrine.claimNotFound}</p>
         </div>
       {/if}
     {:else}

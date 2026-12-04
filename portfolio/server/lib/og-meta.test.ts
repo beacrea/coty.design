@@ -63,3 +63,30 @@ test('invalid doctrine claim remains a noindex 404 response', () => {
   assert.doesNotMatch(response.body, /<h1>Doctrine<\/h1>/);
   assert.doesNotMatch(response.body, /"@type":"CollectionPage"/);
 });
+test('localized home injects lang, hreflang cluster, and localized placeholder', () => {
+  const response = renderProductionResponse('/de');
+
+  assert.equal(response.status, 200);
+  assert.match(response.body, /<html lang="de">/);
+  assert.match(response.body, /<link rel="canonical" href="https:\/\/coty\.design\/de" \/>/);
+  assert.match(response.body, /hreflang="fr" href="https:\/\/coty\.design\/fr"/);
+  assert.match(response.body, /hreflang="x-default" href="https:\/\/coty\.design\/"/);
+  assert.match(response.body, /href="\/de\/llms\.txt"/);
+  assert.match(response.body, /Produktarchitekt/);
+});
+
+test('localized claim renders translated static content with localized URLs', () => {
+  const response = renderProductionResponse('/fr/doctrine/execution-constraint');
+
+  assert.equal(response.status, 200);
+  assert.match(response.body, /<html lang="fr">/);
+  assert.match(response.body, /href="\/fr\/doctrine">← Retour à la doctrine/);
+  assert.match(response.body, /"inLanguage":"fr"/);
+  assert.match(response.body, /https:\/\/coty\.design\/fr\/doctrine\/execution-constraint/);
+  assert.doesNotMatch(response.body, /<h2>Rationale<\/h2>/);
+});
+
+test('unsupported locale prefix is a 404, English paths stay unprefixed', () => {
+  assert.equal(renderProductionResponse('/es').status, 404);
+  assert.equal(resolvePageMeta('/doctrine')?.url, 'https://coty.design/doctrine');
+});

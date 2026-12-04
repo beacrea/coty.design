@@ -58,18 +58,26 @@ export interface EvidenceTier {
   description: string;
 }
 
-let cached: DoctrineData | null = null;
+import { localizedAsset, type Locale } from "./i18n/locales";
 
-export async function fetchDoctrine(): Promise<DoctrineData> {
-  if (cached) return cached;
+const cache = new Map<Locale, DoctrineData>();
 
-  const res = await fetch("/doctrine.jsonld");
+/**
+ * Localized doctrine is served by Express (`/de/doctrine.jsonld`) with the
+ * translation overlay already merged; enum-ish fields (`status`, `tier`,
+ * `role`) stay English so colors/ordering keep working — the UI translates them.
+ */
+export async function fetchDoctrine(locale: Locale = "en"): Promise<DoctrineData> {
+  const hit = cache.get(locale);
+  if (hit) return hit;
+
+  const res = await fetch(localizedAsset("doctrine.jsonld", locale));
   if (!res.ok) {
     throw new Error(`Failed to fetch doctrine data: ${res.status}`);
   }
   const raw = await res.json();
 
-  cached = {
+  const data: DoctrineData = {
     name: raw.name,
     description: raw.description,
     version: raw.version,
@@ -125,7 +133,8 @@ export async function fetchDoctrine(): Promise<DoctrineData> {
     })),
   };
 
-  return cached;
+  cache.set(locale, data);
+  return data;
 }
 
 const STATUS_ORDER = [

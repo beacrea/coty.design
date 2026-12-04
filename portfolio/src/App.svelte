@@ -1,6 +1,6 @@
 <script lang="ts">
   import { theme } from './stores/theme';
-  import { route } from './stores/router';
+  import { route, locale, t, href } from './stores/router';
   import ThemeToggle from './components/ThemeToggle.svelte';
   import Opener from './components/Opener.svelte';
   import Section from './components/Section.svelte';
@@ -11,9 +11,10 @@
   import LazyBackground from './components/LazyBackground.svelte';
   import DoctrinePage from './components/doctrine/DoctrinePage.svelte';
   import DoctrinePromo from './components/DoctrinePromo.svelte';
-  import { siteContent } from './lib/content';
+  import { getSiteContent } from './lib/content';
 
   $: isDark = $theme === 'dark';
+  $: siteContent = getSiteContent($locale);
   $: isHome = $route.page === 'home';
   $: isDoctrine = $route.page === 'doctrine' || $route.page === 'claim-detail';
   
@@ -35,8 +36,8 @@
   <button 
     class="observe-toggle"
     on:click={toggleObserveMode}
-    aria-label={observeMode ? 'Show content' : 'Observe organisms'}
-    title={observeMode ? 'Show content' : 'Observe organisms'}
+    aria-label={observeMode ? $t.ui.showContent : $t.ui.observeOrganisms}
+    title={observeMode ? $t.ui.showContent : $t.ui.observeOrganisms}
   >
     {#key animateKey}
     <svg class="microscope-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -55,7 +56,7 @@
   {#if isDoctrine}
     <DoctrinePage />
   {:else}
-    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <a href="#main-content" class="skip-link">{$t.ui.skipLink}</a>
     <main class="page" id="main-content" tabindex="-1" aria-hidden={observeMode || null}>
       <div class="content">
         <header class="header">
@@ -103,10 +104,10 @@
         />
 
         <DoctrinePromo
-          heading="Doctrine"
-          description="Positions I've taken on how AI‑assisted development is changing the nature of work, tracked with explicit evidence standards, periodic observations, and confidence levels."
-          buttonText="View Doctrine →"
-          buttonUrl="/doctrine"
+          heading={siteContent.doctrinePromo.heading}
+          description={siteContent.doctrinePromo.description}
+          buttonText={siteContent.doctrinePromo.buttonText}
+          buttonUrl={$href('/doctrine')}
           internal
         />
 

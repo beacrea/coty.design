@@ -1,5 +1,7 @@
 <script lang="ts">
   import { theme } from '../../stores/theme';
+  import { t } from '../../stores/router';
+  import type { DoctrineStatus } from '../../lib/i18n/messages';
   import { getStatusColor, getStatusColorDark } from '../../lib/doctrine';
 
   export let status: string;
@@ -13,7 +15,7 @@
   style="background-color: {colors.bg}; color: {colors.fg};"
 >
   <span class="dot" style="background-color: {colors.dot};"></span>
-  {status}
+  {$t.doctrine.statuses[status as DoctrineStatus] ?? status}
 </span>
 
 <style>

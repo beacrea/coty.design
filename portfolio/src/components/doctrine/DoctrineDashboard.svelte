@@ -1,5 +1,8 @@
 <script lang="ts">
   import { theme } from '../../stores/theme';
+  import { t, href, locale } from '../../stores/router';
+  import { formatDate } from '../../lib/i18n/messages';
+  import LanguageSwitcher from '../LanguageSwitcher.svelte';
   import type { DoctrineData } from '../../lib/doctrine';
   import StatusBadge from './StatusBadge.svelte';
   import DistributionBar from './DistributionBar.svelte';
@@ -12,41 +15,41 @@
 
 <div class="doctrine-dashboard" class:dark={isDark}>
   <nav class="back-nav">
-    <a href="/" data-route aria-label="Back to portfolio">← Back</a>
+    <a href={$href('/')} data-route aria-label={$t.doctrine.backToPortfolioAria}>{$t.doctrine.back}</a>
   </nav>
 
   <header class="doctrine-header">
-    <h1 class="doctrine-title">Doctrine</h1>
-    <p class="doctrine-subtitle">{data.name.replace('Doctrine: ', '')}</p>
-    <p class="doctrine-attribution">Positions I've taken on how AI-assisted development is evolving, tracked against real-world evidence.</p>
+    <h1 class="doctrine-title">{$t.doctrine.title}</h1>
+    <p class="doctrine-subtitle">{data.name.replace($t.doctrine.namePrefix, '').replace('Doctrine: ', '')}</p>
+    <p class="doctrine-attribution">{$t.doctrine.attribution}</p>
     <div class="doctrine-meta">
       <span>v{data.version.replace('v', '')}</span>
       <span>·</span>
-      <span>Updated {data.dateModified}</span>
+      <span>{$t.doctrine.updated(formatDate(data.dateModified, $locale))}</span>
       <span>·</span>
-      <span>{data.reviewCadence} review</span>
+      <span>{$t.doctrine.reviewShort(data.reviewCadence)}</span>
     </div>
   </header>
 
   <section class="thesis-banner">
-    <h2 class="section-label">Core Thesis</h2>
+    <h2 class="section-label">{$t.doctrine.coreThesis}</h2>
     <blockquote class="thesis-text">{data.thesis}</blockquote>
   </section>
 
   <section class="distribution-section">
-    <h2 class="section-label">Evidence Confidence Distribution</h2>
+    <h2 class="section-label">{$t.doctrine.distribution}</h2>
     <DistributionBar claims={data.claims} statusDefinitions={data.statusDefinitions} />
   </section>
 
   <section class="claims-section">
-    <h2 class="section-label">Claims ({data.claims.length})</h2>
+    <h2 class="section-label">{$t.doctrine.claimsCount(data.claims.length)}</h2>
     <div class="claims-grid">
       {#each data.claims as claim}
         <a
           class="claim-card"
-          href="/doctrine/{claim.shortName}"
+          href={$href(`/doctrine/${claim.shortName}`)}
           data-route
-          aria-label="View claim {claim.claimNumber}: {claim.title}"
+          aria-label={$t.doctrine.viewClaimAria(claim.claimNumber, claim.title)}
         >
           <div class="card-header">
             <span class="claim-number">#{claim.claimNumber}</span>
@@ -57,16 +60,16 @@
           <div class="card-footer">
             <div class="evidence-summary">
               {#if claim.evidence.length > 0}
-                <span class="evidence-label">{claim.evidence.length} {claim.evidence.length === 1 ? 'source' : 'sources'}</span>
+                <span class="evidence-label">{$t.doctrine.sources(claim.evidence.length)}</span>
                 <span class="evidence-sep">·</span>
               {/if}
-              <span class="evidence-label">{claim.supportingSignals.length} signals</span>
+              <span class="evidence-label">{$t.doctrine.signals(claim.supportingSignals.length)}</span>
               {#if claim.challenges.length > 0}
                 <span class="evidence-sep">·</span>
-                <span class="evidence-label">{claim.challenges.length} {claim.challenges.length === 1 ? 'challenge' : 'challenges'}</span>
+                <span class="evidence-label">{$t.doctrine.challengesCount(claim.challenges.length)}</span>
               {/if}
             </div>
-            <span class="view-details">View details →</span>
+            <span class="view-details">{$t.doctrine.viewDetails}</span>
           </div>
         </a>
       {/each}
@@ -74,7 +77,7 @@
   </section>
 
   <section class="definitions-section">
-    <h2 class="section-label">Working Definitions</h2>
+    <h2 class="section-label">{$t.doctrine.workingDefinitions}</h2>
     <dl class="definitions-list">
       {#each data.definitions as def}
         <div class="definition-item">
@@ -91,8 +94,9 @@
         {data.author.name}
       </p>
       <p class="footer-cadence">
-        Review cadence: {data.reviewCadence} · Status: {data.status}
+        {$t.doctrine.reviewFooter(data.reviewCadence, data.status)}
       </p>
+      <LanguageSwitcher />
     </div>
   </footer>
 </div>
@@ -332,5 +336,10 @@
   .footer-cadence {
     font-size: var(--text-size-caption);
     color: var(--semantic-caption);
+  }
+
+  .footer-content :global(.language-switcher ul) {
+    justify-content: center;
+    margin-top: 12px;
   }
 </style>

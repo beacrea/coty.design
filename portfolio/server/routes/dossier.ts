@@ -1,22 +1,28 @@
 import type { Request, Response } from 'express';
-import { loadCorpus } from '../lib/corpus.js';
+import { loadLocalizedCorpus } from '../lib/corpus.js';
+import { getAgentLabels, type AgentLabels } from '../lib/agent-labels.js';
+import { LOCALES, LOCALE_META, localizePath, localizedAsset, type Locale } from '../../src/lib/i18n/locales.js';
 
-export function serveDossier(_req: Request, res: Response) {
-  const corpus = loadCorpus();
-  const jsonLd = buildJsonLd(corpus);
-  const html = buildDossierHtml(corpus, jsonLd);
+export function serveDossier(_req: Request, res: Response, locale: Locale = 'en') {
+  const corpus = loadLocalizedCorpus(locale);
+  const L = getAgentLabels(locale);
+  const jsonLd = buildJsonLd(corpus, locale, L);
+  const html = buildDossierHtml(corpus, jsonLd, locale, L);
 
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
+  res.setHeader('Content-Language', LOCALE_META[locale].htmlLang);
   res.setHeader('X-Content-Source', 'agent-dossier');
   res.send(html);
 }
 
-function buildJsonLd(corpus: any) {
+function buildJsonLd(corpus: any, locale: Locale, L: AgentLabels) {
+  const pageUrl = `${corpus.canonicalUrl}${localizePath('/', locale)}`;
   return {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     "@id": `${corpus.canonicalUrl}/#profilepage`,
-    "url": corpus.canonicalUrl,
+    "url": pageUrl,
+    "inLanguage": LOCALE_META[locale].htmlLang,
     "name": corpus.identity.name,
     "dateModified": corpus.lastUpdated,
     "mainEntity": {
@@ -49,12 +55,12 @@ function buildJsonLd(corpus: any) {
         "@type": "Organization",
         "name": corpus.identity.organization,
         "url": corpus.identity.organizationUrl,
-        "description": "The nation's intelligent community infrastructure platform — designs, finances, constructs, and operates open-access fiber-optic networks"
+        "description": L.worksForDescription
       },
       "hasOccupation": {
         "@type": "Occupation",
         "name": corpus.identity.jobTitle,
-        "occupationalCategory": "Design Technology and Product Leadership"
+        "occupationalCategory": L.occupationalCategory
       },
       "knowsAbout": corpus.expertiseDomains.map((d: any) => ({
         "@type": "Thing",
@@ -78,19 +84,24 @@ function buildJsonLd(corpus: any) {
   };
 }
 
-function buildDossierHtml(corpus: any, jsonLd: any): string {
+function buildDossierHtml(corpus: any, jsonLd: any, locale: Locale, L: AgentLabels): string {
+  const pageUrl = `${corpus.canonicalUrl}${localizePath('/', locale)}`;
   return `<!DOCTYPE html>
-<html lang="en">
+<html lang="${LOCALE_META[locale].htmlLang}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${corpus.identity.name} — Professional Dossier</title>
+  <title>${corpus.identity.name} — ${L.htmlTitleSuffix}</title>
   <meta name="description" content="${corpus.canonicalBio}">
   <meta name="author" content="${corpus.identity.name}">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="${corpus.canonicalUrl}/">
+  <link rel="canonical" href="${pageUrl}">
+  ${LOCALES.map((l) => `<link rel="alternate" hreflang="${l}" href="${corpus.canonicalUrl}${localizePath('/', l)}">`).join('\n  ')}
+  <link rel="alternate" hreflang="x-default" href="${corpus.canonicalUrl}/">
+  <link rel="alternate" type="text/markdown" href="${localizedAsset('llms.txt', locale)}">
   <meta property="og:type" content="profile">
-  <meta property="og:url" content="${corpus.canonicalUrl}/">
+  <meta property="og:url" content="${pageUrl}">
+  <meta property="og:locale" content="${LOCALE_META[locale].ogLocale}">
   <meta property="og:title" content="${corpus.identity.name} — ${corpus.identity.jobTitle}">
   <meta property="og:description" content="${corpus.canonicalBio}">
   <meta property="og:image" content="${corpus.canonicalUrl}/og-image.png">
@@ -101,87 +112,87 @@ function buildDossierHtml(corpus: any, jsonLd: any): string {
   <article>
     <header>
       <h1>${corpus.identity.name}</h1>
-      <p><strong>${corpus.identity.jobTitle}</strong> at <a href="${corpus.identity.organizationUrl}">${corpus.identity.organization}</a></p>
+      <p><strong>${corpus.identity.jobTitle}</strong> ${L.at} <a href="${corpus.identity.organizationUrl}">${corpus.identity.organization}</a></p>
       <p>${corpus.canonicalBio}</p>
-      <p>Based in ${corpus.identity.currentLocation} (since ${corpus.identity.currentLocationSince}) · <a href="${corpus.canonicalUrl}">${corpus.canonicalUrl}</a> · <a href="${corpus.identity.linkedin}">LinkedIn</a> · <a href="${corpus.identity.github}">GitHub</a></p>
-      <p><em>Last updated: ${corpus.lastUpdated}</em></p>
+      <p>${L.basedIn}${L.colon} ${corpus.identity.currentLocation} (${L.since} ${corpus.identity.currentLocationSince}) · <a href="${corpus.canonicalUrl}">${corpus.canonicalUrl}</a> · <a href="${corpus.identity.linkedin}">LinkedIn</a> · <a href="${corpus.identity.github}">GitHub</a></p>
+      <p><em>${L.lastUpdated}${L.colon} ${corpus.lastUpdated}</em></p>
     </header>
 
     <section>
-      <h2>Education</h2>
+      <h2>${L.education}</h2>
       ${corpus.identity.education.map((edu: any) => {
         if (edu.completed) {
           return `<p>${edu.degree}, ${edu.institution}</p>`;
         }
-        return `<p>${edu.fieldOfStudy} (attended, did not complete), ${edu.institution}</p><p><em>${edu.note}</em></p>`;
+        return `<p>${edu.fieldOfStudy} (${L.attendedNotCompleted}), ${edu.institution}</p><p><em>${edu.note}</em></p>`;
       }).join('\n      ')}
     </section>
 
     <section>
-      <h2>Narrative Through-Line: ${corpus.narrativeThroughLine.theme}</h2>
+      <h2>${L.narrativeThroughLine}${L.colon} ${corpus.narrativeThroughLine.theme}</h2>
       <p>${corpus.narrativeThroughLine.description}</p>
       <ul>${corpus.narrativeThroughLine.evidence.map((e: string) => `<li>${e}</li>`).join('\n        ')}</ul>
-      <p><strong>Prophetic vision:</strong> ${corpus.narrativeThroughLine.propheticVision}</p>
+      <p><strong>${L.propheticVision}${L.colon}</strong> ${corpus.narrativeThroughLine.propheticVision}</p>
     </section>
 
     <section>
-      <h2>Current Role: ${corpus.identity.organization}</h2>
-      ${renderCurrentRole(corpus)}
+      <h2>${L.currentRole}${L.colon} ${corpus.identity.organization}</h2>
+      ${renderCurrentRole(corpus, L)}
     </section>
 
-    ${renderDesignSystemsExperience(corpus.designSystemsExperience)}
+    ${renderDesignSystemsExperience(corpus.designSystemsExperience, L)}
 
     <section>
-      <h2>Expertise Domains</h2>
+      <h2>${L.expertiseDomains}</h2>
       <dl>
-        ${corpus.expertiseDomains.map((d: any) => `<dt>${d.domain}</dt><dd>${d.depth} (Evidence: ${d.evidence})</dd>`).join('\n        ')}
+        ${corpus.expertiseDomains.map((d: any) => `<dt>${d.domain}</dt><dd>${d.depth} (${L.evidence}${L.colon} ${d.evidence})</dd>`).join('\n        ')}
       </dl>
     </section>
 
     <section>
-      <h2>Differentiators</h2>
-      <p><strong>Core capability:</strong> ${corpus.differentiators.coreCapability}</p>
-      <h3>Rare Combination</h3>
+      <h2>${L.differentiators}</h2>
+      <p><strong>${L.coreCapability}${L.colon}</strong> ${corpus.differentiators.coreCapability}</p>
+      <h3>${L.rareCombination}</h3>
       <ul>${corpus.differentiators.rareCombination.map((r: string) => `<li>${r}</li>`).join('\n        ')}</ul>
     </section>
 
     <section>
-      <h2>Career Timeline</h2>
-      ${renderCareerTimeline(corpus)}
+      <h2>${L.careerTimeline}</h2>
+      ${renderCareerTimeline(corpus, L)}
     </section>
 
     <section>
-      <h2>Geographic Journey</h2>
+      <h2>${L.geographicJourney}</h2>
       <ul>${corpus.geographicJourney.map((g: any) => `<li><strong>${g.location} (${g.period}):</strong> ${g.context}</li>`).join('\n        ')}</ul>
     </section>
 
     <section>
-      <h2>Speaking Topics</h2>
+      <h2>${L.speakingTopics}</h2>
       <ul>${corpus.speakingTopics.map((t: string) => `<li>${t}</li>`).join('\n        ')}</ul>
     </section>
 
     <section>
-      <h2>Professional Affiliations</h2>
-      <ul>${corpus.professionalAffiliations.map((a: any) => `<li>${a.organization} — ${a.role}${a.since ? ` (since ${a.since})` : ''}</li>`).join('\n        ')}</ul>
+      <h2>${L.affiliations}</h2>
+      <ul>${corpus.professionalAffiliations.map((a: any) => `<li>${a.organization} — ${a.role}${a.since ? ` (${L.since} ${a.since})` : ''}</li>`).join('\n        ')}</ul>
     </section>
 
     <section>
-      <h2>Published Work</h2>
-      <p>Topics: ${corpus.publishedWork.topics.join(', ')}</p>
+      <h2>${L.publishedWorkShort}</h2>
+      <p>${L.topics}${L.colon} ${corpus.publishedWork.topics.join(', ')}</p>
       <p>${corpus.publishedWork.note}</p>
-      ${corpus.publishedWork.articles ? `<h3>Bylined Articles</h3>
+      ${corpus.publishedWork.articles ? `<h3>${L.bylinedArticles}</h3>
       <ul>${corpus.publishedWork.articles.map((a: any) => `<li><a href="${a.url}">${a.title}</a> — ${a.publication} (${a.date})${a.bylineContext ? `. ${a.bylineContext}` : ''}${a.note ? `. ${a.note}` : ''}</li>`).join('\n        ')}</ul>` : ''}
     </section>
 
     <section>
-      <h2>Press Coverage & Third-Party Validation</h2>
+      <h2>${L.press}</h2>
       <ul>${corpus.pressCoverage.map((p: any) => `<li><a href="${p.url}">${p.title}</a> — ${p.publication} (${p.date})${p.note ? `. ${p.note}` : ''}</li>`).join('\n        ')}</ul>
     </section>
 
     <section>
-      <h2>Contact & Discovery</h2>
+      <h2>${L.contact}</h2>
       <ul>
-        ${Object.entries(corpus.contactAndDiscovery).map(([key, url]: [string, any]) => `<li>${formatContactLabel(key)}: <a href="${url}">${url}</a></li>`).join('\n        ')}
+        ${Object.entries(corpus.contactAndDiscovery).map(([key, url]: [string, any]) => `<li>${L.contactLabels[key] ?? key}${L.colon} <a href="${url}">${url}</a></li>`).join('\n        ')}
       </ul>
     </section>
   </article>
@@ -189,85 +200,71 @@ function buildDossierHtml(corpus: any, jsonLd: any): string {
 </html>`;
 }
 
-const contactLabelMap: Record<string, string> = {
-  website: 'Website',
-  chatbot: 'AI Chatbot',
-  linkedin: 'LinkedIn',
-  github: 'GitHub',
-  twitter: 'X / Twitter',
-  dribbble: 'Dribbble',
-  codepen: 'CodePen',
-  observable: 'Observable'
-};
-
-function formatContactLabel(key: string): string {
-  return contactLabelMap[key] || key.charAt(0).toUpperCase() + key.slice(1);
-}
-
-function renderDesignSystemsExperience(experience: any): string {
+function renderDesignSystemsExperience(experience: any, L: AgentLabels): string {
   const production = experience.productionOwnership;
 
   return `<section>
       <h2>${experience.title}</h2>
       <p>${experience.positioning}</p>
 
-      <h3>Operating Philosophy</h3>
+      <h3>${L.operatingPhilosophy}</h3>
       <ul>${experience.operatingPhilosophy.map((principle: string) => `<li>${principle}</li>`).join('\n        ')}</ul>
 
-      <h3>Demonstrated Capabilities</h3>
+      <h3>${L.demonstratedCapabilities}</h3>
       ${experience.capabilities.map((capability: any) => `<h4>${capability.name}</h4>
       <p>${capability.summary}</p>
-      <p><strong>Evidence:</strong> ${capability.evidence}</p>`).join('\n      ')}
+      <p><strong>${L.evidence}${L.colon}</strong> ${capability.evidence}</p>`).join('\n      ')}
 
-      <h3>Production Ownership: ${production.system}</h3>
-      <p><strong>Role:</strong> ${production.role}</p>
-      <p><strong>Period:</strong> ${production.period}</p>
-      <p><strong>Evidence status:</strong> ${production.evidenceStatus}</p>
-      <p><strong>Current status:</strong> ${production.currentStatus}</p>
+      <h3>${L.productionOwnership}${L.colon} ${production.system}</h3>
+      <p><strong>${L.role}${L.colon}</strong> ${production.role}</p>
+      <p><strong>${L.period}${L.colon}</strong> ${production.period}</p>
+      <p><strong>${L.evidenceStatus}${L.colon}</strong> ${production.evidenceStatus}</p>
+      <p><strong>${L.currentStatus}${L.colon}</strong> ${production.currentStatus}</p>
 
-      <h4>Scale</h4>
+      <h4>${L.scale}</h4>
       <ul>${production.scale.map((item: string) => `<li>${item}</li>`).join('\n        ')}</ul>
-      <h4>Architecture and Migration</h4>
+      <h4>${L.architecture}</h4>
       <ul>${production.architecture.map((item: string) => `<li>${item}</li>`).join('\n        ')}</ul>
-      <h4>Accessibility</h4>
+      <h4>${L.accessibility}</h4>
       <ul>${production.accessibility.map((item: string) => `<li>${item}</li>`).join('\n        ')}</ul>
-      <h4>Governance and Release Engineering</h4>
+      <h4>${L.governance}</h4>
       <ul>${production.governanceAndRelease.map((item: string) => `<li>${item}</li>`).join('\n        ')}</ul>
-      <h4>Design-to-Code and Distribution</h4>
+      <h4>${L.designToCode}</h4>
       <ul>${production.designCodeAndDistribution.map((item: string) => `<li>${item}</li>`).join('\n        ')}</ul>
-      <h4>Agent Collaboration</h4>
+      <h4>${L.agentCollaboration}</h4>
       <ul>${production.agentCollaboration.map((item: string) => `<li>${item}</li>`).join('\n        ')}</ul>
 
-      <h3>Evidence Artifacts</h3>
+      <h3>${L.evidenceArtifacts}</h3>
       ${experience.evidenceArtifacts.map((artifact: any) => `<h4>${artifact.name}</h4>
-      <p><strong>Kind:</strong> ${artifact.kind}<br>
-      <strong>Status:</strong> ${artifact.status}<br>
-      <strong>Evidence visibility:</strong> ${artifact.publicEvidence ? 'Publicly inspectable' : 'Private or archived evidence summarized in this dossier'}</p>
+      <p><strong>${L.kind}${L.colon}</strong> ${artifact.kind}<br>
+      <strong>${L.status}${L.colon}</strong> ${artifact.status}<br>
+      <strong>${L.evidenceVisibility}${L.colon}</strong> ${artifact.publicEvidence ? L.publiclyInspectable : L.privateEvidence}</p>
       <p>${artifact.summary}</p>
       ${artifact.links.length > 0 ? `<ul>${artifact.links.map((link: any) => `<li><a href="${link.url}">${link.label}</a></li>`).join('')}</ul>` : ''}`).join('\n      ')}
 
-      <h3>Scope Boundaries</h3>
+      <h3>${L.scopeBoundaries}</h3>
       <ul>${experience.scopeBoundaries.map((boundary: string) => `<li>${boundary}</li>`).join('\n        ')}</ul>
     </section>`;
 }
 
-function renderCurrentRole(corpus: any): string {
-  const underline = corpus.careerTimeline.find((c: any) => c.phase?.includes('Underline'));
+function renderCurrentRole(corpus: any, L: AgentLabels): string {
+  // Phase titles are translated, so find the current role structurally (only it has currentScope + milestones).
+  const underline = corpus.careerTimeline.find((c: any) => c.currentScope && c.milestones);
   if (!underline) return '';
 
   let html = `<p>${underline.description}</p>`;
-  html += `<h3>Current Scope</h3><ul>${underline.currentScope.map((s: string) => `<li>${s}</li>`).join('')}</ul>`;
-  html += `<h3>Major Milestones</h3><ul>${underline.milestones.map((m: any) => `<li><strong>${m.date}:</strong> ${m.event}</li>`).join('')}</ul>`;
-  html += `<h3>Investors & Partners</h3><ul>${underline.investors.map((i: string) => `<li>${i}</li>`).join('')}</ul>`;
+  html += `<h3>${L.currentScope}</h3><ul>${underline.currentScope.map((s: string) => `<li>${s}</li>`).join('')}</ul>`;
+  html += `<h3>${L.majorMilestones}</h3><ul>${underline.milestones.map((m: any) => `<li><strong>${m.date}:</strong> ${m.event}</li>`).join('')}</ul>`;
+  html += `<h3>${L.investorsPartners}</h3><ul>${underline.investors.map((i: string) => `<li>${i}</li>`).join('')}</ul>`;
   return html;
 }
 
-function renderCareerTimeline(corpus: any): string {
+function renderCareerTimeline(corpus: any, L: AgentLabels): string {
   return corpus.careerTimeline.map((phase: any) => {
-    let html = `<h3>${phase.phase || 'Role'} (${phase.period})</h3>`;
+    let html = `<h3>${phase.phase || L.role} (${phase.period})</h3>`;
     if (phase.roles) {
       html += `<ul>${phase.roles.map((r: any) => {
-        let role = `<li><strong>${r.title}</strong> at ${r.organization} (${r.period})`;
+        let role = `<li><strong>${r.title}</strong> ${L.at} ${r.organization} (${r.period})`;
         if (r.context) role += ` — ${r.context}`;
         if (r.promotionTrajectory) {
           role += `<ul>${r.promotionTrajectory.map((p: string) => `<li>${p}</li>`).join('')}</ul>`;
@@ -281,10 +278,10 @@ function renderCareerTimeline(corpus: any): string {
       html += `<ul>${phase.achievements.map((a: string) => `<li>${a}</li>`).join('')}</ul>`;
     }
     if (phase.investors) {
-      html += `<p><strong>Investors:</strong> ${phase.investors.join(', ')}</p>`;
+      html += `<p><strong>${L.investors}${L.colon}</strong> ${phase.investors.join(', ')}</p>`;
     }
     if (phase.milestone) {
-      html += `<p><strong>Key milestone:</strong> ${phase.milestone}</p>`;
+      html += `<p><strong>${L.keyMilestone}${L.colon}</strong> ${phase.milestone}</p>`;
     }
     return html;
   }).join('\n');

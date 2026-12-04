@@ -1,6 +1,9 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { loadLocalized, invalidateLocalizedCache } from './i18n.js';
+import { DEFAULT_LOCALE, LOCALES, LOCALE_META, localizePath, localizedAsset, parseLocalePath, type Locale } from '../../src/lib/i18n/locales.js';
+import { getMessages, type DoctrineStatus } from '../../src/lib/i18n/messages.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -12,6 +15,10 @@ export interface PageMeta {
   description: string;
   twitterDescription?: string;
   url: string;
+  /** Defaults to English when omitted (keeps older call sites/tests valid). */
+  locale?: Locale;
+  /** Locale-free path, used to build hreflang alternates. */
+  basePath?: string;
 }
 
 interface RawClaim {
@@ -43,20 +50,33 @@ interface RawDoctrine {
   claims?: RawClaim[];
 }
 
-export const HOME_META: PageMeta = {
-  title: 'Coty Beasley - Design and Product Leader',
-  description: 'Good design brings clarity to complexity and makes technology actually useful. Design and product leadership portfolio.',
-  twitterDescription: 'Good design brings clarity to complexity and makes technology actually useful.',
-  url: `${BASE_URL}/`,
-};
+function homeMeta(locale: Locale): PageMeta {
+  const m = getMessages(locale).meta;
+  return {
+    title: m.title,
+    description: m.description,
+    twitterDescription: m.twitterDescription,
+    url: `${BASE_URL}${localizePath('/', locale)}`,
+    locale,
+    basePath: '/',
+  };
+}
+
+export const HOME_META: PageMeta = homeMeta(DEFAULT_LOCALE);
 
 let doctrineCache: RawDoctrine | null = null;
 
 export function invalidateDoctrineCache(): void {
   doctrineCache = null;
+  invalidateLocalizedCache('doctrine');
 }
 
-export function loadDoctrine(): RawDoctrine {
+/** Doctrine with the locale overlay applied; enum fields (status/tier/role) stay English by design. */
+export function loadDoctrine(locale: Locale = DEFAULT_LOCALE): RawDoctrine {
+  return loadLocalized('doctrine', locale, loadSourceDoctrine);
+}
+
+function loadSourceDoctrine(): RawDoctrine {
   if (doctrineCache) return doctrineCache;
   const docPath = path.resolve(__dirname, '../../public/doctrine.jsonld');
   const raw = fs.readFileSync(docPath, 'utf-8');
@@ -80,9 +100,9 @@ function claimSlug(claim: RawClaim): string {
   return claim.shortName || (claim['@id'] ?? '').replace(/^#/, '');
 }
 
-function findClaim(claimId: string): RawClaim | undefined {
+function findClaim(claimId: string, locale: Locale = DEFAULT_LOCALE): RawClaim | undefined {
   const decoded = decodeURIComponent(claimId);
-  return (loadDoctrine().claims ?? []).find((claim) => {
+  return (loadDoctrine(locale).claims ?? []).find((claim) => {
     const id = (claim['@id'] ?? '').replace(/^#/, '');
     return id === decoded || claim.shortName === decoded;
   });
@@ -92,38 +112,42 @@ export function getDoctrineClaimSlugs(): string[] {
   return (loadDoctrine().claims ?? []).map(claimSlug).filter(Boolean);
 }
 
-function getDoctrineMeta(): PageMeta {
-  const doctrine = loadDoctrine();
+function getDoctrineMeta(locale: Locale): PageMeta {
+  const doctrine = loadDoctrine(locale);
   const title = doctrine.name
     ? `${doctrine.name} — Coty Beasley`
-    : 'Doctrine — Coty Beasley';
+    : `${getMessages(locale).doctrine.title} — Coty Beasley`;
   const description = plainTextSummary(doctrine.thesis ?? doctrine.description);
-  return { title, description, url: `${BASE_URL}/doctrine` };
+  return { title, description, url: `${BASE_URL}${localizePath('/doctrine', locale)}`, locale, basePath: '/doctrine' };
 }
 
-function getClaimMeta(claimId: string): PageMeta | null {
-  const claim = findClaim(claimId);
+function getClaimMeta(claimId: string, locale: Locale): PageMeta | null {
+  const claim = findClaim(claimId, locale);
   if (!claim) return null;
   const claimTitle = claim.title ?? claimId;
   const resolvedId = claimSlug(claim) || claimId;
+  const basePath = `/doctrine/${resolvedId}`;
   return {
     title: `${claimTitle} — Coty Beasley`,
     description: plainTextSummary(claim.statement),
-    url: `${BASE_URL}/doctrine/${resolvedId}`,
+    url: `${BASE_URL}${localizePath(basePath, locale)}`,
+    locale,
+    basePath,
   };
 }
 
 export function resolvePageMeta(urlPath: string): PageMeta | null {
-  const normalized = urlPath.replace(/\/$/, '') || '/';
+  const { locale, path: localPath } = parseLocalePath(urlPath);
+  const normalized = localPath.replace(/\/$/, '') || '/';
 
-  if (normalized === '/') return HOME_META;
+  if (normalized === '/') return homeMeta(locale);
 
-  if (normalized === '/doctrine') return getDoctrineMeta();
+  if (normalized === '/doctrine') return getDoctrineMeta(locale);
 
   const claimMatch = normalized.match(/^\/doctrine\/(.+)$/);
   if (claimMatch) {
     const claimId = claimMatch[1];
-    return getClaimMeta(claimId);
+    return getClaimMeta(claimId, locale);
   }
 
   return null;
@@ -178,18 +202,58 @@ export function injectMetaTags(html: string, meta: PageMeta): string {
     `$1${escapeHtml(meta.url)}$2`,
   );
 
+  const locale = meta.locale ?? DEFAULT_LOCALE;
+  result = result.replace(/<html lang="[^"]*"/, `<html lang="${LOCALE_META[locale].htmlLang}"`);
+  result = result.replace(
+    /(<link\s+rel="describedby"\s+type="text\/markdown"\s+href=")[^"]*(")/,
+    `$1${localizedAsset('llms.txt', locale)}$2`,
+  );
+
+  // hreflang cluster + og:locale. Only for resolvable pages: a 404 must not advertise alternates.
+  if (meta.basePath) {
+    const alternates = [
+      ...LOCALES.map((l) => `<link rel="alternate" hreflang="${LOCALE_META[l].htmlLang}" href="${escapeHtml(`${BASE_URL}${localizePath(meta.basePath!, l)}`)}" />`),
+      `<link rel="alternate" hreflang="x-default" href="${escapeHtml(`${BASE_URL}${meta.basePath}`)}" />`,
+      `<meta property="og:locale" content="${LOCALE_META[locale].ogLocale}" />`,
+      ...LOCALES.filter((l) => l !== locale).map((l) => `<meta property="og:locale:alternate" content="${LOCALE_META[l].ogLocale}" />`),
+    ].join('\n    ');
+    result = result.replace(/(<link\s+rel="canonical"[^>]*>)/, `$1\n    ${alternates}`);
+  }
+
   return result;
 }
 
-export function injectDoctrinePage(html: string, urlPath: string): string {
-  const normalized = urlPath.replace(/\/$/, '');
-  if (normalized !== '/doctrine' && !normalized.startsWith('/doctrine/')) return html;
+/**
+ * Swap the pre-hydration placeholder (static English copy in index.html) for
+ * the locale's opener so non-English pages don't flash English before mount
+ * and crawlers that skip JS still see localized text.
+ */
+export function injectHomePlaceholder(html: string, urlPath: string): string {
+  const { locale, path: localPath } = parseLocalePath(urlPath);
+  if (locale === DEFAULT_LOCALE || (localPath.replace(/\/$/, '') || '/') !== '/') return html;
+  const { opener } = getMessages(locale).site;
+  return html.replace(
+    /<div id="app-placeholder">[\s\S]*?<\/div>\s*<div id="app"><\/div>/,
+    `<div id="app-placeholder">
+      <div class="placeholder-content">
+        <h1>${escapeHtml(opener.name)}</h1>
+        <p class="placeholder-role">${escapeHtml(opener.role)}</p>
+        <p class="placeholder-summary">${escapeHtml(opener.summary)}</p>
+      </div>
+    </div>\n    <div id="app"></div>`,
+  );
+}
 
-  const doctrine = loadDoctrine();
+export function injectDoctrinePage(html: string, urlPath: string): string {
+  const { locale, path: localPath } = parseLocalePath(urlPath);
+  const normalized = localPath.replace(/\/$/, '');
+  if (normalized !== '/doctrine' && !normalized.startsWith('/doctrine/')) return injectHomePlaceholder(html, urlPath);
+
+  const doctrine = loadDoctrine(locale);
   const claimId = normalized.startsWith('/doctrine/') ? normalized.slice('/doctrine/'.length) : null;
-  const claim = claimId ? findClaim(claimId) : undefined;
-  const body = claim ? renderClaimBody(doctrine, claim) : renderDoctrineBody(doctrine);
-  const jsonLd = claim ? claimStructuredData(doctrine, claim) : doctrineStructuredData(doctrine);
+  const claim = claimId ? findClaim(claimId, locale) : undefined;
+  const body = claim ? renderClaimBody(doctrine, claim, locale) : renderDoctrineBody(doctrine, locale);
+  const jsonLd = claim ? claimStructuredData(doctrine, claim, locale) : doctrineStructuredData(doctrine, locale);
 
   return html
     .replace(
@@ -202,50 +266,55 @@ export function injectDoctrinePage(html: string, urlPath: string): string {
     );
 }
 
-function renderDoctrineBody(doctrine: RawDoctrine): string {
+function renderDoctrineBody(doctrine: RawDoctrine, locale: Locale = DEFAULT_LOCALE): string {
+  const t = getMessages(locale).doctrine;
   const claims = doctrine.claims ?? [];
   return `<main class="placeholder-content doctrine-static">
-    <nav><a href="/">← Back to portfolio</a></nav>
+    <nav><a href="${localizePath('/', locale)}">${escapeHtml(t.backToPortfolio)}</a></nav>
     <header>
-      <h1>Doctrine</h1>
-      <p>${escapeHtml((doctrine.name ?? 'Doctrine').replace('Doctrine: ', ''))}</p>
-      <p>Positions I've taken on how AI-assisted development is evolving, tracked against real-world evidence.</p>
+      <h1>${escapeHtml(t.title)}</h1>
+      <p>${escapeHtml((doctrine.name ?? t.title).replace(t.namePrefix, '').replace('Doctrine: ', ''))}</p>
+      <p>${escapeHtml(t.attribution)}</p>
     </header>
-    <section aria-labelledby="core-thesis"><h2 id="core-thesis">Core Thesis</h2><blockquote>${escapeHtml(doctrine.thesis ?? '')}</blockquote></section>
-    <section aria-labelledby="doctrine-claims"><h2 id="doctrine-claims">Claims</h2>
+    <section aria-labelledby="core-thesis"><h2 id="core-thesis">${escapeHtml(t.coreThesis)}</h2><blockquote>${escapeHtml(doctrine.thesis ?? '')}</blockquote></section>
+    <section aria-labelledby="doctrine-claims"><h2 id="doctrine-claims">${escapeHtml(t.claims)}</h2>
       <ol>${claims.map((claim) => `<li><article>
-        <h3><a href="/doctrine/${encodeURIComponent(claimSlug(claim))}">${escapeHtml(claim.title ?? claimSlug(claim))}</a></h3>
+        <h3><a href="${localizePath(`/doctrine/${encodeURIComponent(claimSlug(claim))}`, locale)}">${escapeHtml(claim.title ?? claimSlug(claim))}</a></h3>
         <p>${escapeHtml(stripMarkdown(claim.statement ?? ''))}</p>
       </article></li>`).join('')}</ol>
     </section>
-    ${doctrine.definitions?.length ? `<section aria-labelledby="working-definitions"><h2 id="working-definitions">Working Definitions</h2><dl>${doctrine.definitions.map((definition) => `<dt>${escapeHtml(definition.term ?? '')}</dt><dd>${escapeHtml(definition.description ?? '')}</dd>`).join('')}</dl></section>` : ''}
+    ${doctrine.definitions?.length ? `<section aria-labelledby="working-definitions"><h2 id="working-definitions">${escapeHtml(t.workingDefinitions)}</h2><dl>${doctrine.definitions.map((definition) => `<dt>${escapeHtml(definition.term ?? '')}</dt><dd>${escapeHtml(definition.description ?? '')}</dd>`).join('')}</dl></section>` : ''}
   </main>`;
 }
 
-function renderClaimBody(doctrine: RawDoctrine, claim: RawClaim): string {
+function renderClaimBody(doctrine: RawDoctrine, claim: RawClaim, locale: Locale = DEFAULT_LOCALE): string {
+  const t = getMessages(locale).doctrine;
+  const status = claim.status ? (t.statuses[claim.status as DoctrineStatus] ?? claim.status) : '';
   const list = (heading: string, items: string[] | undefined) => items?.length
     ? `<section><h2>${heading}</h2><ul>${items.map((item) => `<li>${escapeHtml(stripMarkdown(item))}</li>`).join('')}</ul></section>`
     : '';
   return `<main class="placeholder-content doctrine-static">
-    <nav><a href="/doctrine">← Back to Doctrine</a></nav>
+    <nav><a href="${localizePath('/doctrine', locale)}">${escapeHtml(t.backToDoctrine)}</a></nav>
     <article>
-      <header><p>Claim ${escapeHtml(claim.claimNumber ?? '')}${claim.status ? ` · ${escapeHtml(claim.status)}` : ''}</p><h1>${escapeHtml(claim.title ?? claimSlug(claim))}</h1></header>
-      <section><h2>Claim</h2><p>${escapeHtml(stripMarkdown(claim.statement ?? ''))}</p></section>
-      ${claim.rationale ? `<section><h2>Rationale</h2><p>${escapeHtml(stripMarkdown(claim.rationale))}</p></section>` : ''}
-      ${list('Supporting Signals', claim.supportingSignals)}
-      ${list('Challenges', claim.challenges)}
-      ${claim.evidence?.length ? `<section><h2>Evidence</h2><ul>${claim.evidence.map((item) => `<li>${item.sourceUrl ? `<a href="${escapeHtml(item.sourceUrl)}">${escapeHtml(item.sourceTitle ?? item.sourceUrl)}</a>` : escapeHtml(item.sourceTitle ?? '')}${item.summary ? ` — ${escapeHtml(stripMarkdown(item.summary))}` : ''}</li>`).join('')}</ul></section>` : ''}
-      ${list('Evaluation Criteria', claim.evaluationCriteria)}
+      <header><p>${escapeHtml(t.claimLabel)} ${escapeHtml(claim.claimNumber ?? '')}${status ? ` · ${escapeHtml(status)}` : ''}</p><h1>${escapeHtml(claim.title ?? claimSlug(claim))}</h1></header>
+      <section><h2>${escapeHtml(t.statement)}</h2><p>${escapeHtml(stripMarkdown(claim.statement ?? ''))}</p></section>
+      ${claim.rationale ? `<section><h2>${escapeHtml(t.rationale)}</h2><p>${escapeHtml(stripMarkdown(claim.rationale))}</p></section>` : ''}
+      ${list(t.supportingSignals, claim.supportingSignals)}
+      ${list(t.challenges, claim.challenges)}
+      ${claim.evidence?.length ? `<section><h2>${escapeHtml(t.evidence)}</h2><ul>${claim.evidence.map((item) => `<li>${item.sourceUrl ? `<a href="${escapeHtml(item.sourceUrl)}">${escapeHtml(item.sourceTitle ?? item.sourceUrl)}</a>` : escapeHtml(item.sourceTitle ?? '')}${item.summary ? ` — ${escapeHtml(stripMarkdown(item.summary))}` : ''}</li>`).join('')}</ul></section>` : ''}
+      ${list(t.evaluationCriteria, claim.evaluationCriteria)}
     </article>
   </main>`;
 }
 
-function doctrineStructuredData(doctrine: RawDoctrine): object {
+function doctrineStructuredData(doctrine: RawDoctrine, locale: Locale = DEFAULT_LOCALE): object {
+  const pageUrl = `${BASE_URL}${localizePath('/doctrine', locale)}`;
   return {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    '@id': `${BASE_URL}/doctrine#webpage`,
-    url: `${BASE_URL}/doctrine`,
+    '@id': `${pageUrl}#webpage`,
+    url: pageUrl,
+    inLanguage: LOCALE_META[locale].htmlLang,
     name: doctrine.name,
     description: plainTextSummary(doctrine.thesis ?? doctrine.description),
     dateModified: doctrine.dateModified,
@@ -258,23 +327,24 @@ function doctrineStructuredData(doctrine: RawDoctrine): object {
       hasPart: (doctrine.claims ?? []).map((claim) => ({
         '@type': 'CreativeWork',
         name: claim.title,
-        url: `${BASE_URL}/doctrine/${claimSlug(claim)}`,
+        url: `${BASE_URL}${localizePath(`/doctrine/${claimSlug(claim)}`, locale)}`,
       })),
     },
   };
 }
 
-function claimStructuredData(doctrine: RawDoctrine, claim: RawClaim): object {
-  const url = `${BASE_URL}/doctrine/${claimSlug(claim)}`;
+function claimStructuredData(doctrine: RawDoctrine, claim: RawClaim, locale: Locale = DEFAULT_LOCALE): object {
+  const url = `${BASE_URL}${localizePath(`/doctrine/${claimSlug(claim)}`, locale)}`;
   return {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     '@id': `${url}#webpage`,
     url,
+    inLanguage: LOCALE_META[locale].htmlLang,
     name: claim.title,
     description: plainTextSummary(claim.statement),
     dateModified: doctrine.dateModified,
-    isPartOf: { '@id': `${BASE_URL}/doctrine#webpage`, name: doctrine.name },
+    isPartOf: { '@id': `${BASE_URL}${localizePath('/doctrine', locale)}#webpage`, name: doctrine.name },
     mainEntity: {
       '@type': 'CreativeWork',
       '@id': `${url}#claim`,

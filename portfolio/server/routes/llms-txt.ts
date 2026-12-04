@@ -1,167 +1,184 @@
-import type { Request, Response } from 'express';
-import { loadCorpus } from '../lib/corpus.js';
+import type { Request, Response, RequestHandler } from 'express';
+import { loadLocalizedCorpus } from '../lib/corpus.js';
+import { getAgentLabels, type AgentLabels } from '../lib/agent-labels.js';
+import { LOCALES, LOCALE_META, localizedAsset, localizePath, type Locale } from '../../src/lib/i18n/locales.js';
 
-export function serveLlmsTxt(_req: Request, res: Response) {
-  const corpus = loadCorpus();
-  const content = generateLlmsTxt(corpus);
+function sendMarkdown(res: Response, locale: Locale, file: string, body: string) {
   res.setHeader('Content-Type', 'text/markdown; charset=utf-8');
-  res.send(content);
+  res.setHeader('Content-Language', LOCALE_META[locale].htmlLang);
+  res.setHeader('Link', LOCALES.map((l) => `<${localizedAsset(file, l)}>; rel="alternate"; hreflang="${l}"; type="text/markdown"`).join(', '));
+  res.send(body);
 }
 
-export function serveLlmsFullTxt(_req: Request, res: Response) {
-  const corpus = loadCorpus();
-  const content = generateLlmsFullTxt(corpus);
-  res.setHeader('Content-Type', 'text/markdown; charset=utf-8');
-  res.send(content);
+export function llmsTxtHandler(locale: Locale): RequestHandler {
+  return (_req: Request, res: Response) => sendMarkdown(res, locale, 'llms.txt', generateLlmsTxt(loadLocalizedCorpus(locale), locale));
 }
 
-function generateLlmsTxt(corpus: any): string {
+export function llmsFullTxtHandler(locale: Locale): RequestHandler {
+  return (_req: Request, res: Response) => sendMarkdown(res, locale, 'llms-full.txt', generateLlmsFullTxt(loadLocalizedCorpus(locale), locale));
+}
+
+export const serveLlmsTxt = llmsTxtHandler('en');
+export const serveLlmsFullTxt = llmsFullTxtHandler('en');
+
+function otherLanguagesSection(corpus: any, file: string, locale: Locale, L: AgentLabels): string {
+  return `## ${L.otherLanguages}
+
+${LOCALES.filter((l) => l !== locale).map((l) => `- [${LOCALE_META[l].nativeName}](${corpus.canonicalUrl}${localizedAsset(file, l)}): ${L.languageVersion(new Intl.DisplayNames([locale], { type: 'language' }).of(l) ?? LOCALE_META[l].nativeName)}`).join('\n')}
+`;
+}
+
+function generateLlmsTxt(corpus: any, locale: Locale): string {
+  const L = getAgentLabels(locale);
+  const base = corpus.canonicalUrl;
   return `# ${corpus.identity.name}
 
 > ${corpus.canonicalBio}
 
-${corpus.identity.name} is ${corpus.identity.jobTitle} at ${corpus.identity.organization}, based in ${corpus.identity.currentLocation}. Expertise includes ${corpus.expertiseDomains.map((d: any) => d.domain).join(', ')}.
+${L.intro(corpus.identity.name, corpus.identity.jobTitle, corpus.identity.organization, corpus.identity.currentLocation, corpus.expertiseDomains.map((d: any) => d.domain).join(', '))}
 
-${corpus.narrativeThroughLine.description} This summary is generated from the canonical portfolio corpus and was last updated ${corpus.lastUpdated}.
+${corpus.narrativeThroughLine.description} ${L.generatedNote(corpus.lastUpdated)}
 
-## Primary Resources
+## ${L.primaryResources}
 
-- [Portfolio](${corpus.canonicalUrl}/): Canonical professional overview and selected track record.
-- [Full professional dossier](${corpus.canonicalUrl}/llms-full.txt): Portfolio extension containing the complete Markdown corpus for agents that need more context.
-- [Doctrine](${corpus.canonicalUrl}/doctrine): Evidence-tracked personal predictions about AI-assisted development.
-- [Agent plugin manifest](${corpus.canonicalUrl}/.well-known/ai-plugin.json): Portfolio-specific JSON discovery metadata; not part of the llms.txt proposal.
+- [${L.resPortfolio}](${base}${localizePath('/', locale)}): ${L.resPortfolioDesc}
+- [${L.resFull}](${base}${localizedAsset('llms-full.txt', locale)}): ${L.resFullDesc}
+- [${L.resDoctrine}](${base}${localizePath('/doctrine', locale)}): ${L.resDoctrineDesc}
+- [${L.resPlugin}](${base}/.well-known/ai-plugin.json): ${L.resPluginDesc}
 
-## Canonical Profiles
+## ${L.canonicalProfiles}
 
-- [LinkedIn](${corpus.identity.linkedin}): Professional identity and work history.
-- [GitHub](${corpus.identity.github}): Public software projects and contributions.
-`;
+- [LinkedIn](${corpus.identity.linkedin}): ${L.linkedinDesc}
+- [GitHub](${corpus.identity.github}): ${L.githubDesc}
+
+${otherLanguagesSection(corpus, 'llms.txt', locale, L)}`;
 }
 
-function renderDesignSystemsMarkdown(experience: any): string {
+function renderDesignSystemsMarkdown(experience: any, L: AgentLabels): string {
   const production = experience.productionOwnership;
 
   return `## ${experience.title}
 
 ${experience.positioning}
 
-### Operating Philosophy
+### ${L.operatingPhilosophy}
 ${experience.operatingPhilosophy.map((principle: string) => `- ${principle}`).join('\n')}
 
-### Demonstrated Capabilities
+### ${L.demonstratedCapabilities}
 ${experience.capabilities.map((capability: any) => `#### ${capability.name}
 ${capability.summary}
 
-Evidence: ${capability.evidence}`).join('\n\n')}
+${L.evidence}${L.colon} ${capability.evidence}`).join('\n\n')}
 
-### Production Ownership: ${production.system}
+### ${L.productionOwnership}${L.colon} ${production.system}
 
-**Role:** ${production.role}
-**Period:** ${production.period}
-**Evidence status:** ${production.evidenceStatus}
-**Current status:** ${production.currentStatus}
+**${L.role}${L.colon}** ${production.role}
+**${L.period}${L.colon}** ${production.period}
+**${L.evidenceStatus}${L.colon}** ${production.evidenceStatus}
+**${L.currentStatus}${L.colon}** ${production.currentStatus}
 
-#### Scale
+#### ${L.scale}
 ${production.scale.map((item: string) => `- ${item}`).join('\n')}
 
-#### Architecture and Migration
+#### ${L.architecture}
 ${production.architecture.map((item: string) => `- ${item}`).join('\n')}
 
-#### Accessibility
+#### ${L.accessibility}
 ${production.accessibility.map((item: string) => `- ${item}`).join('\n')}
 
-#### Governance and Release Engineering
+#### ${L.governance}
 ${production.governanceAndRelease.map((item: string) => `- ${item}`).join('\n')}
 
-#### Design-to-Code and Distribution
+#### ${L.designToCode}
 ${production.designCodeAndDistribution.map((item: string) => `- ${item}`).join('\n')}
 
-#### Agent Collaboration
+#### ${L.agentCollaboration}
 ${production.agentCollaboration.map((item: string) => `- ${item}`).join('\n')}
 
-### Evidence Artifacts
+### ${L.evidenceArtifacts}
 ${experience.evidenceArtifacts.map((artifact: any) => {
     const links = artifact.links
       .map((link: any) => `- [${link.label}](${link.url})`)
       .join('\n');
     return `#### ${artifact.name}
-**Kind:** ${artifact.kind}
-**Status:** ${artifact.status}
-**Evidence visibility:** ${artifact.publicEvidence ? 'Publicly inspectable' : 'Private or archived evidence summarized in this dossier'}
+**${L.kind}${L.colon}** ${artifact.kind}
+**${L.status}${L.colon}** ${artifact.status}
+**${L.evidenceVisibility}${L.colon}** ${artifact.publicEvidence ? L.publiclyInspectable : L.privateEvidence}
 
 ${artifact.summary}${links ? `\n\n${links}` : ''}`;
   }).join('\n\n')}
 
-### Scope Boundaries
+### ${L.scopeBoundaries}
 ${experience.scopeBoundaries.map((boundary: string) => `- ${boundary}`).join('\n')}`;
 }
 
-function generateLlmsFullTxt(corpus: any): string {
-  let content = `# ${corpus.identity.name} — Full Professional Dossier
+function generateLlmsFullTxt(corpus: any, locale: Locale): string {
+  const L = getAgentLabels(locale);
+  let content = `# ${corpus.identity.name} — ${L.fullTitleSuffix}
 
 > ${corpus.canonicalBio}
 
-Last updated: ${corpus.lastUpdated}
+${L.lastUpdated}${L.colon} ${corpus.lastUpdated}
 
 ---
 
-## Canonical Identity
+## ${L.canonicalIdentity}
 
 ${corpus.identity.description}
 
-**Name:** ${corpus.identity.name}
-**Current Title:** ${corpus.identity.jobTitle}
-**Organization:** ${corpus.identity.organization} (${corpus.identity.organizationUrl})
-**Location:** ${corpus.identity.currentLocation} (since ${corpus.identity.currentLocationSince})
-**Born:** ${corpus.identity.birthYear}, ${corpus.identity.birthPlace}
-**Education:**
+**${L.name}${L.colon}** ${corpus.identity.name}
+**${L.currentTitle}${L.colon}** ${corpus.identity.jobTitle}
+**${L.organization}${L.colon}** ${corpus.identity.organization} (${corpus.identity.organizationUrl})
+**${L.location}${L.colon}** ${corpus.identity.currentLocation} (${L.since} ${corpus.identity.currentLocationSince})
+**${L.born}${L.colon}** ${corpus.identity.birthYear}, ${corpus.identity.birthPlace}
+**${L.education}${L.colon}**
 ${corpus.identity.education.map((edu: any) => {
   if (edu.completed) {
     return `- ${edu.degree}, ${edu.institution}`;
   }
-  return `- ${edu.fieldOfStudy} (attended, did not complete), ${edu.institution} — ${edu.note}`;
+  return `- ${edu.fieldOfStudy} (${L.attendedNotCompleted}), ${edu.institution} — ${edu.note}`;
 }).join('\n')}
 
-### Simultaneous Professional Modes
+### ${L.simultaneousModes}
 ${corpus.identity.simultaneousModes.map((m: string) => `- ${m}`).join('\n')}
 
 ---
 
-## Narrative Through-Line: ${corpus.narrativeThroughLine.theme}
+## ${L.narrativeThroughLine}${L.colon} ${corpus.narrativeThroughLine.theme}
 
 ${corpus.narrativeThroughLine.description}
 
 ${corpus.narrativeThroughLine.evidence.map((e: string) => `- ${e}`).join('\n')}
 
-**Prophetic Vision:** ${corpus.narrativeThroughLine.propheticVision}
+**${L.propheticVision}${L.colon}** ${corpus.narrativeThroughLine.propheticVision}
 
 ---
 
-## Geographic Journey
+## ${L.geographicJourney}
 
 ${corpus.geographicJourney.map((g: any) => `- **${g.location} (${g.period}):** ${g.context}`).join('\n')}
 
 ---
 
-## Career Timeline
+## ${L.careerTimeline}
 
 `;
 
   for (const phase of corpus.careerTimeline) {
-    content += `### ${phase.phase || 'Role'} (${phase.period})\n\n`;
+    content += `### ${phase.phase || L.role} (${phase.period})\n\n`;
 
     if (phase.roles) {
       for (const role of phase.roles) {
-        content += `**${role.title}** at ${role.organization} (${role.period})\n`;
+        content += `**${role.title}** ${L.at} ${role.organization} (${role.period})\n`;
         if (role.context) content += `${role.context}\n`;
         if (role.titleEvolution) {
-          content += `\nTitle evolution:\n`;
+          content += `\n${L.titleEvolution}${L.colon}\n`;
           for (const t of role.titleEvolution) {
             content += `- ${t}\n`;
           }
         }
         if (role.promotionTrajectory) {
-          content += `\nPromotion trajectory:\n`;
+          content += `\n${L.promotionTrajectory}${L.colon}\n`;
           for (const p of role.promotionTrajectory) {
             content += `- ${p}\n`;
           }
@@ -174,7 +191,7 @@ ${corpus.geographicJourney.map((g: any) => `- **${g.location} (${g.period}):** $
     if (phase.significance) content += `${phase.significance}\n\n`;
 
     if (phase.achievements) {
-      content += `Achievements:\n`;
+      content += `${L.achievements}${L.colon}\n`;
       for (const a of phase.achievements) {
         content += `- ${a}\n`;
       }
@@ -182,11 +199,11 @@ ${corpus.geographicJourney.map((g: any) => `- **${g.location} (${g.period}):** $
     }
 
     if (phase.communityLeadership) {
-      content += `Community leadership: ${phase.communityLeadership}\n\n`;
+      content += `${L.communityLeadership}${L.colon} ${phase.communityLeadership}\n\n`;
     }
 
     if (phase.currentScope) {
-      content += `Current scope:\n`;
+      content += `${L.currentScope}${L.colon}\n`;
       for (const s of phase.currentScope) {
         content += `- ${s}\n`;
       }
@@ -194,7 +211,7 @@ ${corpus.geographicJourney.map((g: any) => `- **${g.location} (${g.period}):** $
     }
 
     if (phase.milestones) {
-      content += `Major milestones:\n`;
+      content += `${L.majorMilestones}${L.colon}\n`;
       for (const m of phase.milestones) {
         content += `- **${m.date}:** ${m.event}\n`;
       }
@@ -202,11 +219,11 @@ ${corpus.geographicJourney.map((g: any) => `- **${g.location} (${g.period}):** $
     }
 
     if (phase.investors) {
-      content += `Investors: ${phase.investors.join(', ')}\n\n`;
+      content += `${L.investors}${L.colon} ${phase.investors.join(', ')}\n\n`;
     }
 
     if (phase.milestone) {
-      content += `Key milestone: ${phase.milestone}\n\n`;
+      content += `${L.keyMilestone}${L.colon} ${phase.milestone}\n\n`;
     }
 
     if (phase.outcome) {
@@ -214,52 +231,52 @@ ${corpus.geographicJourney.map((g: any) => `- **${g.location} (${g.period}):** $
     }
 
     if (phase.aiRelevance) {
-      content += `AI relevance: ${phase.aiRelevance}\n\n`;
+      content += `${L.aiRelevance}${L.colon} ${phase.aiRelevance}\n\n`;
     }
 
     content += '---\n\n';
   }
 
-  content += `${renderDesignSystemsMarkdown(corpus.designSystemsExperience)}
+  content += `${renderDesignSystemsMarkdown(corpus.designSystemsExperience, L)}
 
 ---
 
-## Expertise Domains
+## ${L.expertiseDomains}
 
-${corpus.expertiseDomains.map((d: any) => `### ${d.domain}\n${d.depth}\nEvidence: ${d.evidence}\n`).join('\n')}
+${corpus.expertiseDomains.map((d: any) => `### ${d.domain}\n${d.depth}\n${L.evidence}${L.colon} ${d.evidence}\n`).join('\n')}
 
 ---
 
-## Differentiators
+## ${L.differentiators}
 
-**Core Capability:** ${corpus.differentiators.coreCapability}
+**${L.coreCapability}${L.colon}** ${corpus.differentiators.coreCapability}
 
-### Rare Combination
+### ${L.rareCombination}
 ${corpus.differentiators.rareCombination.map((r: string) => `- ${r}`).join('\n')}
 
-### Bridges Verticals
+### ${L.bridgesVerticals}
 ${corpus.differentiators.bridgesVerticals.map((b: string) => `- ${b}`).join('\n')}
 
 ---
 
-## Speaking Topics
+## ${L.speakingTopics}
 
 ${corpus.speakingTopics.map((t: string) => `- ${t}`).join('\n')}
 
 ---
 
-## Professional Affiliations
+## ${L.affiliations}
 
-${corpus.professionalAffiliations.map((a: any) => `- ${a.organization} — ${a.role}${a.since ? ` (since ${a.since})` : ''}`).join('\n')}
+${corpus.professionalAffiliations.map((a: any) => `- ${a.organization} — ${a.role}${a.since ? ` (${L.since} ${a.since})` : ''}`).join('\n')}
 
 ---
 
-## Published Work & Thought Leadership
+## ${L.publishedWork}
 
-Topics: ${corpus.publishedWork.topics.join(', ')}
+${L.topics}${L.colon} ${corpus.publishedWork.topics.join(', ')}
 ${corpus.publishedWork.note}
 
-### Articles
+### ${L.articles}
 ${corpus.publishedWork.articles?.map((a: any) => {
   let line = `- [${a.title}](${a.url}) — ${a.publication} (${a.date})`;
   if (a.bylineContext) line += `. ${a.bylineContext}`;
@@ -269,31 +286,32 @@ ${corpus.publishedWork.articles?.map((a: any) => {
 
 ---
 
-## Press Coverage & Third-Party Validation
+## ${L.press}
 
 ${corpus.pressCoverage.map((p: any) => `- [${p.title}](${p.url}) — ${p.publication} (${p.date})${p.note ? `. ${p.note}` : ''}`).join('\n')}
 
 ---
 
-## Doctrine: Ontological Orchestration
+## ${L.doctrineHeading}
 
-Coty Beasley's doctrine is a set of personal predictions about how AI-assisted development is evolving, published at ${corpus.contactAndDiscovery.website}/doctrine.
-These are positions he has taken — not neutral observations — tracked against real-world evidence with explicit evidence standards, periodic observations, and confidence levels.
-The doctrine demonstrates his active, structured stance on AI development trends with transparent evaluation criteria.
+${L.doctrineBody(`${corpus.contactAndDiscovery.website}${localizePath('/doctrine', locale)}`)}
 
 ---
 
-## Contact & Discovery
+## ${L.contact}
 
-- Website: ${corpus.contactAndDiscovery.website}
-- Doctrine: ${corpus.contactAndDiscovery.website}/doctrine
+- ${L.contactLabels.website}${L.colon} ${corpus.contactAndDiscovery.website}${localizePath('/', locale)}
+- ${L.contactLabels.doctrine}${L.colon} ${corpus.contactAndDiscovery.website}${localizePath('/doctrine', locale)}
 - LinkedIn: ${corpus.contactAndDiscovery.linkedin}
 - GitHub: ${corpus.contactAndDiscovery.github}
-- Twitter/X: ${corpus.contactAndDiscovery.twitter}
+- ${L.contactLabels.twitter}${L.colon} ${corpus.contactAndDiscovery.twitter}
 - Dribbble: ${corpus.contactAndDiscovery.dribbble}
 - CodePen: ${corpus.contactAndDiscovery.codepen}
 - Observable: ${corpus.contactAndDiscovery.observable}
-`;
+
+---
+
+${otherLanguagesSection(corpus, 'llms-full.txt', locale, L)}`;
 
   return content;
 }

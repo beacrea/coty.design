@@ -27,3 +27,11 @@ while read local_ref local_sha remote_ref remote_sha; do
         echo "  fi' -- $local_ref"
     fi
 done
+
+# Translation sync: DE/FR overlays must track English content (see AGENTS.md).
+if [ -d portfolio/node_modules ]; then
+    if ! (cd portfolio && npm run -s i18n:check > /tmp/i18n-check.log 2>&1); then
+        echo "WARNING: German/French content is out of sync with English (falls back to English on /de, /fr)."
+        echo "Details: /tmp/i18n-check.log — fix per portfolio/content/i18n/TRANSCREATION.md"
+    fi
+fi

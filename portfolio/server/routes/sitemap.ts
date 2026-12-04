@@ -2,28 +2,52 @@ import type { Request, Response } from 'express';
 import { loadCorpus } from '../lib/corpus.js';
 import { getIndexableRoutes } from '../lib/routes.js';
 import { getDoctrineClaimSlugs } from '../lib/og-meta.js';
+import { LOCALES, LOCALE_META, DEFAULT_LOCALE, localizePath, parseLocalePath } from '../../src/lib/i18n/locales.js';
 
+interface Entry { path: string; changefreq: string; priority: number; alternates?: boolean }
+
+/**
+ * HTML pages are emitted once per locale with a full xhtml:link hreflang
+ * cluster (Google requires every variant to list all variants, itself
+ * included). Text resources like llms.txt are listed as-is.
+ */
 export function serveSitemap(_req: Request, res: Response) {
   const corpus = loadCorpus();
   const baseUrl = corpus.canonicalUrl || 'https://coty.design';
   const lastmod = corpus.lastUpdated || new Date().toISOString().split('T')[0];
-  const entries = [
-    ...getIndexableRoutes(),
-    ...getDoctrineClaimSlugs().map((slug) => ({
-      path: `/doctrine/${encodeURIComponent(slug)}`,
-      changefreq: 'monthly' as const,
-      priority: 0.7,
-    })),
-  ];
 
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${entries.map(e => `  <url>
+  const routes = getIndexableRoutes();
+  const isPage = (p: string) => !/\.\w+$/.test(p);
+  const pages: Entry[] = [
+    ...routes.filter((r) => isPage(r.path) && parseLocalePath(r.path).locale === DEFAULT_LOCALE),
+    ...getDoctrineClaimSlugs().map((slug) => ({ path: `/doctrine/${encodeURIComponent(slug)}`, changefreq: 'monthly', priority: 0.7 })),
+  ];
+  const resources: Entry[] = routes.filter((r) => !isPage(r.path));
+
+  const cluster = (path: string) => [
+    ...LOCALES.map((l) => `    <xhtml:link rel="alternate" hreflang="${LOCALE_META[l].htmlLang}" href="${escapeXml(`${baseUrl}${localizePath(path, l)}`)}"/>`),
+    `    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(`${baseUrl}${path}`)}"/>`,
+  ].join('\n');
+
+  const urls = [
+    ...pages.flatMap((e) => LOCALES.map((l) => `  <url>
+    <loc>${escapeXml(`${baseUrl}${localizePath(e.path, l)}`)}</loc>
+${cluster(e.path)}
+    <lastmod>${lastmod}</lastmod>
+    <changefreq>${e.changefreq}</changefreq>
+    <priority>${(l === DEFAULT_LOCALE ? e.priority : Math.max(0.1, e.priority - 0.1)).toFixed(1)}</priority>
+  </url>`)),
+    ...resources.map((e) => `  <url>
     <loc>${escapeXml(`${baseUrl}${e.path}`)}</loc>
     <lastmod>${lastmod}</lastmod>
     <changefreq>${e.changefreq}</changefreq>
     <priority>${e.priority.toFixed(1)}</priority>
-  </url>`).join('\n')}
+  </url>`),
+  ];
+
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${urls.join('\n')}
 </urlset>`;
 
   res.setHeader('Content-Type', 'application/xml; charset=utf-8');
