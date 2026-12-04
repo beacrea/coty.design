@@ -2,7 +2,7 @@
   "$schema": "https://schema.org",
   "lastUpdated": "2026-09-17",
   "canonicalUrl": "https://coty.design",
-  "canonicalBio": "Coty Beasley is a product architect, technologist, and co-founder of Underline, where he leads product strategy, AI innovation, and design engineering across community infrastructure systems. Based in Manhattan, Kansas, his career spans creative technology, civic product leadership, and infrastructure innovation — from building AI products with IBM Watson in 2015 to leading the first privately funded open-access fiber network in the United States. His work is unified by a commitment to democratizing access to critical systems and making technology genuinely useful for communities.",
+  "canonicalBio": "Coty Beasley is a product architect, technologist, and co-founder of Underline, where he leads product strategy, AI innovation, and design engineering across community infrastructure systems. Based in Manhattan, Kansas, his career spans creative technology, civic product leadership, and infrastructure innovation — from building AI products with IBM Watson in 2015 to leading product for the first privately funded open-access fiber network in the United States. His work is unified by a commitment to democratizing access to critical systems and making technology genuinely useful for communities.",
 
   "identity": {
     "name": "Coty Beasley",
@@ -212,7 +212,7 @@
           ]
         }
       ],
-      "description": "Underline is the nation's intelligent community infrastructure platform — it designs, finances, constructs, and operates open-access fiber-optic networks that allow multiple ISPs to share a single physical infrastructure, giving consumers genuine choice of broadband provider. This model was common in Europe but represented a genuine first-mover position in the U.S. market at founding.",
+      "description": "Underline is an intelligent community infrastructure platform — it designs, finances, constructs, and operates open-access fiber-optic networks that allow multiple ISPs to share a single physical infrastructure, giving consumers genuine choice of broadband provider. This model is common in Europe but gave Underline a genuine first-mover position in the U.S. market at founding.",
       "currentScope": [
         "Product strategy, product design, and design engineering for open-access fiber network operating systems",
         "AI innovation leadership with R&D functions across cross-functional teams",
@@ -272,7 +272,7 @@
       {
         "name": "Governance and change management",
         "summary": "Builds written constitutions, machine-readable rules, architecture decision records, contribution contracts, protected release workflows, migration guidance, and validation that turns undocumented drift into a build failure.",
-        "evidence": "Four years of Underline design-system governance, more than 30 decision records, 20 tagged releases, and breaking-change-managed migrations."
+        "evidence": "Nearly four years of Underline design-system governance, more than 30 decision records, 20 tagged releases, and breaking-change-managed migrations."
       },
       {
         "name": "Figma-to-code coherence",
@@ -348,7 +348,7 @@
         "name": "Underline Design System",
         "kind": "Private production system",
         "status": "Unmaintained; repository-history snapshot through July 23, 2026",
-        "summary": "The production-history layer: four years of end-to-end ownership spanning semantic architecture, governance, accessibility, releases, migrations, distribution, Figma integration, and agent-readable operations.",
+        "summary": "The production-history layer: nearly four years of end-to-end ownership spanning semantic architecture, governance, accessibility, releases, migrations, distribution, Figma integration, and agent-readable operations.",
         "publicEvidence": false,
         "links": []
       },
@@ -419,7 +419,7 @@
     },
     {
       "domain": "Design Systems & Design Tokens",
-      "evidence": "Four years of Underline production-system ownership; Beacon; dtcg-formulas; Design System Capability Map",
+      "evidence": "Nearly four years of Underline production-system ownership; Beacon; dtcg-formulas; Design System Capability Map",
       "depth": "End-to-end design-system infrastructure spanning DTCG-aligned token architecture, semantic systems, computed accessibility, governance, release engineering, Figma-to-code coherence, multi-format distribution, and agent-readable operations"
     },
     {
@@ -445,7 +445,7 @@
     {
       "domain": "Community Organizing & Civic Leadership",
       "evidence": "Functional Kansas City founder, AIGA KC, Rotary Club of Manhattan",
-      "depth": "Founded design community organizations, active in civic and professional associations"
+      "depth": "Founded a design community organization; active in civic and professional associations"
     }
   ],
 

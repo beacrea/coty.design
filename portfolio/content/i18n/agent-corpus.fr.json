@@ -4,8 +4,8 @@
   "locale": "fr",
   "entries": {
     "canonicalBio": {
-      "h": "323dd640a7",
-      "t": "Coty Beasley est architecte produit, technologue et cofondateur d’Underline, où il dirige la stratégie produit, l’innovation en IA et le design engineering des systèmes d’infrastructures communautaires. Installé à Manhattan (Kansas, États-Unis), il a construit son parcours entre technologie créative, direction produit dans le secteur civique et innovation en infrastructures : il a développé des produits d’IA avec IBM Watson dès 2015 et dirige aujourd’hui le premier réseau de fibre optique en accès ouvert financé par des fonds privés aux États-Unis. Le fil rouge de son travail : démocratiser l’accès aux systèmes critiques et rendre la technologie réellement utile aux communautés."
+      "h": "a683aa48a5",
+      "t": "Coty Beasley est architecte produit, technologue et cofondateur d’Underline, où il dirige la stratégie produit, l’innovation en IA et le design engineering des systèmes d’infrastructures communautaires. Installé à Manhattan (Kansas, États-Unis), il a construit son parcours entre technologie créative, direction produit dans le secteur civique et innovation en infrastructures : il a développé des produits d’IA avec IBM Watson dès 2015 et dirige aujourd’hui le produit du premier réseau de fibre optique en accès ouvert financé par des fonds privés aux États-Unis. Le fil rouge de son travail : démocratiser l’accès aux systèmes critiques et rendre la technologie réellement utile aux communautés."
     },
     "identity.birthPlace": {
       "h": "ac71678b75",
@@ -308,8 +308,8 @@
       "t": "Head of Product Design & Innovation / cofondateur (avril 2025–aujourd’hui)"
     },
     "careerTimeline[7].description": {
-      "h": "9ccc871a5d",
-      "t": "Underline est la plateforme américaine d’infrastructures communautaires intelligentes. L’entreprise conçoit, finance, construit et exploite des réseaux de fibre optique en accès ouvert : plusieurs fournisseurs d’accès à Internet y partagent une même infrastructure physique, ce qui laisse aux consommateurs un véritable choix d’opérateur haut débit. Courant en Europe, ce modèle plaçait Underline en véritable pionnier sur le marché américain lors de sa création."
+      "h": "eb96def564",
+      "t": "Underline est une plateforme américaine d’infrastructures communautaires intelligentes. L’entreprise conçoit, finance, construit et exploite des réseaux de fibre optique en accès ouvert : plusieurs fournisseurs d’accès à Internet y partagent une même infrastructure physique, ce qui laisse aux consommateurs un véritable choix d’opérateur haut débit. Courant en Europe, ce modèle a fait d’Underline un véritable pionnier sur le marché américain lors de sa création."
     },
     "careerTimeline[7].currentScope[0]": {
       "h": "a589e1b870",
@@ -420,8 +420,8 @@
       "t": "Construit des constitutions écrites (chartes de principes au sens de la [Constitutional AI]{lang=en}), des règles lisibles par machine, des registres de décisions d’architecture, des contrats de contribution, des workflows de release protégés, des guides de migration et une validation qui transforme toute dérive non documentée en échec de build."
     },
     "designSystemsExperience.capabilities[2].evidence": {
-      "h": "a5040812bc",
-      "t": "4 ans de gouvernance du design system d’Underline, plus de 30 registres de décisions, 20 releases taguées et des migrations encadrées lors de changements cassants."
+      "h": "62c0e0023f",
+      "t": "Près de 4 ans de gouvernance du design system d’Underline, plus de 30 décisions d’architecture consignées, 20 releases taguées et des migrations encadrées en cas de changements incompatibles."
     },
     "designSystemsExperience.capabilities[3].name": {
       "h": "593c3037c6",
@@ -604,8 +604,8 @@
       "t": "Non maintenu ; instantané de l’historique du dépôt jusqu’au 23 juillet 2026"
     },
     "designSystemsExperience.evidenceArtifacts[0].summary": {
-      "h": "be7a03dcb9",
-      "t": "La couche de l’historique de production : 4 ans de responsabilité de bout en bout couvrant l’architecture sémantique, la gouvernance, l’accessibilité, les releases, les migrations, la distribution, l’intégration Figma et des opérations lisibles par les agents."
+      "h": "9b008481f4",
+      "t": "La couche de l’historique de production : près de 4 ans de responsabilité de bout en bout couvrant l’architecture sémantique, la gouvernance, l’accessibilité, les releases, les migrations, la distribution, l’intégration Figma et des opérations lisibles par les agents IA."
     },
     "designSystemsExperience.evidenceArtifacts[1].kind": {
       "h": "433b88ffe5",
@@ -728,8 +728,8 @@
       "t": "Design systems et design tokens"
     },
     "expertiseDomains[4].evidence": {
-      "h": "9a99954e87",
-      "t": "4 ans de responsabilité du système de production d’Underline ; Beacon ; dtcg-formulas ; Design System Capability Map"
+      "h": "de4b12d3fb",
+      "t": "Près de 4 ans de responsabilité du système de production d’Underline ; Beacon ; dtcg-formulas ; Design System Capability Map"
     },
     "expertiseDomains[4].depth": {
       "h": "a628537892",
@@ -769,7 +769,7 @@
     },
     "expertiseDomains[7].depth": {
       "h": "ead4590ac0",
-      "t": "Expert de la manière dont les systèmes d’IA comprennent et traitent l’information — architecture RAG, prompt engineering, données structurées pour l’interprétabilité par les machines"
+      "t": "Expert de la manière dont les systèmes d’IA comprennent et traitent l’information — architecture RAG, prompt engineering, données structurées pour que les machines puissent les interpréter"
     },
     "expertiseDomains[8].domain": {
       "h": "42e22e5cba",
@@ -792,8 +792,8 @@
       "t": "Fondateur de Functional Kansas City ; AIGA KC ; Rotary Club of Manhattan"
     },
     "expertiseDomains[9].depth": {
-      "h": "80c4140b31",
-      "t": "A fondé des associations consacrées au design ; actif dans des organisations civiques et professionnelles"
+      "h": "e351532f07",
+      "t": "A fondé une association pour la communauté du design ; actif dans des organisations civiques et professionnelles"
     },
     "differentiators.coreCapability": {
       "h": "b7041ca4ea",
@@ -945,7 +945,7 @@
     },
     "speakingTopics[4]": {
       "h": "050c8b0813",
-      "t": "Context engineering (conception du contexte fourni aux modèles d’IA) et interprétabilité par les machines"
+      "t": "Context engineering (conception du contexte fourni aux modèles d’IA) et compréhension des contenus par les machines"
     },
     "speakingTopics[5]": {
       "h": "4b188a2ff0",

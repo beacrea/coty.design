@@ -62,3 +62,25 @@ Two glossary terms were promoted to the mechanical tier: *constitution* and *com
 Gate: 992/992.
 
 Not acted on (pre-existing, minor, outside the changed scope): "agents" read as police officers or civil servants without context (nl/fr); de *Beitragsverträge*; unexplained "SDD" and "DTCG" in single entries; fr *domaines inédits*. Candidates for the next quarterly sample.
+
+## Addendum 2: A3–A6 and B2 (same day)
+
+**English changed** (A3–A6; see `OPEN-QUESTIONS.md`): the bio now says he leads product (not the network); Underline is "an" intelligent platform; "is common in Europe"; "nearly four years"; one design organization founded. `agent-labels/en.ts` was changed to match. de/fr/nl re-transcreated (23 entries).
+
+**Blind back-translation of the 23 changed entries.** Findings acted on:
+- **B2 (major, all three locales):** *Interpretierbarkeit* / *interprétabilité* / *interpreteerbaarheid* read as explainable AI, the opposite of the intended "machines understand content". Reworded, and promoted to a false-friend rule.
+- **Unclear wording, fr:**
+  - *registres de décisions* → *décisions d’architecture consignées*.
+  - *changements cassants* → *changements incompatibles*.
+  - *agents* → *agents IA*.
+  - *association consacrée au design* → *association pour la communauté du design*.
+- **Unclear wording, de:** *für Agents lesbaren Betrieb* → *für KI-Agenten lesbare Betriebsabläufe*.
+
+Noted, not changed (pre-existing; candidates for the quarterly sample):
+- de *kommunale Infrastruktur* leans municipal.
+- fr *infrastructures communautaires* can evoke communautarisme.
+- "Production-history layer" is opaque in all three languages.
+- fr *dès 2015* adds emphasis.
+- *système de production* can read as manufacturing.
+
+Gate: 992/992.

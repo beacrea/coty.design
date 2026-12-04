@@ -16,13 +16,8 @@ Found by the reviews and not edited, because changing the English re-triggers tr
 
 | ID | Key | Severity | Issue | Suggested direction | Resolution |
 |---|---|---|---|---|---|
-| A3 | `canonicalBio` | minor | "Leading the first … open-access fiber network"; elsewhere he leads *product* for it. | "Leading product for the first …" | |
-| A4 | `careerTimeline[7].description` | minor | "The nation's intelligent community infrastructure platform" reads as a claim to be the only one. "Was common in Europe" (past tense) implies it no longer is. | "An intelligent …"; "is common in Europe". | |
-| A5 | `designSystemsExperience.*` (3 keys) | minor | "Four years" of ownership; the dates (Nov 2022 – Jul 2026) give about 3 years 8 months. | "Nearly four years". | |
-| A6 | `expertiseDomains[9].depth` | minor | "Founded design community organizations" (plural); one founding is documented. | Singular, or document the second. | |
 | A7 | `differentiators.bridgesVerticals[2]` | minor | "Smart home + medical devices" has no supporting role, project, or evidence in the corpus. | Add the evidence or drop the pair. | |
 | A8 | `publishedWork.articles[5].bylineContext` | minor | "Head of Design" isn't in Underline's title history. | Confirm the actual byline, or mark it as the byline title. | |
-| A9 | `identity.education[1].note`, `publishedWork.topics` | minor (tone) | "Lucrative" and "The Singularity" read oddly to sober European readers. | Optional. | |
 
 ## B. Meaning questions
 
@@ -30,7 +25,6 @@ The English is ambiguous, and each language had to pick a reading. Answer with t
 
 | ID | Key | Question | Current reading (nl) | Resolution |
 |---|---|---|---|---|
-| B2 | `speakingTopics[4]`, `expertiseDomains[7].depth` | The author described "machine **interoperability**" (software that works between systems), but the English says "machine **interpretability**", which the corpus elsewhere ties to how AI understands information. Is the English a typo for interoperability, or are both meant? | machine-readability (all three languages) | |
 
 ## C. Added by the de and fr agent-corpus reviews
 
@@ -43,6 +37,12 @@ The English is ambiguous, and each language had to pick a reading. Answer with t
 
 | ID | Decision | Date |
 |---|---|---|
+| B2 | The English "machine interpretability" stays: it means how well machines and AI understand content. In de/fr/nl, *Interpretierbarkeit* / *interprétabilité* / *interpreteerbaarheid* read as explainable AI (XAI), the opposite direction, so the translations now say "machine comprehensibility of content" (`speakingTopics[4]`, `expertiseDomains[7].depth`). Promoted to a false-friend rule. | 2026-12-04 |
+| A3 | **English changed:** `canonicalBio` now says "leading product for the first … network". de/nl already said this; fr fixed. | 2026-12-04 |
+| A4 | **English changed:** "an intelligent community infrastructure platform" (corpus and `agent-labels/en.ts`), and "this model *is* common in Europe … gave Underline a first-mover position". de/fr/nl adjusted for the article and tense. | 2026-12-04 |
+| A5 | **English changed:** "nearly four years" (3 keys). de *fast*, fr *près de*, nl *bijna*. | 2026-12-04 |
+| A6 | **English changed:** "Founded a design community organization" (singular). de/fr/nl adjusted. | 2026-12-04 |
+| A9 | Kept as is (tone only; optional). | 2026-12-04 |
 | A1 | The author joined Neighborly in March 2017, after the Cambridge bond deal was completed, and didn't contribute to it. **English changed:** `careerTimeline[6].outcome` now says he joined shortly after the milestone. de/fr/nl re-transcreated, naming the Cambridge issue explicitly. | 2026-12-04 |
 | A2 | Leadership began around 2008 (MIS Technologies, The Bobblehead LLC; both in the timeline from 2007/2008), which supports "two decades" as a round figure. The review's 11–13 years was wrong: it ignored the 2007–2011 roles. **English kept.** fr "20 ans" → « deux décennies » and nl "Twintig jaar" → "Twee decennia", so the translations aren't more exact than the English. | 2026-12-04 |
 | B1 | "Operating systems" means the core software platforms that applications run on. The translations (*Betriebssysteme*, *systèmes d’exploitation*, *besturingssystemen*) were already correct; no change. | 2026-12-04 |

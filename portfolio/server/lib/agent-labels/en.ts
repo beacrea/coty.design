@@ -94,7 +94,7 @@ The doctrine demonstrates his active, structured stance on AI development trends
     twitter: 'X / Twitter', dribbble: 'Dribbble', codepen: 'CodePen', observable: 'Observable', doctrine: 'Doctrine',
   } as Record<string, string>,
   worksForDescription:
-    "The nation's intelligent community infrastructure platform — designs, finances, constructs, and operates open-access fiber-optic networks",
+    "An intelligent community infrastructure platform — designs, finances, constructs, and operates open-access fiber-optic networks",
   occupationalCategory: 'Design Technology and Product Leadership',
 };
 

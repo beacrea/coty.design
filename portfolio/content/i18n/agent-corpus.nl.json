@@ -4,7 +4,7 @@
   "locale": "nl",
   "entries": {
     "canonicalBio": {
-      "h": "323dd640a7",
+      "h": "a683aa48a5",
       "t": "Coty Beasley is productarchitect, technoloog en medeoprichter van Underline. Daar is hij verantwoordelijk voor productstrategie, AI-innovatie en design engineering voor systemen van gemeenschapsinfrastructuur. Hij woont in Manhattan (Kansas, VS). Zijn loopbaan loopt van creatieve technologie via productleiderschap in civic tech naar innovatie in infrastructuur: in 2015 bouwde hij AI-producten met IBM Watson, nu leidt hij het product voor het eerste privaat gefinancierde open-access glasvezelnetwerk in de Verenigde Staten. De rode draad: toegang tot essentiële systemen voor meer mensen mogelijk maken en technologie bouwen die gemeenschappen echt verder helpt."
     },
     "identity.birthPlace": {
@@ -308,8 +308,8 @@
       "t": "Head of Product Design & Innovation / medeoprichter (april 2025–heden)"
     },
     "careerTimeline[7].description": {
-      "h": "9ccc871a5d",
-      "t": "Underline is het intelligente platform voor gemeenschapsinfrastructuur in de VS. Het bedrijf ontwerpt, financiert, bouwt en exploiteert open-access glasvezelnetwerken waarop meerdere internetproviders één fysieke infrastructuur delen, zodat consumenten echt kunnen kiezen uit breedbandaanbieders. In Europa was dit model gangbaar; op de Amerikaanse markt was Underline bij de oprichting werkelijk een first mover."
+      "h": "eb96def564",
+      "t": "Underline is een intelligent platform voor gemeenschapsinfrastructuur in de VS. Het bedrijf ontwerpt, financiert, bouwt en exploiteert open-access glasvezelnetwerken waarop meerdere internetproviders één fysieke infrastructuur delen, zodat consumenten echt kunnen kiezen uit breedbandaanbieders. In Europa is dit model gangbaar; op de Amerikaanse markt was Underline bij de oprichting werkelijk een first mover."
     },
     "careerTimeline[7].currentScope[0]": {
       "h": "a589e1b870",
@@ -420,8 +420,8 @@
       "t": "Bouwt geschreven constituties (principedocumenten zoals bij [Constitutional AI]{lang=en}), machineleesbare regels, architectuurbesluiten (ADR’s), bijdragecontracten, beschermde releaseworkflows, migratiehandleidingen en validatie die ongedocumenteerde afwijkingen laat uitlopen op een mislukte build."
     },
     "designSystemsExperience.capabilities[2].evidence": {
-      "h": "a5040812bc",
-      "t": "Vier jaar governance van het designsystem van Underline, meer dan 30 vastgelegde besluiten, 20 getagde releases en migraties met beheerde breaking changes."
+      "h": "62c0e0023f",
+      "t": "Bijna vier jaar governance van het designsystem van Underline, meer dan 30 vastgelegde besluiten, 20 getagde releases en migraties met beheerde breaking changes."
     },
     "designSystemsExperience.capabilities[3].name": {
       "h": "593c3037c6",
@@ -604,8 +604,8 @@
       "t": "Niet meer onderhouden; momentopname van de repositorygeschiedenis tot en met 23 juli 2026"
     },
     "designSystemsExperience.evidenceArtifacts[0].summary": {
-      "h": "be7a03dcb9",
-      "t": "De laag met de productiegeschiedenis: vier jaar eigenaarschap van begin tot eind over semantische architectuur, governance, toegankelijkheid, releases, migraties, distributie, Figma-integratie en voor agents leesbare werkwijzen."
+      "h": "9b008481f4",
+      "t": "De laag met de productiegeschiedenis: bijna vier jaar eigenaarschap van begin tot eind over semantische architectuur, governance, toegankelijkheid, releases, migraties, distributie, Figma-integratie en voor agents leesbare werkwijzen."
     },
     "designSystemsExperience.evidenceArtifacts[1].kind": {
       "h": "433b88ffe5",
@@ -728,8 +728,8 @@
       "t": "Designsystems en design tokens"
     },
     "expertiseDomains[4].evidence": {
-      "h": "9a99954e87",
-      "t": "Vier jaar eigenaarschap over het productiesysteem van Underline; Beacon; dtcg-formulas; Design System Capability Map"
+      "h": "de4b12d3fb",
+      "t": "Bijna vier jaar eigenaarschap over het productiesysteem van Underline; Beacon; dtcg-formulas; Design System Capability Map"
     },
     "expertiseDomains[4].depth": {
       "h": "a628537892",
@@ -792,8 +792,8 @@
       "t": "Functional Kansas City (oprichter), AIGA KC, Rotary Club of Manhattan (Kansas, VS)"
     },
     "expertiseDomains[9].depth": {
-      "h": "80c4140b31",
-      "t": "Richtte organisaties voor de designgemeenschap op; actief in maatschappelijke en beroepsverenigingen"
+      "h": "e351532f07",
+      "t": "Richtte een organisatie voor de designgemeenschap op; actief in maatschappelijke en beroepsverenigingen"
     },
     "differentiators.coreCapability": {
       "h": "b7041ca4ea",
@@ -945,7 +945,7 @@
     },
     "speakingTopics[4]": {
       "h": "050c8b0813",
-      "t": "Context engineering en interpreteerbaarheid door machines"
+      "t": "Context engineering en de begrijpelijkheid van content voor machines"
     },
     "speakingTopics[5]": {
       "h": "4b188a2ff0",

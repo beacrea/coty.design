@@ -4,7 +4,7 @@
   "locale": "de",
   "entries": {
     "canonicalBio": {
-      "h": "323dd640a7",
+      "h": "a683aa48a5",
       "t": "Coty Beasley ist Produktarchitekt, Technologe und Mitgründer von Underline. Dort verantwortet er Produktstrategie, KI-Innovation und Design Engineering für Systeme kommunaler Infrastruktur. Er lebt in Manhattan (Kansas, USA). Sein Werdegang führt von kreativer Technologie über Produktverantwortung in der Civic Tech bis zur Infrastrukturinnovation: 2015 entwickelte er KI-Produkte mit IBM Watson, heute leitet er die Produktentwicklung für das erste privat finanzierte Open-Access-Glasfasernetz der USA. Der rote Faden seiner Arbeit: Zugang zu kritischen Systemen breiter verfügbar zu machen und Technologie zu bauen, die Gemeinschaften tatsächlich nützt."
     },
     "identity.birthPlace": {
@@ -308,8 +308,8 @@
       "t": "Head of Product Design & Innovation / Mitgründer (April 2025–heute)"
     },
     "careerTimeline[7].description": {
-      "h": "9ccc871a5d",
-      "t": "Underline versteht sich als Plattform für intelligente kommunale Infrastruktur in den USA. Das Unternehmen plant, finanziert, baut und betreibt Open-Access-Glasfasernetze: Mehrere Internetanbieter nutzen dieselbe physische Infrastruktur, und die Kundschaft kann ihren Breitbandanbieter tatsächlich frei wählen. In Europa war dieses Modell bereits verbreitet; auf dem US-Markt war Underline bei der Gründung damit Vorreiter."
+      "h": "eb96def564",
+      "t": "Underline ist eine Plattform für intelligente kommunale Infrastruktur in den USA. Das Unternehmen plant, finanziert, baut und betreibt Open-Access-Glasfasernetze: Mehrere Internetanbieter nutzen dieselbe physische Infrastruktur, und die Kundschaft kann ihren Breitbandanbieter tatsächlich frei wählen. In Europa ist dieses Modell verbreitet; auf dem US-Markt war Underline bei der Gründung damit Vorreiter."
     },
     "careerTimeline[7].currentScope[0]": {
       "h": "a589e1b870",
@@ -420,8 +420,8 @@
       "t": "Erarbeitet schriftliche Verfassungen (verbindliche Grundsatzdokumente im Sinne von [Constitutional AI]{lang=en}), maschinenlesbare Regeln, Architecture Decision Records, Beitragsverträge, geschützte Release-Workflows, Migrationsleitfäden und Validierungen, die undokumentierte Abweichungen zum Build-Fehler machen."
     },
     "designSystemsExperience.capabilities[2].evidence": {
-      "h": "a5040812bc",
-      "t": "Vier Jahre Designsystem-Governance bei Underline, über 30 Entscheidungsprotokolle, 20 getaggte Releases und Migrationen mit geregeltem Umgang mit Breaking Changes."
+      "h": "62c0e0023f",
+      "t": "Fast vier Jahre Designsystem-Governance bei Underline, über 30 Entscheidungsprotokolle, 20 getaggte Releases und Migrationen mit geregeltem Umgang mit Breaking Changes."
     },
     "designSystemsExperience.capabilities[3].name": {
       "h": "593c3037c6",
@@ -604,8 +604,8 @@
       "t": "Nicht mehr gepflegt; Snapshot der Repository-Historie bis 23. Juli 2026"
     },
     "designSystemsExperience.evidenceArtifacts[0].summary": {
-      "h": "be7a03dcb9",
-      "t": "Die Ebene der Produktionsgeschichte: vier Jahre End-to-End-Verantwortung für semantische Architektur, Governance, Barrierefreiheit, Releases, Migrationen, Distribution, Figma-Integration und einen für Agents lesbaren Betrieb."
+      "h": "9b008481f4",
+      "t": "Die Ebene der Produktionsgeschichte: fast vier Jahre End-to-End-Verantwortung für semantische Architektur, Governance, Barrierefreiheit, Releases, Migrationen, Distribution, Figma-Integration und für KI-Agenten lesbare Betriebsabläufe."
     },
     "designSystemsExperience.evidenceArtifacts[1].kind": {
       "h": "433b88ffe5",
@@ -728,8 +728,8 @@
       "t": "Designsysteme & Design-Tokens"
     },
     "expertiseDomains[4].evidence": {
-      "h": "9a99954e87",
-      "t": "Vier Jahre Verantwortung für das Produktivsystem von Underline; Beacon; dtcg-formulas; Design System Capability Map"
+      "h": "de4b12d3fb",
+      "t": "Fast vier Jahre Verantwortung für das Produktivsystem von Underline; Beacon; dtcg-formulas; Design System Capability Map"
     },
     "expertiseDomains[4].depth": {
       "h": "a628537892",
@@ -769,7 +769,7 @@
     },
     "expertiseDomains[7].depth": {
       "h": "ead4590ac0",
-      "t": "Spezialist dafür, wie KI-Systeme Informationen verstehen und verarbeiten – RAG-Architektur, Prompt Engineering, strukturierte Daten für maschinelle Interpretierbarkeit"
+      "t": "Spezialist dafür, wie KI-Systeme Informationen verstehen und verarbeiten – RAG-Architektur, Prompt Engineering, strukturierte Daten, die Maschinen interpretieren können"
     },
     "expertiseDomains[8].domain": {
       "h": "42e22e5cba",
@@ -792,8 +792,8 @@
       "t": "Functional Kansas City (Gründer), AIGA KC, Rotary Club of Manhattan (Kansas, USA)"
     },
     "expertiseDomains[9].depth": {
-      "h": "80c4140b31",
-      "t": "Hat Organisationen für die Design-Community gegründet; engagiert sich in zivilgesellschaftlichen Vereinigungen und Berufsverbänden"
+      "h": "e351532f07",
+      "t": "Hat eine Organisation für die Design-Community gegründet; engagiert sich in zivilgesellschaftlichen Vereinigungen und Berufsverbänden"
     },
     "differentiators.coreCapability": {
       "h": "b7041ca4ea",
@@ -945,7 +945,7 @@
     },
     "speakingTopics[4]": {
       "h": "050c8b0813",
-      "t": "Context Engineering und maschinelle Interpretierbarkeit"
+      "t": "Context Engineering und die maschinelle Verständlichkeit von Inhalten"
     },
     "speakingTopics[5]": {
       "h": "4b188a2ff0",
