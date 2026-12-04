@@ -105,7 +105,7 @@
     },
     "claims[#claim-1].observations[0].notes[1]": {
       "h": "72114c2d00",
-      "t": "La télémétrie de Faros (22k développeurs) comme DORA 2025 font apparaître un débit en hausse, alors que le temps de revue (5X) et la stabilité restent les contraintes décisives. C’est cohérent avec une exécution qui n’est plus le facteur dominant."
+      "t": "La télémétrie de Faros (22 000 développeurs) comme DORA 2025 font apparaître un débit en hausse, alors que le temps de revue (5X) et la stabilité restent les contraintes décisives. C’est cohérent avec une exécution qui n’est plus le facteur dominant."
     },
     "claims[#claim-1].observations[0].notes[2]": {
       "h": "284784cf8e",
@@ -293,7 +293,7 @@
     },
     "claims[#claim-2].evidence[3].summary": {
       "h": "9716b37fa1",
-      "t": "Article académique qui formalise les flux de travail où la spécification fait office de source. Établit le lien avec la programmation par contrat (Design by Contract). Vocabulaires, invariants et contraintes y constituent le « vrai » système, le code n’en étant qu’un sous-produit compilé. Première source de niveau A pour l’affirmation 2. Les agents de codage LLM tirent un bénéfice considérable du SDD, car des spécifications structurées réduisent l’ambiguïté."
+      "t": "Article académique qui formalise les flux de travail où la spécification fait office de source. Établit le lien avec la programmation par contrat (Design by Contract). Vocabulaires, invariants et contraintes y constituent le « vrai » système, le code n’en étant qu’un sous-produit compilé. Première source de niveau A pour l’affirmation 2. Les agents de codage fondés sur de grands modèles de langage (LLM) tirent un bénéfice considérable du développement piloté par les spécifications (SDD), car des spécifications structurées réduisent l’ambiguïté."
     },
     "claims[#claim-2].evidence[4].summary": {
       "h": "f3c5387d58",
@@ -485,7 +485,7 @@
     },
     "claims[#claim-4].statement": {
       "h": "f92ffcb1a1",
-      "t": "Dans les organisations, l’autorité tient de plus en plus à la capacité de définir des harnais efficaces et d’obtenir des résultats, et de moins en moins à la position hiérarchique ou au volume d’exécution."
+      "t": "Dans les organisations, l’autorité tient de plus en plus à la capacité de définir des harnais efficaces (les cadres d’exécution qui encadrent les agents d’IA) et d’obtenir des résultats, et de moins en moins à la position hiérarchique ou au volume d’exécution."
     },
     "claims[#claim-4].rationale": {
       "h": "11a7940eef",

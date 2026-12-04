@@ -91,7 +91,7 @@ Follow `portfolio/content/i18n/ADDING-A-LANGUAGE.md`.
 
 **Priority:** P3
 **Scope:** `/portfolio`
-**Status:** Proposed (assessment todo)
+**Status:** Done 2026-12-04: option 1 (neutralize `fr`); no fr-CA variant. See `portfolio/content/i18n/reviews/2026-12-04-fr-CA-assessment.md`.
 **Added:** 2026-12-04
 
 **Context:**
