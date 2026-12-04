@@ -52,7 +52,7 @@ The portfolio is served in English (root), German (`/de`), and French (`/fr`), c
 **Every English content change must ship with German and French transcreations in the same change.**
 See `AGENTS.md` and `portfolio/content/i18n/TRANSCREATION.md`.
 Check with `cd portfolio && npm run i18n:check && npm run validate-corpus`.
-Language cue: humans on an English page URL are 302-redirected to `/de` or `/fr` when `Accept-Language` prefers it (`server/middleware/locale-negotiation.ts`). The `lang` cookie set by the footer switcher overrides the header, prefixed URLs are never redirected, and bots are never redirected (AI agents instead get the dossier at `/` in their `Accept-Language`).
+Language cue: humans on an English page URL are redirected to `/de` or `/fr` when their language preference asks for it. The server does it with a 302 (`server/middleware/locale-negotiation.ts`, using `Accept-Language`), and the client does it at render time (`src/lib/i18n/client-redirect.ts`, using `navigator.languages`) for CDN-cached or static HTML and bfcache restores. Both call the single rule `preferenceRedirect` in `src/lib/i18n/locales.ts`. The `lang` cookie set by the footer switcher overrides the header, prefixed URLs are never redirected, and bots are never redirected (AI agents instead get the dossier at `/` in their `Accept-Language`).
 
 ## User Preferences
 

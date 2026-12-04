@@ -68,3 +68,32 @@ export function negotiateLocale(header: string | undefined | null): Locale | nul
   const hit = ranked.find((e) => isLocale(e.lang));
   return hit ? (hit.lang as Locale) : null;
 }
+
+/** Locale-free page paths that have localized variants (assets, llms.txt, APIs excluded). */
+export const LOCALIZED_PAGE_PATH = /^\/(doctrine(\/[^/.]+)?\/?)?$/;
+
+/**
+ * The one redirect rule, shared by the Express middleware and the client
+ * render so they can't drift. Only unprefixed (English) page URLs move; a
+ * prefixed URL is an explicit request and always wins. Explicit choice
+ * (cookie) outranks the language cue (Accept-Language / navigator.languages).
+ * Callers are responsible for excluding bots before asking.
+ */
+export function preferenceRedirect(input: {
+  pathname: string;
+  search?: string;
+  chosen?: string | null;
+  acceptLanguage?: string | null;
+}): string | null {
+  const { locale, path } = parseLocalePath(input.pathname);
+  if (locale !== DEFAULT_LOCALE || !LOCALIZED_PAGE_PATH.test(path)) return null;
+  const target = isLocale(input.chosen) ? input.chosen : negotiateLocale(input.acceptLanguage) ?? DEFAULT_LOCALE;
+  if (target === DEFAULT_LOCALE) return null;
+  return `${localizePath(path.replace(/\/$/, '') || '/', target)}${input.search ?? ''}`;
+}
+
+/** Reads the explicit-choice cookie from a Cookie header or `document.cookie`. */
+export function readLocaleCookie(cookieHeader: string | undefined | null): string | null {
+  const match = (cookieHeader ?? '').match(new RegExp(`(?:^|;\\s*)${LOCALE_COOKIE}=([^;]*)`));
+  return match ? decodeURIComponent(match[1]) : null;
+}

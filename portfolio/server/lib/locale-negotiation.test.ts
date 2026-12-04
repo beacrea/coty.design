@@ -52,3 +52,16 @@ test('crawlers, agents and non-page requests are never redirected', () => {
   assert.equal(run('/llms.txt', { ...de, 'user-agent': firefox }).next, true);
   assert.equal(run('/assets/index.js', { ...de, 'user-agent': firefox }).headers.vary, undefined);
 });
+
+test('shared preferenceRedirect rule (used by server and client render)', async () => {
+  const { preferenceRedirect, readLocaleCookie } = await import('../../src/lib/i18n/locales.js');
+  // navigator.languages joined with commas — equal weights, order decides
+  assert.equal(preferenceRedirect({ pathname: '/', acceptLanguage: 'fr-CH,de-CH,en' }), '/fr');
+  assert.equal(preferenceRedirect({ pathname: '/doctrine/', search: '?x=1#top', acceptLanguage: 'de' }), '/de/doctrine?x=1#top');
+  assert.equal(preferenceRedirect({ pathname: '/', chosen: 'en', acceptLanguage: 'de' }), null);
+  assert.equal(preferenceRedirect({ pathname: '/', chosen: 'bogus', acceptLanguage: 'de' }), '/de');
+  assert.equal(preferenceRedirect({ pathname: '/de', chosen: 'fr' }), null);
+  assert.equal(preferenceRedirect({ pathname: '/agent-insights', acceptLanguage: 'de' }), null);
+  assert.equal(readLocaleCookie('theme=dark; lang=fr'), 'fr');
+  assert.equal(readLocaleCookie('xlang=fr'), null);
+});
