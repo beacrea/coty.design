@@ -87,7 +87,7 @@ test('localized claim renders translated static content with localized URLs', ()
 });
 
 test('unsupported locale prefix is a 404, English paths stay unprefixed', () => {
-  assert.equal(renderProductionResponse('/es').status, 404);
+  assert.equal(renderProductionResponse('/it').status, 404);
   assert.equal(resolvePageMeta('/doctrine')?.url, 'https://coty.design/doctrine');
 });
 

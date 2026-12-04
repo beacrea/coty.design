@@ -100,13 +100,13 @@
     {
       "en": "\\b[Ww]orkflows?\\b",
       "fr": "flux de travail",
-      "es": "flujos? de trabajo",
+      "es": "flujos?\\sde\\s",
       "note": "fr: OQLF-compatible term, accepted in France too (BL-004). es: neutral Spanish. de/nl keep Workflow."
     },
     {
       "en": "\\b[Dd]esign[\\s-][Ss]ystems?\\b(?! Capability)",
       "fr": "systèmes? de design",
-      "es": "sistemas? de diseño",
+      "es": "sistemas?\\sde\\sdiseño",
       "note": "fr: as in France's Système de design de l’État; accepted in Québec (BL-004). The product name Design System Capability Map is excluded. de/nl keep the English compound."
     }
   ]

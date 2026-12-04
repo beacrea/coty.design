@@ -110,10 +110,22 @@ for (const locale of TRANSLATED_LOCALES) {
         assert.deepEqual(offending(/[   ][;:!?](?=\s|$)/), []);
       });
     }
-    const otherDash = profile.parentheticalDash === ' – ' ? ' — ' : ' – ';
-    test(`${locale}: parenthetical dash is "${profile.parentheticalDash.trim()}" (never spaced "${otherDash.trim()}")`, () => {
-      assert.deepEqual(offending(new RegExp(otherDash)), []);
-    });
+    if (profile.parentheticalDash === 'attached') {
+      test(`${locale}: parenthetical dash is an em dash attached to the aside (—inciso—), never a spaced dash`, () => {
+        assert.deepEqual(offending(/\s[–—]\s/), []);
+      });
+    } else {
+      const otherDash = profile.parentheticalDash === ' – ' ? ' — ' : ' – ';
+      test(`${locale}: parenthetical dash is "${profile.parentheticalDash.trim()}" (never spaced "${otherDash.trim()}")`, () => {
+        assert.deepEqual(offending(new RegExp(otherDash)), []);
+      });
+    }
+    if (profile.invertedOpeners) {
+      test(`${locale}: every ? and ! has its opening ¿ ¡`, () => {
+        const count = (v: string, c: string) => v.split(c).length - 1;
+        assert.deepEqual(text.filter(([, v]) => count(v, '?') !== count(v, '¿') || count(v, '!') !== count(v, '¡')).map(([k]) => k), []);
+      });
+    }
     for (const rule of profile.forbidden) {
       test(`${locale}: ${rule.reason}`, () => {
         assert.deepEqual(offending(rule.pattern), []);

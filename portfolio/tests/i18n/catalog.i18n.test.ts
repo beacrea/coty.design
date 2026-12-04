@@ -43,8 +43,8 @@ describe('catalog shape parity', () => {
 describe('plural rules follow CLDR (Intl.PluralRules)', () => {
   // French treats 0 and 1 as singular; German and English only 1.
   const cases: [keyof ReturnType<typeof getMessages>['doctrine'], Record<Locale, [string, string]>][] = [
-    ['sources', { en: ['source', 'sources'], de: ['Quelle', 'Quellen'], 'de-CH': ['Quelle', 'Quellen'], fr: ['source', 'sources'], nl: ['bron', 'bronnen'] }],
-    ['challengesCount', { en: ['challenge', 'challenges'], de: ['Einwand', 'Einwände'], 'de-CH': ['Einwand', 'Einwände'], fr: ['objection', 'objections'], nl: ['tegenargument', 'tegenargumenten'] }],
+    ['sources', { en: ['source', 'sources'], de: ['Quelle', 'Quellen'], 'de-CH': ['Quelle', 'Quellen'], fr: ['source', 'sources'], nl: ['bron', 'bronnen'], es: ['fuente', 'fuentes'] }],
+    ['challengesCount', { en: ['challenge', 'challenges'], de: ['Einwand', 'Einwände'], 'de-CH': ['Einwand', 'Einwände'], fr: ['objection', 'objections'], nl: ['tegenargument', 'tegenargumenten'], es: ['objeción', 'objeciones'] }],
   ];
   for (const locale of LOCALES) {
     const rules = new Intl.PluralRules(locale);
@@ -62,7 +62,7 @@ describe('plural rules follow CLDR (Intl.PluralRules)', () => {
 
 describe('date formatting', () => {
   const expected: Record<Locale, string> = {
-    en: 'December 4, 2026', de: '4. Dezember 2026', 'de-CH': '4. Dezember 2026', fr: '4 décembre 2026', nl: '4 december 2026',
+    en: 'December 4, 2026', de: '4. Dezember 2026', 'de-CH': '4. Dezember 2026', fr: '4 décembre 2026', nl: '4 december 2026', es: '4 de diciembre de 2026',
   };
   for (const locale of LOCALES) {
     test(`${locale} formatDate("2026-12-04") is "${expected[locale]}"`, () => {

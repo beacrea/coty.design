@@ -31,6 +31,18 @@
       "locale": "nl",
       "key": "agent-corpus.expertiseDomains[0].evidence",
       "reason": "A list of organization names (Neighborly, Underline, NAIC, Epiq Systems). Proper nouns stay as written."
+    },
+    {
+      "check": "identical",
+      "locale": "es",
+      "key": "agent-corpus.careerTimeline[6].roles[0].title",
+      "reason": "Chain of English job titles (Principal Product Designer → … → VP of Product). TRANSCREATION.md keeps job titles that are used in English in this market."
+    },
+    {
+      "check": "identical",
+      "locale": "es",
+      "key": "agent-corpus.expertiseDomains[0].evidence",
+      "reason": "A list of organization names (Neighborly, Underline, NAIC, Epiq Systems). Proper nouns stay as written."
     }
   ]
 }

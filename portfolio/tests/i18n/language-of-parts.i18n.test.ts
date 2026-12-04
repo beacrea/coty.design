@@ -84,6 +84,7 @@ describe('known English passages are marked', () => {
     ['fr', 'AI-powered Rotten Tomatoes for fantasy football'],
     ['de-CH', 'developing infrastructure for cheap, available Internet access worldwide'],
     ['nl', 'developing infrastructure for cheap, available Internet access worldwide'],
+    ['es', 'developing infrastructure for cheap, available Internet access worldwide'],
   ] as const;
   for (const [locale, quote] of cases) {
     test(`${locale} dossier: "${quote.slice(0, 40)}…" is inside <span lang="en">`, () => {

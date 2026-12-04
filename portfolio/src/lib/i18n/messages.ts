@@ -12,12 +12,13 @@ import { LOCALE_META, type Locale } from './locales';
 import { deriveRegional, formatIsoDate } from './regional';
 import { en, type Messages, type DoctrineStatus } from './catalogs/en';
 import { de } from './catalogs/de';
+import { es } from './catalogs/es';
 import { fr } from './catalogs/fr';
 import { nl } from './catalogs/nl';
 
 export type { Messages, DoctrineStatus };
 
-const MESSAGES: Record<Locale, Messages> = { en, de, 'de-CH': deriveRegional(de, 'de-CH'), fr, nl };
+const MESSAGES: Record<Locale, Messages> = { en, de, 'de-CH': deriveRegional(de, 'de-CH'), es, fr, nl };
 
 export function getMessages(locale: Locale): Messages {
   return MESSAGES[locale] ?? en;

@@ -9,11 +9,12 @@ import { deriveRegional } from '../../src/lib/i18n/regional.js';
 import { en, type AgentLabels } from './agent-labels/en.js';
 import { de } from './agent-labels/de.js';
 import { fr } from './agent-labels/fr.js';
+import { es } from './agent-labels/es.js';
 import { nl } from './agent-labels/nl.js';
 
 export type { AgentLabels };
 
-const LABELS: Record<Locale, AgentLabels> = { en, de, 'de-CH': deriveRegional(de, 'de-CH'), fr, nl };
+const LABELS: Record<Locale, AgentLabels> = { en, de, 'de-CH': deriveRegional(de, 'de-CH'), es, fr, nl };
 
 export function getAgentLabels(locale: Locale): AgentLabels {
   return LABELS[locale] ?? en;

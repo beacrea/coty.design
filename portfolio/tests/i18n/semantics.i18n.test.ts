@@ -22,7 +22,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 
 /* ------------------------------------------------------------- fixtures */
 
-interface GlossaryTerm { en: string; de: string; fr: string; nl: string }
+interface GlossaryTerm { en: string; de?: string; fr?: string; nl?: string; es?: string }
 const GLOSSARY: GlossaryTerm[] = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/i18n/glossary.json'), 'utf-8')).terms;
 
 interface Exception { check: string; locale: string; key: string; value?: string; reason: string }
@@ -104,7 +104,7 @@ for (const locale of AUTHORED_TRANSLATED_LOCALES) {
       assert.deepEqual(bad, []);
     });
 
-    test(`${locale}: reader is addressed consistently (${{ de: 'Sie', fr: 'vous', nl: 'je' }[locale]})`, () => {
+    test(`${locale}: reader is addressed consistently (${{ de: 'Sie', fr: 'vous', nl: 'je', es: 'usted' }[locale]})`, () => {
       const bad = [...content.map((p) => [p.key, p.t] as const), ...ui]
         .filter(([k, t]) => WRONG_ADDRESS[locale].test(stripMarkup(t)) && !excepted('address', locale, k))
         .map(([k]) => k);
@@ -125,7 +125,7 @@ for (const locale of AUTHORED_TRANSLATED_LOCALES) {
       assert.deepEqual(bad, []);
     });
 
-    if (locale === 'fr' || locale === 'nl') {
+    if (locale === 'fr' || locale === 'nl' || locale === 'es') {
       test(`${locale}: headings use sentence case (English Title Case is not a ${locale} convention)`, () => {
         const headings = ui.filter(([k]) => /(heading|label|^doctrine\.(coreThesis|distribution|claims|workingDefinitions|statement|rationale|confidenceLevel|supportingSignals|challenges|evidence|evaluationCriteria|observations))$/.test(k));
         const titleCased = headings.filter(([k, v]) => {

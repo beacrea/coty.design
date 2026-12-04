@@ -9,11 +9,15 @@ test('negotiateLocale collapses regions and honors q-weights', () => {
   assert.equal(negotiateLocale('de-AT,de;q=0.9'), 'de');
   assert.equal(negotiateLocale('nl-NL,nl;q=0.9,en;q=0.8'), 'nl');
   assert.equal(negotiateLocale('nl-BE'), 'nl');
+  assert.equal(negotiateLocale('es-MX,es;q=0.9,en;q=0.8'), 'es');
+  assert.equal(negotiateLocale('es-419'), 'es');
+  assert.equal(negotiateLocale('es-ES'), 'es');
+  assert.equal(negotiateLocale('es-US,en-US;q=0.8'), 'es');
   assert.equal(negotiateLocale('fr-BE,fr;q=0.9'), 'fr');
   assert.equal(negotiateLocale('en-US,en;q=0.9,de;q=0.8'), 'en');
   assert.equal(negotiateLocale('it-CH,it;q=0.9,fr;q=0.7,en;q=0.5'), 'fr');
   assert.equal(negotiateLocale('de;q=0, fr;q=0.4'), 'fr');
-  assert.equal(negotiateLocale('es,it'), null);
+  assert.equal(negotiateLocale('it,pt'), null);
   assert.equal(negotiateLocale(''), null);
   assert.equal(negotiateLocale(undefined), null);
 });

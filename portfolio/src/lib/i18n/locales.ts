@@ -8,7 +8,7 @@
  * crawlable, cacheable, linkable URL — which is what hreflang expects.
  */
 
-export const LOCALES = ['en', 'de', 'de-CH', 'fr', 'nl'] as const;
+export const LOCALES = ['en', 'de', 'de-CH', 'es', 'fr', 'nl'] as const;
 export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = 'en';
 export const TRANSLATED_LOCALES = LOCALES.filter((l) => l !== DEFAULT_LOCALE) as Exclude<Locale, 'en'>[];
@@ -47,6 +47,7 @@ export const LOCALE_META: Record<Locale, LocaleMeta> = {
   en: { nativeName: 'English', switcherLabel: 'EN', ogLocale: 'en_US', htmlLang: 'en', segment: '' },
   de: { nativeName: 'Deutsch', switcherLabel: 'DE', ogLocale: 'de_DE', htmlLang: 'de', segment: 'de' },
   'de-CH': { nativeName: 'Deutsch (Schweiz)', switcherLabel: 'DE\u2011CH', ogLocale: 'de_CH', htmlLang: 'de-CH', segment: 'de-ch' },
+  es: { nativeName: 'Español', switcherLabel: 'ES', ogLocale: 'es_LA', htmlLang: 'es', segment: 'es' },
   fr: { nativeName: 'Français', switcherLabel: 'FR', ogLocale: 'fr_FR', htmlLang: 'fr', segment: 'fr' },
   nl: { nativeName: 'Nederlands', switcherLabel: 'NL', ogLocale: 'nl_NL', htmlLang: 'nl', segment: 'nl' },
 };
