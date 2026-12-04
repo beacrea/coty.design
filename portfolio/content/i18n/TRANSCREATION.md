@@ -76,14 +76,25 @@ Seine Antwort: „[developing infrastructure for cheap, available Internet acces
 
 | | German | French |
 |---|---|---|
-| Quotes | „…“ | « … » with narrow no-break spaces inside (U+202F) |
+| Quotes | „…“ (Germany/Austria standard; see the note below on Swiss «…») | « … » with narrow no-break spaces inside (U+202F) |
+| Nested quotes | ‚…‘ | “…” inside « … » |
+| Ellipsis | … (one character) | … (one character) |
+| Ranges | unspaced en dash: 2019–heute | unspaced en dash: 2019–aujourd’hui |
 | Before `: ; ? ! %` | no space | narrow no-break space U+202F |
 | Apostrophe | ’ | ’ |
-| Dash | spaced en dash ` – ` | spaced em dash ` — ` |
+| Parenthetical dash | spaced en dash ` – `, never an em dash | spaced em dash ` — ` |
 | Decimals / thousands | 26,08 % · 4.867 | 26,08 % · 4 867 |
 | Numbers | digits | digits only (avoids soixante-dix / septante) |
 | Sharp s | standard ß (the norm in DE and AT; readily read in CH) | n/a |
 | Serial comma | none (an English-only rule) | none |
+
+Straight `"` and `'` are never used in German or French prose.
+`tests/i18n/catalog.i18n.test.ts` enforces this table for the UI catalogs and for every overlay entry.
+URLs, code, and `[…]{lang=en}` spans are exempt, because English punctuation is correct inside an English quote.
+
+**Swiss note:** Swiss Standard German traditionally uses «…» without inner spaces.
+The site uses „…“ for one German variant across DACH, matching the ß decision.
+A future `de-CH` variant would switch both: ß → ss and „…“ → «…».
 
 In `messages.ts`, glue widows with ` ` before the last word and use `‑` for non-breaking hyphens, as the English does.
 In `agent-labels.ts`, put a colon after a label with `${L.colon}`, never a literal `:`, so French gets its narrow no-break space.

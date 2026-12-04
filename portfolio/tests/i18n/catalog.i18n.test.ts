@@ -116,3 +116,60 @@ describe('overlay integrity: transcreation may rewrite prose, never drop facts',
     }
   }
 });
+
+describe('typography in transcreated content (overlays)', () => {
+  /** Remove what other conventions govern: URLs, code, link targets, and other-language spans. */
+  const prose = (s: string) => s
+    .replace(/\[([^[\]]+)\]\{lang=[^}]+\}/g, '')
+    .replace(/\]\([^)]*\)/g, ']')
+    .replace(/`[^`]*`/g, '')
+    .replace(/https?:\/\/\S+/g, '');
+
+  for (const kind of Object.keys(SOURCES) as ContentKind[]) {
+    for (const locale of TRANSLATED_LOCALES) {
+      const entries = Object.entries(readOverlay(kind, locale)?.entries ?? {}).map(([k, e]) => [k, prose(e.t)] as const);
+      const offending = (re: RegExp) => entries.filter(([, t]) => re.test(t)).map(([k]) => k);
+
+      test(`${kind}.${locale}: no straight double quotes (use ${locale === 'de' ? '„…“' : '« … »'})`, () => {
+        assert.deepEqual(offending(/"/), []);
+      });
+      test(`${kind}.${locale}: typographic apostrophe ’ only`, () => {
+        assert.deepEqual(offending(/'/), []);
+      });
+      test(`${kind}.${locale}: no ASCII ... (use …)`, () => {
+        assert.deepEqual(offending(/\.\.\./), []);
+      });
+      test(`${kind}.${locale}: no spaced hyphen used as a dash`, () => {
+        assert.deepEqual(offending(/ - /), []);
+      });
+
+      if (locale === 'de') {
+        test(`${kind}.de: quotes are „…“, never «…» or “…”`, () => {
+          assert.deepEqual(offending(/[«»]|“[^“„]*”/), []);
+        });
+        test(`${kind}.de: every „ is closed by “`, () => {
+          assert.deepEqual(entries.filter(([, t]) => (t.match(/„/g) ?? []).length !== (t.match(/“/g) ?? []).length).map(([k]) => k), []);
+        });
+        test(`${kind}.de: parenthetical dashes are en dashes (no em dash)`, () => {
+          assert.deepEqual(offending(/—/), []);
+        });
+      } else {
+        test(`${kind}.fr: guillemets « » are balanced`, () => {
+          assert.deepEqual(entries.filter(([, t]) => (t.match(/«/g) ?? []).length !== (t.match(/»/g) ?? []).length).map(([k]) => k), []);
+        });
+        test(`${kind}.fr: narrow no-break space inside « »`, () => {
+          assert.deepEqual(offending(/«(?![  ])|(?<![  ])»/), []);
+        });
+        test(`${kind}.fr: no plain space before ; : ! ?`, () => {
+          assert.deepEqual(offending(/ [;:!?]/), []);
+        });
+        test(`${kind}.fr: no-break space before ; ! ? and label colons`, () => {
+          assert.deepEqual(offending(/[\p{L}\d)»*][;!?](?=\s|$)|[\p{L})»*]:(?=\s)/u), []);
+        });
+        test(`${kind}.fr: no “…” English-style quotes (use « … »)`, () => {
+          assert.deepEqual(offending(/“[^”]*”/), []);
+        });
+      }
+    }
+  }
+});
