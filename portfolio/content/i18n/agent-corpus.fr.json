@@ -5,7 +5,7 @@
   "entries": {
     "canonicalBio": {
       "h": "323dd640a7",
-      "t": "Coty Beasley est architecte produit, technologue et cofondateur d’Underline, où il dirige la stratégie produit, l’innovation en IA et le design engineering des systèmes d’infrastructures communautaires. Installé à Manhattan (Kansas, États-Unis), il a construit son parcours entre technologie créative, direction produit dans le secteur civique et innovation en infrastructures : il développe des produits d’IA avec IBM Watson dès 2015 et dirige aujourd’hui le premier réseau de fibre optique en accès ouvert financé par des fonds privés aux États-Unis. Le fil rouge de son travail : démocratiser l’accès aux systèmes critiques et rendre la technologie réellement utile aux communautés."
+      "t": "Coty Beasley est architecte produit, technologue et cofondateur d’Underline, où il dirige la stratégie produit, l’innovation en IA et le design engineering des systèmes d’infrastructures communautaires. Installé à Manhattan (Kansas, États-Unis), il a construit son parcours entre technologie créative, direction produit dans le secteur civique et innovation en infrastructures : il a développé des produits d’IA avec IBM Watson dès 2015 et dirige aujourd’hui le premier réseau de fibre optique en accès ouvert financé par des fonds privés aux États-Unis. Le fil rouge de son travail : démocratiser l’accès aux systèmes critiques et rendre la technologie réellement utile aux communautés."
     },
     "identity.birthPlace": {
       "h": "ac71678b75",
@@ -233,7 +233,7 @@
     },
     "careerTimeline[4].aiRelevance": {
       "h": "bbe8d116fe",
-      "t": "Ce travail précoce sur l’IA, mené dans le cadre du partenariat avec IBM Watson, inscrit son rôle actuel à la tête de l’IA et de la R&D dans une continuité plutôt que dans l’opportunisme."
+      "t": "Ce travail précoce sur l’IA, mené dans le cadre du partenariat avec IBM Watson, fait apparaître son rôle actuel à la tête de l’IA et de la R&D comme le prolongement de son parcours plutôt que comme un choix opportuniste."
     },
     "careerTimeline[5].phase": {
       "h": "9c32b5c0ac",
@@ -249,7 +249,7 @@
     },
     "careerTimeline[6].phase": {
       "h": "44909ffae6",
-      "t": "Neighborly : la fintech civique à l’échelle du capital-risque"
+      "t": "Neighborly : la fintech civique à l’échelle d’une startup financée par le capital-risque"
     },
     "careerTimeline[6].roles[0].title": {
       "h": "847282f247",
@@ -365,11 +365,11 @@
     },
     "designSystemsExperience.operatingPhilosophy[0]": {
       "h": "344460641a",
-      "t": "Fixer le vocabulaire et le modèle de résolution avant toute implémentation, pour que auteurs, consommateurs et outils partagent le même langage."
+      "t": "Fixer le vocabulaire et le modèle de résolution avant toute implémentation, pour que les auteurs, les consommateurs et les outils partagent le même langage."
     },
     "designSystemsExperience.operatingPhilosophy[1]": {
       "h": "377a34ab4b",
-      "t": "Concevoir des points de substitution explicites et séparer les axes indépendants tels que la marque, le schéma, la densité et l’écran, plutôt que de les combiner par commodité."
+      "t": "Concevoir des points de substitution explicites et séparer les axes indépendants tels que la marque, le mode de couleurs (clair ou sombre), la densité et l’écran, plutôt que de les combiner par commodité."
     },
     "designSystemsExperience.operatingPhilosophy[2]": {
       "h": "545cbc02c4",
@@ -377,7 +377,7 @@
     },
     "designSystemsExperience.operatingPhilosophy[3]": {
       "h": "e05ec85739",
-      "t": "Les composants consomment du sens sémantique, pas des valeurs brutes ; leur éligibilité se définit par des contrats explicites, pas par le goût."
+      "t": "Faire consommer aux composants du sens plutôt que des valeurs brutes, et définir leur éligibilité par des contrats explicites plutôt que par le goût."
     },
     "designSystemsExperience.operatingPhilosophy[4]": {
       "h": "b8791e69e4",
@@ -393,7 +393,7 @@
     },
     "designSystemsExperience.capabilities[0].summary": {
       "h": "efeefc05ab",
-      "t": "Conçoit des systèmes de tokens alignés sur le DTCG, avec un ordre de résolution fixe, des ensembles interchangeables, des résolveurs multidimensionnels, des familles de rôles sémantiques, des contrats propres aux composants et un comportement tenant compte des schémas."
+      "t": "Conçoit des systèmes de tokens alignés sur le DTCG, avec un ordre de résolution fixe, des ensembles interchangeables, des résolveurs multidimensionnels, des familles de rôles sémantiques, des contrats propres aux composants et un comportement tenant compte du mode de couleurs."
     },
     "designSystemsExperience.capabilities[0].evidence": {
       "h": "1d10cd7052",
@@ -409,7 +409,7 @@
     },
     "designSystemsExperience.capabilities[1].evidence": {
       "h": "63d45c7659",
-      "t": "L’outillage de contraste et la CI d’Underline, la génération de rôles bi-schéma de Beacon, et les conceptions des formules optimal-foreground et composite."
+      "t": "L’outillage de contraste et la CI d’Underline, la génération des rôles de Beacon pour les deux modes de couleurs (clair et sombre), et les conceptions des formules optimal-foreground et composite."
     },
     "designSystemsExperience.capabilities[2].name": {
       "h": "81f4be222d",
@@ -421,11 +421,11 @@
     },
     "designSystemsExperience.capabilities[2].evidence": {
       "h": "a5040812bc",
-      "t": "4 ans de gouvernance du design system d’Underline, plus de 30 registres de décisions, 20 releases taguées et des migrations encadrées malgré des changements cassants."
+      "t": "4 ans de gouvernance du design system d’Underline, plus de 30 registres de décisions, 20 releases taguées et des migrations encadrées lors de changements cassants."
     },
     "designSystemsExperience.capabilities[3].name": {
       "h": "593c3037c6",
-      "t": "Du Figma au code : la cohérence"
+      "t": "De Figma au code : la cohérence"
     },
     "designSystemsExperience.capabilities[3].summary": {
       "h": "ecced3068d",
@@ -441,7 +441,7 @@
     },
     "designSystemsExperience.capabilities[4].summary": {
       "h": "508cd9cb1b",
-      "t": "Transforme une source canonique unique de tokens résolus en formats consommables, avec versionnage indépendant, imports sélectifs, sélection du schéma à l’exécution, changelogs générés, ainsi que validation et releases automatisées."
+      "t": "Transforme une source canonique unique de tokens résolus en formats consommables, avec versionnage indépendant, imports sélectifs, sélection du mode de couleurs à l’exécution, changelogs générés, ainsi que validation et releases automatisées."
     },
     "designSystemsExperience.capabilities[4].evidence": {
       "h": "01964b16e4",
@@ -525,7 +525,7 @@
     },
     "designSystemsExperience.productionOwnership.architecture[0]": {
       "h": "1eed172409",
-      "t": "A modélisé les tokens comme une chaîne de résolution fixe couvrant le noyau, la marque, la sous-marque, le schéma et la densité, avec des résolveurs générés à partir d’une intention déclarative plutôt que de chemins de fichiers écrits à la main."
+      "t": "A modélisé les tokens comme une chaîne de résolution fixe couvrant le noyau, la marque, la sous-marque, le mode de couleurs et la densité, avec des résolveurs générés à partir d’une intention déclarative plutôt que de chemins de fichiers écrits à la main."
     },
     "designSystemsExperience.productionOwnership.architecture[1]": {
       "h": "9e6853c5b3",
@@ -541,7 +541,7 @@
     },
     "designSystemsExperience.productionOwnership.accessibility[0]": {
       "h": "e5b55df52e",
-      "t": "A calculé le contraste des arrière-plans et avant-plans sémantiques pour tous les schémas, au lieu de s’appuyer uniquement sur une revue visuelle."
+      "t": "A calculé le contraste des arrière-plans et avant-plans sémantiques pour tous les modes de couleurs, au lieu de s’appuyer uniquement sur une revue visuelle."
     },
     "designSystemsExperience.productionOwnership.accessibility[1]": {
       "h": "db2d8899e8",
@@ -609,7 +609,7 @@
     },
     "designSystemsExperience.evidenceArtifacts[1].kind": {
       "h": "433b88ffe5",
-      "t": "Réarchitecture complète d’un design system, archivée"
+      "t": "Réarchitecture d’un design system repartant de zéro, archivée"
     },
     "designSystemsExperience.evidenceArtifacts[1].status": {
       "h": "e5b5d987ec",
@@ -617,7 +617,7 @@
     },
     "designSystemsExperience.evidenceArtifacts[1].summary": {
       "h": "8c53cc5241",
-      "t": "Une archive système autonome comprenant 46 fichiers source, 31 fiches de spécimens rendues, des schémas clair et sombre résolus indépendamment, un vocabulaire de rôles de 201 tokens, une documentation de gouvernance, une référence complète des tokens et un manifeste de consommation pour agents."
+      "t": "Une archive système autonome comprenant 46 fichiers source, 31 fiches de spécimens rendues, des modes clair et sombre résolus indépendamment, un vocabulaire de rôles de 201 tokens, une documentation de gouvernance, une référence complète des tokens et un manifeste de consommation pour agents."
     },
     "designSystemsExperience.evidenceArtifacts[2].kind": {
       "h": "abf0b5359b",
@@ -917,7 +917,7 @@
     },
     "publishedWork.articles[4].note": {
       "h": "ffc64bf9ef",
-      "t": "Article de vulgarisation technique : bande passante ou latence, et pourquoi les connexions fibre symétriques comptent. Il rejoint le thème de la fracture numérique et la thèse d’Underline sur les infrastructures, notamment la télémédecine et les services distribués."
+      "t": "Article de vulgarisation technique sur la différence entre bande passante et latence, et sur l’importance des connexions fibre symétriques. Il rejoint le thème de la fracture numérique et la thèse d’Underline sur les infrastructures, notamment la télémédecine et les services distribués."
     },
     "publishedWork.articles[5].bylineContext": {
       "h": "b736bab45e",
@@ -969,7 +969,7 @@
     },
     "pressCoverage[3].note": {
       "h": "3102c1c7e4",
-      "t": "Couverture du lancement d’Edge Up Sports, où Beasley était cofondateur et Head of Product. La plateforme y était décrite comme un « [AI-powered Rotten Tomatoes for fantasy football]{lang=en} » (un Rotten Tomatoes du fantasy football propulsé par l’IA) utilisant les API d’informatique cognitive de Watson."
+      "t": "Couverture du lancement d’Edge Up Sports, où Beasley était cofondateur et Head of Product. La plateforme y était décrite comme un « [AI-powered Rotten Tomatoes for fantasy football]{lang=en} » (l’équivalent pour le fantasy football, fondé sur l’IA, de Rotten Tomatoes, site américain qui agrège les critiques de films) utilisant les API d’informatique cognitive de Watson."
     },
     "pressCoverage[4].note": {
       "h": "5f5a39a3b1",

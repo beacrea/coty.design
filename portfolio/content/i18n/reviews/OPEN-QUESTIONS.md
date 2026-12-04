@@ -38,7 +38,13 @@ The English is ambiguous, and each language had to pick a reading. Answer with t
 
 ## C. Added by the de and fr agent-corpus reviews
 
-(See `2026-12-04-de-fr-agent-corpus.md`.)
+(See `2026-12-04-de-fr-agent-corpus.md`.) All three blind readers independently flagged A1, A2, A4, A6, A7, and A8, so those are confirmed across languages.
+
+| ID | Key | Question | Current state | Resolution |
+|---|---|---|---|---|
+| C1 | `speakingTopics[4]` (extends B2) | French readers don't know "context engineering". The proposed gloss, « (la manière dont l’IA comprend l’information) », assumes one reading of B2. | Unglossed until B2 is answered; then gloss it in fr (and in de/nl if needed) | |
+| C2 | `identity.simultaneousModes[4]`, `differentiators.rareCombination[4]`, `differentiators.bridgesVerticals[2]` | He calls himself a "pioneer" three times. German and Dutch readers flagged it as self-praise (the K1 class). Keep it, or describe what was first? | Translated faithfully (*Pionier*, *pionier*, *pionnier*) | |
+| C3 | `designSystemsExperience.capabilities[2].summary` | "Written constitutions" reads as grandiose in de and nl (*Verfassungen*, *grondwetten*). If "constitution" is the artifact's actual name (the eight-article governance constitution), should translations keep the word and mark it as a name, or say "governance charter"? | Literal | |
 
 ## Resolved
 
