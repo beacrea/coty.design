@@ -36,15 +36,35 @@ advisory/package-version pairs after the updates. Also verified:
   agent endpoint validation.
 - Chatbot TypeScript check and client/server production build.
 
-Two additional advisories appeared in the current dependency database and
-were not part of that original list:
+## Zod and Deepmerge findings (2026-12-04)
 
-- `GHSA-mrhx-c7xc-m3w5`: Zod 3.25.76 in the chatbot. The scanner recommends
-  Zod 4.6.6 or newer. This requires a separate major-version migration of
-  the schema and form-validation dependencies, not a transitive override.
-- `GHSA-gcqx-w48m-w2h4`: Deepmerge 4.3.1 in the root tooling and Svelte
-  Vite plugin. The scanner provides no patched release. Do not force a
-  dependency downgrade or replacement without checking its merge semantics.
+- [GHSA-mrhx-c7xc-m3w5](https://github.com/advisories/GHSA-mrhx-c7xc-m3w5):
+  Fixed in Zod 4.6.6. The chatbot now requires Zod 4.6.7 or newer, together
+  with Zod 4-compatible Drizzle Zod, Hook Form resolvers, and validation-error
+  formatting. The chat route uses `ZodError.issues` to retain structured
+  validation details in HTTP 400 responses. Root and portfolio lockfiles
+  already resolve Zod 4.6.7.
+- [GHSA-gcqx-w48m-w2h4](https://github.com/advisories/GHSA-gcqx-w48m-w2h4):
+  **Withdrawn by GitHub on 2026-11-16** because it does not describe a security
+  vulnerability. Deepmerge 4.3.1 remains the latest release and is retained
+  in root tooling and the portfolio's Svelte Vite plugin. No downgrade,
+  replacement, or audit suppression is needed; the current dependency scan
+  no longer reports this advisory.
+
+The chatbot's Vite minimum was also raised to 6.4.6: the package firewall
+blocked installation of the previously locked 6.4.5 release. This is a
+same-major patch update, not a build-tool migration.
+
+Run `cd ask && npm test && npm run check && npm run build` to exercise schema
+validation, Zod integration compatibility, type checking, and both bundles.
+
+Verification on 2026-12-04 passed the six schema/integration regression tests,
+TypeScript check, production build, and an empty-cache `npm ci` using the
+portable lockfile. The built chatbot landing page also rendered in a browser.
+Live chat and database access were not exercised by the static frontend preview.
+The dependency scan reported neither advisory above; it still reported 11
+unrelated findings across the three lockfiles (5 high, 6 moderate), involving
+`ws`, `glob`, and `minimatch`, outside the scope of these two findings.
 
 The absence of the original findings is not a claim that the repository
 has no remaining vulnerabilities.
