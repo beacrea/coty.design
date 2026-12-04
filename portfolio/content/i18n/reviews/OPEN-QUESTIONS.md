@@ -17,7 +17,7 @@ Found by the reviews and not edited, because changing the English re-triggers tr
 | ID | Key | Severity | Issue | Suggested direction | Resolution |
 |---|---|---|---|---|---|
 | A7 | `differentiators.bridgesVerticals[2]` | minor | "Smart home + medical devices" has no supporting role, project, or evidence in the corpus. | Add the evidence or drop the pair. | |
-| A8 | `publishedWork.articles[5].bylineContext` | minor | "Head of Design" isn't in Underline's title history. | Confirm the actual byline, or mark it as the byline title. | |
+| A8 | `publishedWork.articles[5].bylineContext` | minor | The 2021 article "Designing the Underline Brand" is bylined "Head of Design / Co-Founder", but the title history has Head of Product for 2019–2025. Was "Head of Design" the actual byline? (Note: de/fr/nl copy it faithfully.) | Confirm the actual byline, or mark it as the byline title. | |
 
 ## B. Meaning questions
 
@@ -35,6 +35,7 @@ All resolved; see *Resolved*.
 
 | ID | Decision | Date |
 |---|---|---|
+| D1 | **Role change (author, 2026-12-04):** he no longer leads product. He was Head of Product / Co-Founder (Nov 2019–Apr 2025); his title since April 2025 is **Director of Innovation**, a skunkworks role spanning product strategy, AI R&D, product design, and design engineering for new technologies, products, and services the network's architecture enables. The title is retroactive: it replaces "Head of Product Design & Innovation", which no longer appears anywhere. English updated in the bio, title history, current scope ("Leading cross-functional product teams" removed), expertise, production-ownership role, and 5 press notes (2021–2022 coverage now says "Head of Product at the time"). de/fr/nl re-transcreated (12 entries each) and checked blind. The homepage intro is pending the author's wording. | 2026-12-04 |
 | B2 | The English "machine interpretability" stays: it means how well machines and AI understand content. In de/fr/nl, *Interpretierbarkeit* / *interprétabilité* / *interpreteerbaarheid* read as explainable AI (XAI), the opposite direction, so the translations now say "machine comprehensibility of content" (`speakingTopics[4]`, `expertiseDomains[7].depth`). Promoted to a false-friend rule. | 2026-12-04 |
 | A3 | **English changed:** the bio first said "leading product for the first … network". The author then clarified that he leads the innovation effort: new technologies, products, and services on the network, enabled specifically by how its systems and platform were architected. Now in `canonicalBio`, `expertiseDomains[2].depth`, and a new `careerTimeline[7].currentScope[3]`. Re-transcreated and checked blind. The first de/nl drafts said "*only* possible through" (*erst*, *pas*), stronger than the English; corrected to "enabled by". | 2026-12-04 |
 | A4 | **English changed:** "an intelligent community infrastructure platform" (corpus and `agent-labels/en.ts`), and "this model *is* common in Europe … gave Underline a first-mover position". de/fr/nl adjusted for the article and tense. | 2026-12-04 |

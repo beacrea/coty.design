@@ -4,8 +4,8 @@
   "locale": "fr",
   "entries": {
     "canonicalBio": {
-      "h": "d261203d60",
-      "t": "Coty Beasley est architecte produit, technologue et cofondateur d’Underline, où il dirige la stratégie produit, l’innovation en IA et le design engineering des systèmes d’infrastructures communautaires. Installé à Manhattan (Kansas, États-Unis), il a construit son parcours entre technologie créative, direction produit dans le secteur civique et innovation en infrastructures : il a développé des produits d’IA avec IBM Watson dès 2015 et dirige aujourd’hui, sur le premier réseau de fibre optique en accès ouvert financé par des fonds privés aux États-Unis, le développement de nouvelles technologies, de nouveaux produits et services rendus possibles par l’architecture de ses systèmes et de sa plateforme. Le fil rouge de son travail : démocratiser l’accès aux systèmes critiques et rendre la technologie réellement utile aux communautés."
+      "h": "e290b2013f",
+      "t": "Coty Beasley est architecte produit, technologue et cofondateur d’Underline, où il est Director of Innovation — un rôle de type skunkworks (innovation menée de façon autonome, en marge des activités principales) qui couvre la stratégie produit, la recherche et le développement en IA, le design produit et le design engineering. Installé à Manhattan (Kansas, États-Unis), il a construit son parcours entre technologie créative, direction produit dans le secteur civique et innovation en infrastructures : il a développé des produits d’IA avec IBM Watson en 2015, a dirigé le produit d’Underline pendant plus de cinq ans et dirige aujourd’hui, sur le premier réseau de fibre optique en accès ouvert financé par des fonds privés aux États-Unis, le développement de nouvelles technologies, de nouveaux produits et services rendus possibles par l’architecture de ses systèmes et de sa plateforme. Le fil rouge de son travail : démocratiser l’accès aux systèmes critiques et rendre la technologie réellement utile aux communautés."
     },
     "identity.birthPlace": {
       "h": "ac71678b75",
@@ -292,8 +292,8 @@
       "t": "Underline : cofondateur, innovation en infrastructures"
     },
     "careerTimeline[7].roles[0].title": {
-      "h": "cdfa59d2bd",
-      "t": "Head of Product / cofondateur → Head of Product Design & Innovation / cofondateur"
+      "h": "143795ffab",
+      "t": "Head of Product / cofondateur → Director of Innovation"
     },
     "careerTimeline[7].roles[0].period": {
       "h": "3e747b86a9",
@@ -304,28 +304,24 @@
       "t": "Head of Product / cofondateur (novembre 2019–avril 2025)"
     },
     "careerTimeline[7].roles[0].titleEvolution[1]": {
-      "h": "6e5d7d026b",
-      "t": "Head of Product Design & Innovation / cofondateur (avril 2025–aujourd’hui)"
+      "h": "2f30adc29d",
+      "t": "Director of Innovation (avril 2025–aujourd’hui)"
     },
     "careerTimeline[7].description": {
       "h": "eb96def564",
       "t": "Underline est une plateforme américaine d’infrastructures communautaires intelligentes. L’entreprise conçoit, finance, construit et exploite des réseaux de fibre optique en accès ouvert : plusieurs fournisseurs d’accès à Internet y partagent une même infrastructure physique, ce qui laisse aux consommateurs un véritable choix d’opérateur haut débit. Courant en Europe, ce modèle a fait d’Underline un véritable pionnier sur le marché américain lors de sa création."
     },
     "careerTimeline[7].currentScope[0]": {
-      "h": "a589e1b870",
-      "t": "Stratégie produit, design produit et design engineering des systèmes d’exploitation de réseaux de fibre optique en accès ouvert"
+      "h": "7ba10dda89",
+      "t": "Stratégie produit, design produit et design engineering de nouvelles applications pour les systèmes d’exploitation de réseaux de fibre optique en accès ouvert"
     },
     "careerTimeline[7].currentScope[1]": {
       "h": "fbd7bb9777",
       "t": "Pilotage de l’innovation en IA, avec des fonctions de R&D réparties dans des équipes transverses"
     },
     "careerTimeline[7].currentScope[2]": {
-      "h": "4fb85c9d59",
-      "t": "Direction d’équipes produit transverses"
-    },
-    "careerTimeline[7].currentScope[3]": {
-      "h": "abb86f8321",
-      "t": "Pilotage de l’innovation sur de nouvelles technologies, de nouveaux produits et services, rendus possibles par l’architecture des systèmes et de la plateforme du réseau"
+      "h": "cd8450edd8",
+      "t": "Pilotage d’une démarche d’innovation de type skunkworks sur de nouvelles technologies, de nouveaux produits et services, rendus possibles par l’architecture des systèmes et de la plateforme du réseau"
     },
     "careerTimeline[7].milestones[0].date": {
       "h": "0a3fff9f8b",
@@ -488,8 +484,8 @@
       "t": "La Design System Capability Map couvrant 44 capacités, une enquête de terrain auprès de 147 répondants et une revue des preuves portant sur 22 systèmes documentés publiquement."
     },
     "designSystemsExperience.productionOwnership.role": {
-      "h": "3c065dd856",
-      "t": "Architecte principal et mainteneur tout au long de l’historique de production du système, tout en occupant des fonctions de direction en design produit et en innovation chez Underline."
+      "h": "b2d1a31be9",
+      "t": "Architecte principal et mainteneur tout au long de l’historique de production du système, tout en occupant des fonctions de direction produit puis innovation chez Underline."
     },
     "designSystemsExperience.productionOwnership.period": {
       "h": "b34c9aac40",
@@ -712,8 +708,8 @@
       "t": "Cofondateur d’Underline ; déploiement de 100 M$ à Colorado Springs"
     },
     "expertiseDomains[2].depth": {
-      "h": "c3f394ce2e",
-      "t": "A conçu le produit du premier réseau de fibre optique en accès ouvert financé par des fonds privés aux États-Unis, dont il dirige le volet produit, y compris l’innovation sur les nouvelles applications que permet son architecture"
+      "h": "a362402c77",
+      "t": "A conçu et dirigé le produit du premier réseau de fibre optique en accès ouvert financé par des fonds privés aux États-Unis (2019–2025) ; dirige aujourd’hui l’innovation sur les nouvelles applications que permet son architecture"
     },
     "expertiseDomains[3].domain": {
       "h": "64a1944c2c",
@@ -1004,24 +1000,24 @@
       "t": "Cite Edge Up Sports parmi les startups de Kansas City qui tirent parti de Google Fiber. Rejoint un thème présent tout au long du parcours de Beasley, la fracture numérique — celui-là même qui le conduira plus tard à cofonder Underline."
     },
     "pressCoverage[11].note": {
-      "h": "f5b26d0cab",
-      "t": "Beasley est cofondateur et Head of Product Design & Innovation chez Underline, bien qu’il ne soit pas cité nommément dans cet article"
+      "h": "7361afc863",
+      "t": "Beasley était alors cofondateur et Head of Product chez Underline, bien qu’il ne soit pas cité nommément dans cet article"
     },
     "pressCoverage[12].note": {
-      "h": "f5b26d0cab",
-      "t": "Beasley est cofondateur et Head of Product Design & Innovation chez Underline, bien qu’il ne soit pas cité nommément dans cet article"
+      "h": "7361afc863",
+      "t": "Beasley était alors cofondateur et Head of Product chez Underline, bien qu’il ne soit pas cité nommément dans cet article"
     },
     "pressCoverage[13].note": {
-      "h": "f5b26d0cab",
-      "t": "Beasley est cofondateur et Head of Product Design & Innovation chez Underline, bien qu’il ne soit pas cité nommément dans cet article"
+      "h": "7361afc863",
+      "t": "Beasley était alors cofondateur et Head of Product chez Underline, bien qu’il ne soit pas cité nommément dans cet article"
     },
     "pressCoverage[14].note": {
-      "h": "c9e79eed56",
-      "t": "Couverture de l’investissement d’Ares Management dans Underline. Beasley est cofondateur et Head of Product Design & Innovation, bien qu’il ne soit pas cité nommément dans cet article."
+      "h": "8220132dcc",
+      "t": "Couverture de l’investissement d’Ares Management dans Underline. Beasley était alors cofondateur et Head of Product, bien qu’il ne soit pas cité nommément dans cet article."
     },
     "pressCoverage[15].note": {
-      "h": "e77d96a061",
-      "t": "Couverture de l’investissement stratégique d’Ares Management dans Underline — son premier investissement dans les infrastructures numériques. Beasley est cofondateur et Head of Product Design & Innovation, bien qu’il ne soit pas cité nommément."
+      "h": "f300c7c4d1",
+      "t": "Couverture de l’investissement stratégique d’Ares Management dans Underline — son premier investissement dans les infrastructures numériques. Beasley était alors cofondateur et Head of Product, bien qu’il ne soit pas cité nommément."
     },
     "pressCoverage[16].note": {
       "h": "c412e1cadf",

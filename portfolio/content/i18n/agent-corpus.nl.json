@@ -4,8 +4,8 @@
   "locale": "nl",
   "entries": {
     "canonicalBio": {
-      "h": "d261203d60",
-      "t": "Coty Beasley is productarchitect, technoloog en medeoprichter van Underline. Daar is hij verantwoordelijk voor productstrategie, AI-innovatie en design engineering voor systemen van gemeenschapsinfrastructuur. Hij woont in Manhattan (Kansas, VS). Zijn loopbaan loopt van creatieve technologie via productleiderschap in civic tech naar innovatie in infrastructuur: in 2015 bouwde hij AI-producten met IBM Watson, nu leidt hij op het eerste privaat gefinancierde open-access glasvezelnetwerk in de Verenigde Staten de ontwikkeling van nieuwe technologieën, producten en diensten die de architectuur van de netwerksystemen en het platform mogelijk maakt. De rode draad: toegang tot essentiële systemen voor meer mensen mogelijk maken en technologie bouwen die gemeenschappen echt verder helpt."
+      "h": "e290b2013f",
+      "t": "Coty Beasley is productarchitect, technoloog en medeoprichter van Underline. Daar is hij Director of Innovation, een skunkworks-rol (autonoom innovatiewerk, los van de kernactiviteiten) die productstrategie, AI-onderzoek en -ontwikkeling, productdesign en design engineering omvat. Hij woont in Manhattan (Kansas, VS). Zijn loopbaan loopt van creatieve technologie via productleiderschap in civic tech naar innovatie in infrastructuur: in 2015 bouwde hij AI-producten met IBM Watson, later leidde hij ruim vijf jaar het product bij Underline en nu leidt hij op het eerste privaat gefinancierde open-access glasvezelnetwerk in de Verenigde Staten de ontwikkeling van nieuwe technologieën, producten en diensten die de architectuur van de netwerksystemen en het platform mogelijk maakt. De rode draad: toegang tot essentiële systemen voor meer mensen mogelijk maken en technologie bouwen die gemeenschappen echt verder helpt."
     },
     "identity.birthPlace": {
       "h": "ac71678b75",
@@ -292,8 +292,8 @@
       "t": "Underline: medeoprichter en innovator in infrastructuur"
     },
     "careerTimeline[7].roles[0].title": {
-      "h": "cdfa59d2bd",
-      "t": "Head of Product / medeoprichter → Head of Product Design & Innovation / medeoprichter"
+      "h": "143795ffab",
+      "t": "Head of Product / medeoprichter → Director of Innovation"
     },
     "careerTimeline[7].roles[0].period": {
       "h": "3e747b86a9",
@@ -304,28 +304,24 @@
       "t": "Head of Product / medeoprichter (november 2019–april 2025)"
     },
     "careerTimeline[7].roles[0].titleEvolution[1]": {
-      "h": "6e5d7d026b",
-      "t": "Head of Product Design & Innovation / medeoprichter (april 2025–heden)"
+      "h": "2f30adc29d",
+      "t": "Director of Innovation (april 2025–heden)"
     },
     "careerTimeline[7].description": {
       "h": "eb96def564",
       "t": "Underline is een intelligent platform voor gemeenschapsinfrastructuur in de VS. Het bedrijf ontwerpt, financiert, bouwt en exploiteert open-access glasvezelnetwerken waarop meerdere internetproviders één fysieke infrastructuur delen, zodat consumenten echt kunnen kiezen uit breedbandaanbieders. In Europa is dit model gangbaar; op de Amerikaanse markt was Underline bij de oprichting werkelijk een first mover."
     },
     "careerTimeline[7].currentScope[0]": {
-      "h": "a589e1b870",
-      "t": "Productstrategie, productdesign en design engineering voor besturingssystemen van open-access glasvezelnetwerken"
+      "h": "7ba10dda89",
+      "t": "Productstrategie, productdesign en design engineering voor nieuwe toepassingen op besturingssystemen van open-access glasvezelnetwerken"
     },
     "careerTimeline[7].currentScope[1]": {
       "h": "fbd7bb9777",
       "t": "Leiding over AI-innovatie, met R&D-taken in cross-functionele teams"
     },
     "careerTimeline[7].currentScope[2]": {
-      "h": "4fb85c9d59",
-      "t": "Leiding over cross-functionele productteams"
-    },
-    "careerTimeline[7].currentScope[3]": {
-      "h": "abb86f8321",
-      "t": "Leiding over innovatie in nieuwe technologieën, producten en diensten die de architectuur van de netwerksystemen en het platform mogelijk maakt"
+      "h": "cd8450edd8",
+      "t": "Leiding over een skunkworks-innovatietraject voor nieuwe technologieën, producten en diensten die de architectuur van de netwerksystemen en het platform mogelijk maakt"
     },
     "careerTimeline[7].milestones[0].date": {
       "h": "0a3fff9f8b",
@@ -488,8 +484,8 @@
       "t": "De Design System Capability Map met 44 capaciteiten, een veldenquête onder 147 respondenten en een bewijsreview van 22 openbaar gedocumenteerde systemen."
     },
     "designSystemsExperience.productionOwnership.role": {
-      "h": "3c065dd856",
-      "t": "Hoofdarchitect en beheerder gedurende de hele productiegeschiedenis van het systeem, naast zijn leidinggevende rol in productdesign en innovatie bij Underline."
+      "h": "b2d1a31be9",
+      "t": "Hoofdarchitect en beheerder gedurende de hele productiegeschiedenis van het systeem, naast zijn leidinggevende rollen in product en innovatie bij Underline."
     },
     "designSystemsExperience.productionOwnership.period": {
       "h": "b34c9aac40",
@@ -712,8 +708,8 @@
       "t": "Medeoprichter van Underline, uitrol van $100 mln in Colorado Springs"
     },
     "expertiseDomains[2].depth": {
-      "h": "c3f394ce2e",
-      "t": "Ontwierp en leidt het product voor het eerste privaat gefinancierde open-access glasvezelnetwerk in de VS, inclusief innovatie in nieuwe toepassingen die de netwerkarchitectuur mogelijk maakt"
+      "h": "a362402c77",
+      "t": "Ontwierp en leidde het product voor het eerste privaat gefinancierde open-access glasvezelnetwerk in de VS (2019–2025); leidt nu de innovatie in nieuwe toepassingen die de netwerkarchitectuur mogelijk maakt"
     },
     "expertiseDomains[3].domain": {
       "h": "64a1944c2c",
@@ -1004,24 +1000,24 @@
       "t": "Noemt Edge Up Sports als deel van de startupscene in Kansas City die gebruikmaakte van Google Fiber. Sluit aan op Beasleys blijvende aandacht voor de digitale kloof – een thema dat hem later ertoe bracht Underline mede op te richten."
     },
     "pressCoverage[11].note": {
-      "h": "f5b26d0cab",
-      "t": "Beasley is medeoprichter en Head of Product Design & Innovation bij Underline, maar wordt in dit artikel niet bij naam geciteerd"
+      "h": "7361afc863",
+      "t": "Beasley was toen medeoprichter en Head of Product bij Underline, maar wordt in dit artikel niet bij naam geciteerd"
     },
     "pressCoverage[12].note": {
-      "h": "f5b26d0cab",
-      "t": "Beasley is medeoprichter en Head of Product Design & Innovation bij Underline, maar wordt in dit artikel niet bij naam geciteerd"
+      "h": "7361afc863",
+      "t": "Beasley was toen medeoprichter en Head of Product bij Underline, maar wordt in dit artikel niet bij naam geciteerd"
     },
     "pressCoverage[13].note": {
-      "h": "f5b26d0cab",
-      "t": "Beasley is medeoprichter en Head of Product Design & Innovation bij Underline, maar wordt in dit artikel niet bij naam geciteerd"
+      "h": "7361afc863",
+      "t": "Beasley was toen medeoprichter en Head of Product bij Underline, maar wordt in dit artikel niet bij naam geciteerd"
     },
     "pressCoverage[14].note": {
-      "h": "c9e79eed56",
-      "t": "Bericht over de investering van Ares Management in Underline. Beasley is medeoprichter en Head of Product Design & Innovation, maar wordt in dit artikel niet bij naam geciteerd."
+      "h": "8220132dcc",
+      "t": "Bericht over de investering van Ares Management in Underline. Beasley was toen medeoprichter en Head of Product, maar wordt in dit artikel niet bij naam geciteerd."
     },
     "pressCoverage[15].note": {
-      "h": "e77d96a061",
-      "t": "Bericht over de strategische investering van Ares Management in Underline – de eerste investering van Ares in digitale infrastructuur. Beasley is medeoprichter en Head of Product Design & Innovation, maar wordt niet bij naam geciteerd."
+      "h": "f300c7c4d1",
+      "t": "Bericht over de strategische investering van Ares Management in Underline – de eerste investering van Ares in digitale infrastructuur. Beasley was toen medeoprichter en Head of Product, maar wordt niet bij naam geciteerd."
     },
     "pressCoverage[16].note": {
       "h": "c412e1cadf",
