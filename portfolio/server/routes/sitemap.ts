@@ -12,6 +12,13 @@ interface Entry { path: string; changefreq: string; priority: number; alternates
  * included). Text resources like llms.txt are listed as-is.
  */
 export function serveSitemap(_req: Request, res: Response) {
+  res.setHeader('Content-Type', 'application/xml; charset=utf-8');
+  res.setHeader('Cache-Control', 'public, max-age=3600');
+  res.send(buildSitemapXml());
+}
+
+/** Pure builder, shared by the Express route and the static prerender. */
+export function buildSitemapXml(): string {
   const corpus = loadCorpus();
   const baseUrl = corpus.canonicalUrl || 'https://coty.design';
   const lastmod = corpus.lastUpdated || new Date().toISOString().split('T')[0];
@@ -45,14 +52,10 @@ ${cluster(e.path)}
   </url>`),
   ];
 
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>
+  return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls.join('\n')}
 </urlset>`;
-
-  res.setHeader('Content-Type', 'application/xml; charset=utf-8');
-  res.setHeader('Cache-Control', 'public, max-age=3600');
-  res.send(xml);
 }
 
 function escapeXml(str: string): string {

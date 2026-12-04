@@ -1,0 +1,55 @@
+---
+title: "Internationalization: German and French transcreation"
+version: "1.0.0"
+status: "Accepted"
+date: "2026-12-04"
+authors:
+  - "Coty Beasley"
+supersedes: null
+---
+
+# ADR-005: Internationalization (DE/FR transcreation)
+
+## Context
+
+The portfolio targets Swiss, German, Austrian, and broader Central European audiences in addition to English readers. Agent-facing content (llms.txt, llms-full.txt, dossier) must be localized too, not just the UI. The site is planned to move off Replit, so nothing may depend on Replit-specific runtime, configuration, or agent context.
+
+## Decisions
+
+1. **Path-prefixed locales.** English at `/`, German at `/de`, French at `/fr`.
+   Every variant has its own crawlable, cacheable URL, which hreflang requires.
+   Cookie-only or header-only negotiation would hide variants from search engines.
+2. **Transcreation, not translation.**
+   DE/FR copy is rewritten for European readers (sober register, US concepts glossed); see `portfolio/content/i18n/TRANSCREATION.md`.
+3. **Three content stores, one source of truth.**
+   - UI copy lives in a typed catalog (`src/lib/i18n/messages.ts`): `Messages = typeof en`, so a missing key is a build error.
+   - Long-form JSON (corpus, doctrine) stays English-canonical. DE/FR are sparse overlays keyed by stable JSON paths and pinned to a hash of the English text.
+     When the English changes, the overlay entry is ignored (English fallback) rather than serving a translation of text that no longer exists.
+     `i18n:check` and `validate-corpus` fail on drift.
+   - Doctrine enum fields (`status`, `tier`, `role`) are never translated in data; the UI translates their labels.
+4. **The language cue is advisory, and explicit choice wins.**
+   An unprefixed English page redirects to DE/FR when the visitor's language preference asks for it, through the single rule `preferenceRedirect` (`src/lib/i18n/locales.ts`).
+   It runs both server-side (Express, `Accept-Language`, 302 with `Vary`) and client-side (`navigator.languages`) so it works on any host.
+   The footer-switcher cookie outranks the header, and prefixed URLs are never redirected.
+   Bots are never redirected; AI agents get dossier content negotiation instead.
+5. **Host-agnostic output.** `npm run build` = `vite build` + `scripts/prerender.ts`, which writes every localized page (with meta, hreflang, JSON-LD, and pre-hydration content), every llms*.txt, the localized doctrine JSON, the sitemap, and `404.html` into `dist/`, using the same functions as the Express routes.
+   `dist/` deploys as-is to any static host. Express becomes optional; it only adds request-time extras (server redirect, UA-based agent dossier, response headers).
+6. **Enforcement is in the repository, not the platform.**
+   - `AGENTS.md` is the canonical agent instruction file (read by most coding agents; `CLAUDE.md` imports it).
+   - `.github/workflows/portfolio-ci.yml` gates every change on sync, build, and tests.
+   - `replit.md` only points to these and can be deleted at migration.
+
+## Consequences
+
+- Every English content change costs a DE/FR transcreation pass. That's intended: CI blocks drift, and English fallback limits the damage if a change slips through.
+- Static hosts serve `/de/` (trailing slash) from `de/index.html`. Canonical URLs are slash-less, so configure the host to serve `/de` without redirecting (e.g. pretty URLs / trailing-slash "never"), or accept the 308. The canonical and hreflang tags already point at the slash-less URL.
+- Without Express, AI crawlers hitting `/` get the SPA HTML rather than the dossier. They still find llms.txt via `<link rel="describedby">`, the sitemap, and hreflang.
+  Reintroduce UA-based serving with an edge function if needed.
+
+## Migration checklist (off Replit)
+
+- [ ] Deploy `portfolio/dist` (static) or run `npm start` (Express) on the new host.
+- [ ] Configure trailing-slash behavior for `/de`, `/fr` (see Consequences).
+- [ ] Optional: host headers for `*.txt` (`Content-Type: text/markdown; charset=utf-8`) and `Vary: Accept-Language, Cookie` on HTML.
+- [ ] Optional: an edge function that applies `preferenceRedirect` and UA-based dossier serving.
+- [ ] Delete `replit.md` files once nothing reads them; `AGENTS.md` already carries everything.

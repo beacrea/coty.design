@@ -1,6 +1,7 @@
 # Agent instructions: coty.design
 
-Read before changing copy or content. Project context lives in `replit.md` (root and per-app) and `.agents/memory/`.
+This is the canonical instruction file for any coding agent or contributor; `CLAUDE.md` imports it. It is platform-neutral: the site is moving off Replit, and nothing here depends on Replit.
+Legacy context remains in `replit.md` (root and per-app) until the migration completes. Durable notes live in `.agents/memory/`. Architecture decisions are in `docs/adrs/`; for i18n, see `ADR-005-Internationalization.md`.
 
 ## Multilingual site: transcreation is part of every content change
 
@@ -22,11 +23,19 @@ Done means all of these pass in `portfolio/`:
 ```bash
 npm run i18n:check        # 0 missing, 0 stale
 npm run validate-corpus   # includes per-locale sync checks
-npm run build
-npm run test:doctrine-seo
+npm run build             # vite build + static prerender of every locale
+npm test                  # SEO, hreflang, locale negotiation
 ```
 
+CI (`.github/workflows/portfolio-ci.yml`) runs the same gate on every push and PR that touches `portfolio/`.
+
 A stale overlay entry is not shown. The page falls back to English, so a skipped transcreation shows up as English text on `/de` or `/fr`, never as wrong text.
+
+## Hosting: keep it host-agnostic
+
+- `npm run build` writes a complete static site to `portfolio/dist/`: all locales and pages with meta, hreflang, and JSON-LD, plus llms*.txt, the localized doctrine JSON, the sitemap, and `404.html`. It deploys to any static host. Express (`npm start`) is optional and only adds request-time extras.
+- New routes or content must work in both modes. Add the page to `scripts/prerender.ts` (it reuses the Express render functions), and keep pure logic in `src/lib/i18n/` so the client, server, and build share it.
+- Do not add platform-specific configuration (Replit, Vercel, Netlify, etc.) as the only way something works.
 
 ## Other conventions
 

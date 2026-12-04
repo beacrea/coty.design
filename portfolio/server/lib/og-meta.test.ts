@@ -4,7 +4,7 @@ import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import {
-  HOME_META,
+  NOT_FOUND_META,
   injectDoctrinePage,
   injectMetaTags,
   resolvePageMeta,
@@ -22,7 +22,7 @@ function renderProductionResponse(urlPath: string) {
     return {
       status: 404,
       headers: { 'x-robots-tag': 'noindex, nofollow' },
-      body: injectMetaTags(productionHtml, HOME_META),
+      body: injectMetaTags(productionHtml, NOT_FOUND_META),
     };
   }
   return {
@@ -89,4 +89,15 @@ test('localized claim renders translated static content with localized URLs', ()
 test('unsupported locale prefix is a 404, English paths stay unprefixed', () => {
   assert.equal(renderProductionResponse('/es').status, 404);
   assert.equal(resolvePageMeta('/doctrine')?.url, 'https://coty.design/doctrine');
+});
+
+test('injection is idempotent (prerendered index.html doubles as the Express template)', () => {
+  const once = injectDoctrinePage(injectMetaTags(productionHtml, resolvePageMeta('/fr')!), '/fr');
+  const twice = injectDoctrinePage(injectMetaTags(once, resolvePageMeta('/fr')!), '/fr');
+  assert.equal(twice, once);
+  assert.equal((once.match(/hreflang="de"/g) ?? []).length, 1);
+});
+
+test('404 responses advertise no hreflang alternates', () => {
+  assert.doesNotMatch(renderProductionResponse('/nope').body, /hreflang=/);
 });

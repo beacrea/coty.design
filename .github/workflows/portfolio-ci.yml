@@ -1,0 +1,49 @@
+name: Portfolio CI
+
+# Host-agnostic quality gate: enforces the DE/FR transcreation sync rule
+# (AGENTS.md) independently of any IDE, agent platform, or deploy target.
+on:
+  push:
+    branches: [main]
+    paths: ['portfolio/**', '.github/workflows/portfolio-ci.yml']
+  pull_request:
+    paths: ['portfolio/**', '.github/workflows/portfolio-ci.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: portfolio
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+          cache-dependency-path: portfolio/package-lock.json
+
+      - run: npm ci
+
+      - name: Translations in sync (0 missing, 0 stale)
+        run: npm run i18n:check
+
+      - name: Corpus validation (includes per-locale sync)
+        run: npm run validate-corpus
+
+      - name: Build + static prerender (all locales)
+        run: npm run build
+
+      - name: Tests (SEO, hreflang, locale negotiation)
+        run: npm test
+
+      - name: Upload static site
+        uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-dist
+          path: portfolio/dist
+          retention-days: 7

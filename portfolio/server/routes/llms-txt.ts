@@ -28,7 +28,7 @@ ${LOCALES.filter((l) => l !== locale).map((l) => `- [${LOCALE_META[l].nativeName
 `;
 }
 
-function generateLlmsTxt(corpus: any, locale: Locale): string {
+export function generateLlmsTxt(corpus: any, locale: Locale): string {
   const L = getAgentLabels(locale);
   const base = corpus.canonicalUrl;
   return `# ${corpus.identity.name}
@@ -112,7 +112,7 @@ ${artifact.summary}${links ? `\n\n${links}` : ''}`;
 ${experience.scopeBoundaries.map((boundary: string) => `- ${boundary}`).join('\n')}`;
 }
 
-function generateLlmsFullTxt(corpus: any, locale: Locale): string {
+export function generateLlmsFullTxt(corpus: any, locale: Locale): string {
   const L = getAgentLabels(locale);
   let content = `# ${corpus.identity.name} — ${L.fullTitleSuffix}
 

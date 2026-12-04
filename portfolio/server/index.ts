@@ -14,7 +14,7 @@ import { serveSitemap } from './routes/sitemap.js';
 import { syncDoctrine } from './routes/sync-doctrine.js';
 import { logAgentVisit, initAnalyticsDb } from './middleware/analytics.js';
 import { registerRoute, mountRegisteredRoutes } from './lib/routes.js';
-import { resolvePageMeta, injectMetaTags, injectDoctrinePage, getIndexHtml, HOME_META, loadDoctrine } from './lib/og-meta.js';
+import { resolvePageMeta, injectMetaTags, injectDoctrinePage, getIndexHtml, HOME_META, NOT_FOUND_META, loadDoctrine } from './lib/og-meta.js';
 import { TRANSLATED_LOCALES, LOCALE_META, localizedAsset, parseLocalePath, negotiateLocale } from '../src/lib/i18n/locales.js';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -113,7 +113,11 @@ if (process.env.NODE_ENV === 'production') {
     immutable: true,
   }));
 
+  // index/redirect off: page routes (incl. prerendered dist/de/index.html etc.)
+  // are rendered dynamically below; this only serves real files.
   app.use(express.static(distPath, {
+    index: false,
+    redirect: false,
     maxAge: '1h',
     setHeaders: (res, filePath) => {
       if (filePath.endsWith('.html')) {
@@ -130,7 +134,7 @@ if (process.env.NODE_ENV === 'production') {
     const html = getIndexHtml(distPath);
     if (!meta) {
       res.status(404).setHeader('X-Robots-Tag', 'noindex, nofollow');
-      const injected = injectMetaTags(html, HOME_META);
+      const injected = injectMetaTags(html, NOT_FOUND_META);
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
       return res.send(injected);
     }
@@ -177,7 +181,7 @@ if (process.env.NODE_ENV === 'production') {
         res.setHeader('Content-Type', 'text/html; charset=utf-8');
         if (!meta) {
           res.status(404).setHeader('X-Robots-Tag', 'noindex, nofollow');
-          return res.send(injectMetaTags(html, HOME_META));
+          return res.send(injectMetaTags(html, NOT_FOUND_META));
         }
         res.send(injectDoctrinePage(injectMetaTags(html, meta), req.path));
       })

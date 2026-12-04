@@ -64,6 +64,9 @@ function homeMeta(locale: Locale): PageMeta {
 
 export const HOME_META: PageMeta = homeMeta(DEFAULT_LOCALE);
 
+/** For 404s: home copy, but no basePath, so no hreflang cluster is advertised. */
+export const NOT_FOUND_META: PageMeta = { ...HOME_META, basePath: undefined };
+
 let doctrineCache: RawDoctrine | null = null;
 
 export function invalidateDoctrineCache(): void {
@@ -208,6 +211,12 @@ export function injectMetaTags(html: string, meta: PageMeta): string {
     /(<link\s+rel="describedby"\s+type="text\/markdown"\s+href=")[^"]*(")/,
     `$1${localizedAsset('llms.txt', locale)}$2`,
   );
+
+  // Idempotent: the prerendered English index.html doubles as the Express
+  // template, so strip any cluster from a previous pass before re-inserting.
+  result = result
+    .replace(/\n\s*<link rel="alternate" hreflang="[^"]*" href="[^"]*" \/>/g, '')
+    .replace(/\n\s*<meta property="og:locale(?::alternate)?" content="[^"]*" \/>/g, '');
 
   // hreflang cluster + og:locale. Only for resolvable pages: a 404 must not advertise alternates.
   if (meta.basePath) {
