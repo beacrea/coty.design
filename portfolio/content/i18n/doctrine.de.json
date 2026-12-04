@@ -301,7 +301,7 @@
     },
     "claims[#claim-2].evidence[5].summary": {
       "h": "624ee47f25",
-      "t": "Eintrag im Thoughtworks Technology Radar, der SDD als aufkommende Technik führt. Nicht zu verwechseln mit dem Blogbeitrag – der Radar ist ein breiteres Signal für die Verbreitung. Teams pflegen Spezifikationen, Grundsatzdokumente („Constitutions“) und Schemas als primäre Artefakte."
+      "t": "Eintrag im Thoughtworks Technology Radar, der SDD als aufkommende Technik führt. Nicht zu verwechseln mit dem Blogbeitrag – der Radar ist ein breiteres Signal für die Verbreitung. Teams pflegen Spezifikationen, Verfassungen ([constitutions]{lang=en}; verbindliche Grundsatzdokumente) und Schemas als primäre Artefakte."
     },
     "claims[#claim-2].evidence[6].summary": {
       "h": "9a7b587a1a",
@@ -577,7 +577,7 @@
     },
     "claims[#claim-4].evidence[8].summary": {
       "h": "624ee47f25",
-      "t": "Eintrag im Thoughtworks Technology Radar, der SDD als aufkommende Technik führt. Nicht zu verwechseln mit dem Blogbeitrag – der Radar ist ein breiteres Signal für die Verbreitung. Teams pflegen Spezifikationen, Grundsatzdokumente („Constitutions“) und Schemas als primäre Artefakte."
+      "t": "Eintrag im Thoughtworks Technology Radar, der SDD als aufkommende Technik führt. Nicht zu verwechseln mit dem Blogbeitrag – der Radar ist ein breiteres Signal für die Verbreitung. Teams pflegen Spezifikationen, Verfassungen ([constitutions]{lang=en}; verbindliche Grundsatzdokumente) und Schemas als primäre Artefakte."
     },
     "claims[#claim-4].evidence[9].summary": {
       "h": "86d8e53038",

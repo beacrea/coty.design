@@ -301,7 +301,7 @@
     },
     "claims[#claim-2].evidence[5].summary": {
       "h": "624ee47f25",
-      "t": "Vermelding van SDD als opkomende techniek in de Thoughtworks Technology Radar. Iets anders dan de blogpost: de Radar geeft een breder signaal van adoptie. Teams beheren specificaties, constituties en schema’s als primaire artefacten."
+      "t": "Vermelding van SDD als opkomende techniek in de Thoughtworks Technology Radar. Iets anders dan de blogpost: de Radar geeft een breder signaal van adoptie. Teams beheren specificaties, constituties ([constitutions]{lang=en}) en schema’s als primaire artefacten."
     },
     "claims[#claim-2].evidence[6].summary": {
       "h": "9a7b587a1a",
@@ -577,7 +577,7 @@
     },
     "claims[#claim-4].evidence[8].summary": {
       "h": "624ee47f25",
-      "t": "Vermelding van SDD als opkomende techniek in de Thoughtworks Technology Radar. Iets anders dan de blogpost: de Radar geeft een breder signaal van adoptie. Teams beheren specificaties, constituties en schema’s als primaire artefacten."
+      "t": "Vermelding van SDD als opkomende techniek in de Thoughtworks Technology Radar. Iets anders dan de blogpost: de Radar geeft een breder signaal van adoptie. Teams beheren specificaties, constituties ([constitutions]{lang=en}) en schema’s als primaire artefacten."
     },
     "claims[#claim-4].evidence[9].summary": {
       "h": "86d8e53038",

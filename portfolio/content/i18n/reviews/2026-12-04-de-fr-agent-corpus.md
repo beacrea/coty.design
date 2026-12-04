@@ -49,3 +49,16 @@ Clean in French: civic, the scope of "founder", underwriting (*prise ferme*), en
 - fr: fit to ship; one deferred item (B2).
 
 Shared risk in all three languages: the English source (`OPEN-QUESTIONS.md`, section A).
+
+## Addendum: reconciliation with author answers (same day)
+
+The author answered A1, A2, B1, B3, C1, C2, and C3 (see `OPEN-QUESTIONS.md` › Resolved). One English change (`careerTimeline[6].outcome`) and 25 translation changes followed. The changed entries were back-translated blind (28 entries across de/fr/nl). Findings acted on:
+- nl *grondwetten* read as national constitutions → *constituties*, as Dutch tech press uses it.
+- An unglossed *algorithmische Barrierefreiheit* / *accessibilité algorithmique* / *algoritmische toegankelijkheid* read as "accessibility of algorithms" → "checked by algorithms".
+- "This milestone" in the outcome pointed outside the entry → it now names the Cambridge issue.
+- nl *publieke financiering* (government funding) was removed from the outcome.
+
+Two glossary terms were promoted to the mechanical tier: *constitution* and *computed accessibility*. The constitution rule immediately caught 3 doctrine and corpus entries that rendered it differently (de „Constitutions“, nl *constituties*/*governancegrondwet*), which are now aligned.
+Gate: 992/992.
+
+Not acted on (pre-existing, minor, outside the changed scope): "agents" read as police officers or civil servants without context (nl/fr); de *Beitragsverträge*; unexplained "SDD" and "DTCG" in single entries; fr *domaines inédits*. Candidates for the next quarterly sample.

@@ -53,7 +53,7 @@
     },
     "identity.simultaneousModes[4]": {
       "h": "fa30f41b76",
-      "t": "Précurseur des technologies émergentes dans son domaine"
+      "t": "Introduit tôt les technologies émergentes dans son domaine"
     },
     "identity.simultaneousModes[5]": {
       "h": "07a7ceb0cf",
@@ -280,8 +280,8 @@
       "t": "En février 2017, Neighborly a assuré la prise ferme d’une obligation municipale de 2 millions de dollars pour la ville de Cambridge (Massachusetts), siège de Harvard et du MIT, puis l’a vendue directement aux habitants par tranches de 1 000 dollars — une première."
     },
     "careerTimeline[6].outcome": {
-      "h": "9edf478d2c",
-      "t": "Avoir dirigé le produit lors de cette étape historique de la finance civique — la première émission obligataire municipale vendue directement aux particuliers — et avoir été promu rapidement dans une fintech financée par le capital-risque, à l’échelle de la Silicon Valley : autant de références importantes en matière de leadership produit."
+      "h": "786d7716d0",
+      "t": "Beasley a rejoint Neighborly en mars 2017, peu après l’émission obligataire de Cambridge. Sa progression rapide au sein d’une fintech financée par le capital-risque, à l’échelle de la Silicon Valley, témoigne d’une solide expérience de direction produit."
     },
     "careerTimeline[7].period": {
       "h": "cd91f02724",
@@ -361,7 +361,7 @@
     },
     "designSystemsExperience.positioning": {
       "h": "a09585ac0a",
-      "t": "Pour Beasley, un design system n’est pas une bibliothèque de composants mais une infrastructure produit : vocabulaire sémantique, architecture des tokens, calcul de l’accessibilité, contrats de composants, gouvernance, documentation, distribution et adoption y forment un seul système versionné."
+      "t": "Pour Beasley, un design system n’est pas une bibliothèque de composants mais une infrastructure produit : vocabulaire sémantique, architecture des tokens, évaluation algorithmique de l’accessibilité (contraste mesuré dans les espaces colorimétriques), contrats de composants, gouvernance, documentation, distribution et adoption y forment un seul système versionné."
     },
     "designSystemsExperience.operatingPhilosophy[0]": {
       "h": "344460641a",
@@ -401,7 +401,7 @@
     },
     "designSystemsExperience.capabilities[1].name": {
       "h": "96c35b1e75",
-      "t": "Accessibilité calculée et systèmes de couleurs"
+      "t": "Accessibilité vérifiée par algorithme et systèmes de couleurs"
     },
     "designSystemsExperience.capabilities[1].summary": {
       "h": "04c53f0363",
@@ -417,7 +417,7 @@
     },
     "designSystemsExperience.capabilities[2].summary": {
       "h": "63ad11b7a8",
-      "t": "Construit des constitutions écrites, des règles lisibles par machine, des registres de décisions d’architecture, des contrats de contribution, des workflows de release protégés, des guides de migration et une validation qui transforme toute dérive non documentée en échec de build."
+      "t": "Construit des constitutions écrites (chartes de principes au sens de la [Constitutional AI]{lang=en}), des règles lisibles par machine, des registres de décisions d’architecture, des contrats de contribution, des workflows de release protégés, des guides de migration et une validation qui transforme toute dérive non documentée en échec de build."
     },
     "designSystemsExperience.capabilities[2].evidence": {
       "h": "a5040812bc",
@@ -685,7 +685,7 @@
     },
     "expertiseDomains[0].depth": {
       "h": "018474412c",
-      "t": "20 ans de direction produit et design dans la fintech, la civic tech, les logiciels d’entreprise et les infrastructures"
+      "t": "Deux décennies de direction produit et design dans la fintech, la civic tech, les logiciels d’entreprise et les infrastructures"
     },
     "expertiseDomains[1].domain": {
       "h": "87d39e48b4",
@@ -733,7 +733,7 @@
     },
     "expertiseDomains[4].depth": {
       "h": "a628537892",
-      "t": "Infrastructure de design system de bout en bout couvrant l’architecture de tokens alignée sur le DTCG, les systèmes sémantiques, l’accessibilité calculée, la gouvernance, le release engineering, la cohérence de Figma au code, la distribution multiformat et des opérations lisibles par les agents"
+      "t": "Infrastructure de design system de bout en bout couvrant l’architecture de tokens alignée sur le DTCG, les systèmes sémantiques, l’accessibilité vérifiée par algorithme, la gouvernance, le release engineering, la cohérence de Figma au code, la distribution multiformat et des opérations lisibles par les agents"
     },
     "expertiseDomains[5].domain": {
       "h": "0323fd10f4",
@@ -817,7 +817,7 @@
     },
     "differentiators.rareCombination[4]": {
       "h": "e368eb2234",
-      "t": "Esprit pionnier (technologies émergentes, domaines inédits, nouveaux modèles)"
+      "t": "Goût pour les terrains inexplorés (technologies émergentes, domaines inédits, nouveaux modèles)"
     },
     "differentiators.bridgesVerticals[0]": {
       "h": "b3d8bd18f4",
@@ -829,7 +829,7 @@
     },
     "differentiators.bridgesVerticals[2]": {
       "h": "188c7e69ba",
-      "t": "Travail pionnier à l’intersection de domaines émergents : IA + design systems, maison connectée + dispositifs médicaux, télécoms + civic tech"
+      "t": "Travaille à l’intersection de domaines émergents : IA + design systems, maison connectée + dispositifs médicaux, télécoms + civic tech"
     },
     "professionalAffiliations[0].role": {
       "h": "6853c98a6f",
@@ -945,7 +945,7 @@
     },
     "speakingTopics[4]": {
       "h": "050c8b0813",
-      "t": "Context engineering et interprétabilité par les machines"
+      "t": "Context engineering (conception du contexte fourni aux modèles d’IA) et interprétabilité par les machines"
     },
     "speakingTopics[5]": {
       "h": "4b188a2ff0",

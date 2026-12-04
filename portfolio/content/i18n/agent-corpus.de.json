@@ -53,7 +53,7 @@
     },
     "identity.simultaneousModes[4]": {
       "h": "fa30f41b76",
-      "t": "Pionier aufkommender Technologien in seinem Fachgebiet"
+      "t": "Bringt neue Technologien früh in sein Fachgebiet ein"
     },
     "identity.simultaneousModes[5]": {
       "h": "07a7ceb0cf",
@@ -280,8 +280,8 @@
       "t": "Im Februar 2017 übernahm Neighborly als Underwriter die Emission einer Kommunalanleihe über 2 Millionen US-Dollar für Cambridge, Massachusetts (Sitz von Harvard und MIT). Die Anleihe wurde in einer Stückelung von 1.000 US-Dollar direkt an die Einwohnerinnen und Einwohner verkauft – die erste Transaktion dieser Art."
     },
     "careerTimeline[6].outcome": {
-      "h": "9edf478d2c",
-      "t": "Beasley trug Führungsverantwortung bei einem historischen Meilenstein der kommunalen Finanzierung – der ersten Kommunalanleihe, die direkt an Privatanleger ging – und stieg bei einem wagniskapitalfinanzierten Fintech im Silicon-Valley-Format rasch auf. Beides spricht für substanzielle Erfahrung in der Produktführung."
+      "h": "786d7716d0",
+      "t": "Beasley kam im März 2017 zu Neighborly, kurz nach der Cambridge-Emission. Sein rascher Aufstieg bei einem wagniskapitalfinanzierten Fintech im Silicon-Valley-Format spricht für substanzielle Erfahrung in der Produktführung."
     },
     "careerTimeline[7].period": {
       "h": "cd91f02724",
@@ -361,7 +361,7 @@
     },
     "designSystemsExperience.positioning": {
       "h": "a09585ac0a",
-      "t": "Für Beasley ist ein Designsystem Produktinfrastruktur, keine Komponentenbibliothek. Semantisches Vokabular, Token-Architektur, berechnete Barrierefreiheit, Komponentenverträge, Governance, Dokumentation, Distribution und Adoption gestaltet er als ein einziges, versioniertes System."
+      "t": "Für Beasley ist ein Designsystem Produktinfrastruktur, keine Komponentenbibliothek. Semantisches Vokabular, Token-Architektur, algorithmisch geprüfte Barrierefreiheit (etwa Kontrastberechnung in Farbräumen), Komponentenverträge, Governance, Dokumentation, Distribution und Adoption gestaltet er als ein einziges, versioniertes System."
     },
     "designSystemsExperience.operatingPhilosophy[0]": {
       "h": "344460641a",
@@ -401,7 +401,7 @@
     },
     "designSystemsExperience.capabilities[1].name": {
       "h": "96c35b1e75",
-      "t": "Berechnete Barrierefreiheit und Farbsysteme"
+      "t": "Algorithmisch geprüfte Barrierefreiheit und Farbsysteme"
     },
     "designSystemsExperience.capabilities[1].summary": {
       "h": "04c53f0363",
@@ -417,7 +417,7 @@
     },
     "designSystemsExperience.capabilities[2].summary": {
       "h": "63ad11b7a8",
-      "t": "Erarbeitet schriftliche Verfassungen, maschinenlesbare Regeln, Architecture Decision Records, Beitragsverträge, geschützte Release-Workflows, Migrationsleitfäden und Validierungen, die undokumentierte Abweichungen zum Build-Fehler machen."
+      "t": "Erarbeitet schriftliche Verfassungen (verbindliche Grundsatzdokumente im Sinne von [Constitutional AI]{lang=en}), maschinenlesbare Regeln, Architecture Decision Records, Beitragsverträge, geschützte Release-Workflows, Migrationsleitfäden und Validierungen, die undokumentierte Abweichungen zum Build-Fehler machen."
     },
     "designSystemsExperience.capabilities[2].evidence": {
       "h": "a5040812bc",
@@ -733,7 +733,7 @@
     },
     "expertiseDomains[4].depth": {
       "h": "a628537892",
-      "t": "End-to-End-Infrastruktur für Designsysteme: DTCG-konforme Token-Architektur, semantische Systeme, berechnete Barrierefreiheit, Governance, Release Engineering, Kohärenz von Figma bis Code, Distribution in mehreren Formaten und ein für Agents lesbarer Betrieb"
+      "t": "End-to-End-Infrastruktur für Designsysteme: DTCG-konforme Token-Architektur, semantische Systeme, algorithmisch geprüfte Barrierefreiheit, Governance, Release Engineering, Kohärenz von Figma bis Code, Distribution in mehreren Formaten und ein für Agents lesbarer Betrieb"
     },
     "expertiseDomains[5].domain": {
       "h": "0323fd10f4",
@@ -817,7 +817,7 @@
     },
     "differentiators.rareCombination[4]": {
       "h": "e368eb2234",
-      "t": "Pioniergeist (neue Technologien, neue Fachgebiete, neue Muster)"
+      "t": "Neugier auf Neuland (neue Technologien, neue Fachgebiete, neue Muster)"
     },
     "differentiators.bridgesVerticals[0]": {
       "h": "b3d8bd18f4",
@@ -829,7 +829,7 @@
     },
     "differentiators.bridgesVerticals[2]": {
       "h": "188c7e69ba",
-      "t": "Pionierarbeit an der Schnittstelle neuer Felder: KI + Designsysteme, Smart Home + Medizinprodukte, Telekommunikation + Civic Tech"
+      "t": "Arbeitet an der Schnittstelle neuer Felder: KI + Designsysteme, Smart Home + Medizinprodukte, Telekommunikation + Civic Tech"
     },
     "professionalAffiliations[0].role": {
       "h": "6853c98a6f",
