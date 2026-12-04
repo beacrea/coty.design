@@ -69,6 +69,16 @@ export function negotiateLocale(header: string | undefined | null): Locale | nul
   return hit ? (hit.lang as Locale) : null;
 }
 
+/**
+ * Static, locale-free page paths (doctrine claim pages are added from data).
+ * Single list for the sitemap, the prerender, and tests — the sitemap must not
+ * depend on Express's route registry, which is empty during a static build.
+ */
+export const PAGE_BASE_PATHS = ['/', '/doctrine'] as const;
+
+/** Agent documents published per locale (`/llms.txt`, `/de/llms.txt`, …). */
+export const AGENT_DOCUMENTS = ['llms.txt', 'llms-full.txt'] as const;
+
 /** Locale-free page paths that have localized variants (assets, llms.txt, APIs excluded). */
 export const LOCALIZED_PAGE_PATH = /^\/(doctrine(\/[^/.]+)?\/?)?$/;
 

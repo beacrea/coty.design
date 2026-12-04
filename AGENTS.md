@@ -24,7 +24,7 @@ Done means all of these pass in `portfolio/`:
 npm run i18n:check        # 0 missing, 0 stale
 npm run validate-corpus   # includes per-locale sync checks
 npm run build             # vite build + static prerender of every locale
-npm test                  # SEO, hreflang, locale negotiation
+npm test                  # SEO, locale negotiation, and the i18n suite (tests/i18n, needs a build)
 ```
 
 CI (`.github/workflows/portfolio-ci.yml`) runs the same gate on every push and PR that touches `portfolio/`.

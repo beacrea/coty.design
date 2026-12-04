@@ -18,7 +18,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { LOCALES, TRANSLATED_LOCALES, localizePath, localizedAsset } from '../src/lib/i18n/locales.js';
+import { AGENT_DOCUMENTS, LOCALES, PAGE_BASE_PATHS, TRANSLATED_LOCALES, localizePath, localizedAsset } from '../src/lib/i18n/locales.js';
 import { loadLocalizedCorpus } from '../server/lib/corpus.js';
 import { generateLlmsTxt, generateLlmsFullTxt } from '../server/routes/llms-txt.js';
 import { buildSitemapXml } from '../server/routes/sitemap.js';
@@ -56,7 +56,7 @@ function htmlFile(urlPath: string): string {
   return urlPath === '/' ? 'index.html' : `${urlPath.replace(/^\//, '')}/index.html`;
 }
 
-const pagePaths = ['/', '/doctrine', ...getDoctrineClaimSlugs().map((slug) => `/doctrine/${encodeURIComponent(slug)}`)];
+const pagePaths = [...PAGE_BASE_PATHS, ...getDoctrineClaimSlugs().map((slug) => `/doctrine/${encodeURIComponent(slug)}`)];
 
 for (const locale of LOCALES) {
   for (const basePath of pagePaths) {
@@ -67,8 +67,8 @@ for (const locale of LOCALES) {
   }
 
   const corpus = loadLocalizedCorpus(locale);
-  write(localizedAsset('llms.txt', locale).slice(1), generateLlmsTxt(corpus, locale));
-  write(localizedAsset('llms-full.txt', locale).slice(1), generateLlmsFullTxt(corpus, locale));
+  const generators = { 'llms.txt': generateLlmsTxt, 'llms-full.txt': generateLlmsFullTxt } satisfies Record<typeof AGENT_DOCUMENTS[number], unknown>;
+  for (const file of AGENT_DOCUMENTS) write(localizedAsset(file, locale).slice(1), generators[file](corpus, locale));
 }
 
 // English doctrine.jsonld is already copied from public/ by Vite.

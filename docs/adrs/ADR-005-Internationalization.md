@@ -39,6 +39,27 @@ The portfolio targets Swiss, German, Austrian, and broader Central European audi
    - `.github/workflows/portfolio-ci.yml` gates every change on sync, build, and tests.
    - `replit.md` only points to these and can be deleted at migration.
 
+7. **i18n test suite modeled on W3C practice.**
+   `portfolio/tests/i18n/` follows the W3C i18n test-writing guidance (https://github.com/w3c/i18n-tests/wiki/Creating-tests-for-the-i18n-test-suite), adapted from browser conformance to site conformance.
+   Each test makes one assertion, and its title states the pass condition. A control test marks results invalid when there is no build. Tests use the real shipped text.
+   - **Built pages** (`site.i18n.test.ts`) are checked for each locale, along the W3C Internationalization Checker categories:
+     - character encoding;
+     - `lang` correctness and BCP 47 form;
+     - `og:locale`;
+     - canonical URL;
+     - hreflang completeness, self-reference, reciprocity, and x-default;
+     - leaks of English UI text;
+     - internal links staying in the page's locale;
+     - sitemap clusters, the 404 page, and agent-document cross-links.
+   - **Catalogs and overlays** (`catalog.i18n.test.ts`) are checked for:
+     - key parity;
+     - CLDR plural forms via `Intl.PluralRules` (French singular at 0);
+     - locale date formats;
+     - French and German typography;
+     - fact preservation: URLs, markdown links, years, and markdown markers must survive transcreation.
+   - Direction (bidi) is out of scope while every locale is LTR; add tests before adding an RTL locale.
+   - After deploying, also run the public URLs through the W3C Internationalization Checker (https://validator.w3.org/i18n-checker/). It needs a reachable URL, so it can't run in CI against localhost.
+
 ## Consequences
 
 - Every English content change costs a DE/FR transcreation pass. That's intended: CI blocks drift, and English fallback limits the damage if a change slips through.

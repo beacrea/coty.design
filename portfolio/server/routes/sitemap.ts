@@ -1,8 +1,7 @@
 import type { Request, Response } from 'express';
 import { loadCorpus } from '../lib/corpus.js';
-import { getIndexableRoutes } from '../lib/routes.js';
 import { getDoctrineClaimSlugs } from '../lib/og-meta.js';
-import { LOCALES, LOCALE_META, DEFAULT_LOCALE, localizePath, parseLocalePath } from '../../src/lib/i18n/locales.js';
+import { AGENT_DOCUMENTS, LOCALES, LOCALE_META, DEFAULT_LOCALE, PAGE_BASE_PATHS, localizePath, localizedAsset } from '../../src/lib/i18n/locales.js';
 
 interface Entry { path: string; changefreq: string; priority: number; alternates?: boolean }
 
@@ -23,13 +22,16 @@ export function buildSitemapXml(): string {
   const baseUrl = corpus.canonicalUrl || 'https://coty.design';
   const lastmod = corpus.lastUpdated || new Date().toISOString().split('T')[0];
 
-  const routes = getIndexableRoutes();
-  const isPage = (p: string) => !/\.\w+$/.test(p);
   const pages: Entry[] = [
-    ...routes.filter((r) => isPage(r.path) && parseLocalePath(r.path).locale === DEFAULT_LOCALE),
+    { path: '/', changefreq: 'monthly', priority: 1.0 },
+    ...PAGE_BASE_PATHS.filter((p) => p !== '/').map((path) => ({ path, changefreq: 'monthly', priority: 0.8 })),
     ...getDoctrineClaimSlugs().map((slug) => ({ path: `/doctrine/${encodeURIComponent(slug)}`, changefreq: 'monthly', priority: 0.7 })),
   ];
-  const resources: Entry[] = routes.filter((r) => !isPage(r.path));
+  const resources: Entry[] = LOCALES.flatMap((l) => AGENT_DOCUMENTS.map((file, i) => ({
+    path: localizedAsset(file, l),
+    changefreq: 'monthly',
+    priority: (l === DEFAULT_LOCALE ? 0.8 : 0.7) - i * 0.1,
+  })));
 
   const cluster = (path: string) => [
     ...LOCALES.map((l) => `    <xhtml:link rel="alternate" hreflang="${LOCALE_META[l].htmlLang}" href="${escapeXml(`${baseUrl}${localizePath(path, l)}`)}"/>`),
