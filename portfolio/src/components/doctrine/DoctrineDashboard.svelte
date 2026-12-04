@@ -1,4 +1,5 @@
 <script lang="ts">
+  import LangText from '../LangText.svelte';
   import { theme } from '../../stores/theme';
   import { t, href, locale } from '../../stores/router';
   import { formatDate } from '../../lib/i18n/messages';
@@ -33,7 +34,7 @@
 
   <section class="thesis-banner">
     <h2 class="section-label">{$t.doctrine.coreThesis}</h2>
-    <blockquote class="thesis-text">{data.thesis}</blockquote>
+    <blockquote class="thesis-text"><LangText text={data.thesis} /></blockquote>
   </section>
 
   <section class="distribution-section">
@@ -56,7 +57,7 @@
             <StatusBadge status={claim.status} />
           </div>
           <h3 class="claim-title">{claim.title}</h3>
-          <p class="claim-preview">{claim.statement}</p>
+          <p class="claim-preview"><LangText text={claim.statement} /></p>
           <div class="card-footer">
             <div class="evidence-summary">
               {#if claim.evidence.length > 0}
@@ -82,7 +83,7 @@
       {#each data.definitions as def}
         <div class="definition-item">
           <dt class="def-term">{def.term}</dt>
-          <dd class="def-desc">{def.description}</dd>
+          <dd class="def-desc"><LangText text={def.description} /></dd>
         </div>
       {/each}
     </dl>

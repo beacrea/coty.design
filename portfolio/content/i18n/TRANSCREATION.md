@@ -57,6 +57,21 @@ The audiences are Switzerland first, then Germany, Austria, and Central Europe b
   Translate when a natural native term exists.
 - **Keep headings and list items short, idiomatic, and parallel**, and do not follow English word order.
 
+## Language of parts: mark foreign-language passages
+
+When a German or French string keeps a verbatim passage in another language, mostly English quotes and English titles, mark it with a Pandoc-style span:
+
+```
+Seine Antwort: „[developing infrastructure for cheap, available Internet access worldwide]{lang=en}“ – also …
+```
+
+- **HTML** outputs (the site, static pages, dossier) render it as `<span lang="en">…</span>`, so screen readers switch pronunciation (WCAG 3.1.2).
+- **Markdown** (`llms*.txt`), meta tags, and JSON-LD get the bare text.
+- **Proper names** are exempt: people, companies, publications, and products need no span.
+- **Cited titles** that stay English by design (press headlines, article and evidence titles) are marked automatically by the renderers. Don't add spans for them.
+- `tests/i18n/language-of-parts.i18n.test.ts` checks that every span is well-formed, never tags the page's own language, and is rendered or stripped correctly in each output.
+  When you add an English quote, add it to that test's "known English passages" list.
+
 ## Typography
 
 | | German | French |

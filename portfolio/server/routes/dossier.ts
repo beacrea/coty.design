@@ -1,18 +1,28 @@
 import type { Request, Response } from 'express';
 import { loadLocalizedCorpus } from '../lib/corpus.js';
 import { getAgentLabels, type AgentLabels } from '../lib/agent-labels.js';
+import { langSpansToHtml, stripLangSpans } from '../../src/lib/i18n/inline-lang.js';
 import { LOCALES, LOCALE_META, localizePath, localizedAsset, type Locale } from '../../src/lib/i18n/locales.js';
 
 export function serveDossier(_req: Request, res: Response, locale: Locale = 'en') {
-  const corpus = loadLocalizedCorpus(locale);
-  const L = getAgentLabels(locale);
-  const jsonLd = buildJsonLd(corpus, locale, L);
-  const html = buildDossierHtml(corpus, jsonLd, locale, L);
+  const html = renderDossierHtml(locale);
 
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
   res.setHeader('Content-Language', LOCALE_META[locale].htmlLang);
   res.setHeader('X-Content-Source', 'agent-dossier');
   res.send(html);
+}
+
+/**
+ * Full dossier HTML. Language-of-parts spans become <span lang> in <body>;
+ * <head> (meta content, JSON-LD) gets bare text.
+ */
+export function renderDossierHtml(locale: Locale): string {
+  const corpus = loadLocalizedCorpus(locale);
+  const L = getAgentLabels(locale);
+  const html = buildDossierHtml(corpus, buildJsonLd(corpus, locale, L), locale, L);
+  const bodyAt = html.indexOf('<body>');
+  return stripLangSpans(html.slice(0, bodyAt)) + langSpansToHtml(html.slice(bodyAt));
 }
 
 function buildJsonLd(corpus: any, locale: Locale, L: AgentLabels) {
@@ -85,6 +95,8 @@ function buildJsonLd(corpus: any, locale: Locale, L: AgentLabels) {
 }
 
 function buildDossierHtml(corpus: any, jsonLd: any, locale: Locale, L: AgentLabels): string {
+  // Cited titles and publication names stay in their original (English) form.
+  const en = locale === 'en' ? '' : ' lang="en"';
   const pageUrl = `${corpus.canonicalUrl}${localizePath('/', locale)}`;
   return `<!DOCTYPE html>
 <html lang="${LOCALE_META[locale].htmlLang}">
@@ -181,12 +193,12 @@ function buildDossierHtml(corpus: any, jsonLd: any, locale: Locale, L: AgentLabe
       <p>${L.topics}${L.colon} ${corpus.publishedWork.topics.join(', ')}</p>
       <p>${corpus.publishedWork.note}</p>
       ${corpus.publishedWork.articles ? `<h3>${L.bylinedArticles}</h3>
-      <ul>${corpus.publishedWork.articles.map((a: any) => `<li><a href="${a.url}">${a.title}</a> — ${a.publication} (${a.date})${a.bylineContext ? `. ${a.bylineContext}` : ''}${a.note ? `. ${a.note}` : ''}</li>`).join('\n        ')}</ul>` : ''}
+      <ul>${corpus.publishedWork.articles.map((a: any) => `<li><a href="${a.url}"${en}>${a.title}</a> — ${a.publication} (${a.date})${a.bylineContext ? `. ${a.bylineContext}` : ''}${a.note ? `. ${a.note}` : ''}</li>`).join('\n        ')}</ul>` : ''}
     </section>
 
     <section>
       <h2>${L.press}</h2>
-      <ul>${corpus.pressCoverage.map((p: any) => `<li><a href="${p.url}">${p.title}</a> — ${p.publication} (${p.date})${p.note ? `. ${p.note}` : ''}</li>`).join('\n        ')}</ul>
+      <ul>${corpus.pressCoverage.map((p: any) => `<li><a href="${p.url}"${en}>${p.title}</a> — ${p.publication} (${p.date})${p.note ? `. ${p.note}` : ''}</li>`).join('\n        ')}</ul>
     </section>
 
     <section>

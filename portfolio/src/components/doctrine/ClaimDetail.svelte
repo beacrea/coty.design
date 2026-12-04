@@ -1,6 +1,7 @@
 <script lang="ts">
+  import LangText from '../LangText.svelte';
   import { theme } from '../../stores/theme';
-  import { navigateTo, t, href } from '../../stores/router';
+  import { navigateTo, t, href, locale } from '../../stores/router';
   import type { Claim } from '../../lib/doctrine';
   import { sortEvidence, getTierColor, getTierColorDark, getRoleColor, getRoleColorDark } from '../../lib/doctrine';
   import StatusBadge from './StatusBadge.svelte';
@@ -11,6 +12,8 @@
   export let statusDefinitions: Record<string, string> = {};
 
   $: isDark = $theme === 'dark';
+  // Cited sources keep their original (English) titles; mark them on DE/FR pages.
+  $: sourceLang = $locale === 'en' ? undefined : 'en';
   $: sortedEvidence = sortEvidence(claim.evidence);
   $: supportingCount = claim.evidence.filter(e => e.role === 'supporting').length;
   $: challengingCount = claim.evidence.filter(e => e.role === 'challenging').length;
@@ -60,12 +63,12 @@
 
   <section class="statement-card">
     <h2 class="section-label">{$t.doctrine.statement}</h2>
-    <p class="statement-text">{claim.statement}</p>
+    <p class="statement-text"><LangText text={claim.statement} /></p>
   </section>
 
   <section class="rationale-card">
     <h2 class="section-label">{$t.doctrine.rationale}</h2>
-    <p class="rationale-text">{claim.rationale}</p>
+    <p class="rationale-text"><LangText text={claim.rationale} /></p>
   </section>
 
   <section class="confidence-section">
@@ -78,7 +81,7 @@
       <h2 class="section-label">{$t.doctrine.supportingSignals} ({claim.supportingSignals.length})</h2>
       <ul class="signal-list supporting">
         {#each claim.supportingSignals as signal}
-          <li>{signal}</li>
+          <li><LangText text={signal} /></li>
         {/each}
       </ul>
     </section>
@@ -87,7 +90,7 @@
       <h2 class="section-label">{$t.doctrine.challenges} ({claim.challenges.length})</h2>
       <ul class="signal-list challenges">
         {#each claim.challenges as challenge}
-          <li>{challenge}</li>
+          <li><LangText text={challenge} /></li>
         {/each}
       </ul>
     </section>
@@ -118,9 +121,9 @@
             </div>
             <h3 class="ev-title">
               {#if ev.sourceUrl}
-                <a href={ev.sourceUrl} target="_blank" rel="noopener noreferrer">{ev.sourceTitle}</a>
+                <a href={ev.sourceUrl} target="_blank" rel="noopener noreferrer" lang={sourceLang}>{ev.sourceTitle}</a>
               {:else}
-                {ev.sourceTitle}
+                <cite lang={sourceLang}>{ev.sourceTitle}</cite>
               {/if}
             </h3>
             {#if formatCitation(ev)}
@@ -130,7 +133,7 @@
               <p class="ev-url"><a href={ev.sourceUrl} target="_blank" rel="noopener noreferrer">{ev.sourceUrl}</a></p>
             {/if}
             {#if ev.summary}
-              <p class="ev-summary">{ev.summary}</p>
+              <p class="ev-summary"><LangText text={ev.summary} /></p>
             {/if}
           </div>
         {/each}
@@ -146,7 +149,7 @@
           <h3 class="obs-period">{obs.period}</h3>
           <ul class="obs-notes">
             {#each obs.notes as note}
-              <li>{note}</li>
+              <li><LangText text={note} /></li>
             {/each}
           </ul>
         </div>
@@ -159,7 +162,7 @@
       <h2 class="section-label">{$t.doctrine.evaluationCriteria}</h2>
       <ul class="criteria-list">
         {#each claim.evaluationCriteria as criterion}
-          <li>{criterion}</li>
+          <li><LangText text={criterion} /></li>
         {/each}
       </ul>
     </section>
@@ -170,6 +173,11 @@
 </div>
 
 <style>
+  /* <cite> marks the source title semantically; keep the existing visual weight. */
+  .ev-title cite {
+    font-style: inherit;
+  }
+
   .claim-footer {
     padding-top: 24px;
     margin-top: var(--section-spacing);

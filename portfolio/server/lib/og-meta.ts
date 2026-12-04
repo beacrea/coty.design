@@ -4,6 +4,7 @@ import { fileURLToPath } from 'url';
 import { loadLocalized, invalidateLocalizedCache } from './i18n.js';
 import { DEFAULT_LOCALE, LOCALES, LOCALE_META, localizePath, localizedAsset, parseLocalePath, type Locale } from '../../src/lib/i18n/locales.js';
 import { getMessages, type DoctrineStatus } from '../../src/lib/i18n/messages.js';
+import { langSpansToHtml, stripLangSpans } from '../../src/lib/i18n/inline-lang.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -88,7 +89,7 @@ function loadSourceDoctrine(): RawDoctrine {
 }
 
 function plainTextSummary(value: string | undefined, maxLength = 155): string {
-  const text = (value ?? '')
+  const text = stripLangSpans(value ?? '')
     .replace(/[*_~`#]/g, '')
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     .replace(/\s+/g, ' ')
@@ -156,7 +157,9 @@ export function resolvePageMeta(urlPath: string): PageMeta | null {
   return null;
 }
 
-export function injectMetaTags(html: string, meta: PageMeta): string {
+export function injectMetaTags(html: string, rawMeta: PageMeta): string {
+  // Attributes and <title> are text-only: drop language-of-parts markers.
+  const meta = { ...rawMeta, title: stripLangSpans(rawMeta.title), description: stripLangSpans(rawMeta.description) };
   let result = html;
 
   result = result.replace(
@@ -267,7 +270,7 @@ export function injectDoctrinePage(html: string, urlPath: string): string {
   return html
     .replace(
       /<script id="page-structured-data" type="application\/ld\+json">[\s\S]*?<\/script>/,
-      `<script id="page-structured-data" type="application/ld+json">${safeJson(jsonLd)}</script>`,
+      `<script id="page-structured-data" type="application/ld+json">${stripLangSpans(safeJson(jsonLd))}</script>`,
     )
     .replace(
       /<div id="app-placeholder">[\s\S]*?<\/div>\s*<div id="app"><\/div>/,
@@ -285,14 +288,14 @@ function renderDoctrineBody(doctrine: RawDoctrine, locale: Locale = DEFAULT_LOCA
       <p>${escapeHtml((doctrine.name ?? t.title).replace(t.namePrefix, '').replace('Doctrine: ', ''))}</p>
       <p>${escapeHtml(t.attribution)}</p>
     </header>
-    <section aria-labelledby="core-thesis"><h2 id="core-thesis">${escapeHtml(t.coreThesis)}</h2><blockquote>${escapeHtml(doctrine.thesis ?? '')}</blockquote></section>
+    <section aria-labelledby="core-thesis"><h2 id="core-thesis">${escapeHtml(t.coreThesis)}</h2><blockquote>${bodyText(doctrine.thesis ?? '')}</blockquote></section>
     <section aria-labelledby="doctrine-claims"><h2 id="doctrine-claims">${escapeHtml(t.claims)}</h2>
       <ol>${claims.map((claim) => `<li><article>
         <h3><a href="${localizePath(`/doctrine/${encodeURIComponent(claimSlug(claim))}`, locale)}">${escapeHtml(claim.title ?? claimSlug(claim))}</a></h3>
-        <p>${escapeHtml(stripMarkdown(claim.statement ?? ''))}</p>
+        <p>${bodyText((claim.statement ?? ''))}</p>
       </article></li>`).join('')}</ol>
     </section>
-    ${doctrine.definitions?.length ? `<section aria-labelledby="working-definitions"><h2 id="working-definitions">${escapeHtml(t.workingDefinitions)}</h2><dl>${doctrine.definitions.map((definition) => `<dt>${escapeHtml(definition.term ?? '')}</dt><dd>${escapeHtml(definition.description ?? '')}</dd>`).join('')}</dl></section>` : ''}
+    ${doctrine.definitions?.length ? `<section aria-labelledby="working-definitions"><h2 id="working-definitions">${escapeHtml(t.workingDefinitions)}</h2><dl>${doctrine.definitions.map((definition) => `<dt>${escapeHtml(definition.term ?? '')}</dt><dd>${bodyText(definition.description ?? '')}</dd>`).join('')}</dl></section>` : ''}
   </main>`;
 }
 
@@ -300,17 +303,18 @@ function renderClaimBody(doctrine: RawDoctrine, claim: RawClaim, locale: Locale 
   const t = getMessages(locale).doctrine;
   const status = claim.status ? (t.statuses[claim.status as DoctrineStatus] ?? claim.status) : '';
   const list = (heading: string, items: string[] | undefined) => items?.length
-    ? `<section><h2>${heading}</h2><ul>${items.map((item) => `<li>${escapeHtml(stripMarkdown(item))}</li>`).join('')}</ul></section>`
+    ? `<section><h2>${heading}</h2><ul>${items.map((item) => `<li>${bodyText((item))}</li>`).join('')}</ul></section>`
     : '';
+  const en = locale === 'en' ? '' : ' lang="en"'; // cited source titles stay in their original language
   return `<main class="placeholder-content doctrine-static">
     <nav><a href="${localizePath('/doctrine', locale)}">${escapeHtml(t.backToDoctrine)}</a></nav>
     <article>
       <header><p>${escapeHtml(t.claimLabel)} ${escapeHtml(claim.claimNumber ?? '')}${status ? ` · ${escapeHtml(status)}` : ''}</p><h1>${escapeHtml(claim.title ?? claimSlug(claim))}</h1></header>
-      <section><h2>${escapeHtml(t.statement)}</h2><p>${escapeHtml(stripMarkdown(claim.statement ?? ''))}</p></section>
-      ${claim.rationale ? `<section><h2>${escapeHtml(t.rationale)}</h2><p>${escapeHtml(stripMarkdown(claim.rationale))}</p></section>` : ''}
+      <section><h2>${escapeHtml(t.statement)}</h2><p>${bodyText((claim.statement ?? ''))}</p></section>
+      ${claim.rationale ? `<section><h2>${escapeHtml(t.rationale)}</h2><p>${bodyText((claim.rationale))}</p></section>` : ''}
       ${list(t.supportingSignals, claim.supportingSignals)}
       ${list(t.challenges, claim.challenges)}
-      ${claim.evidence?.length ? `<section><h2>${escapeHtml(t.evidence)}</h2><ul>${claim.evidence.map((item) => `<li>${item.sourceUrl ? `<a href="${escapeHtml(item.sourceUrl)}">${escapeHtml(item.sourceTitle ?? item.sourceUrl)}</a>` : escapeHtml(item.sourceTitle ?? '')}${item.summary ? ` — ${escapeHtml(stripMarkdown(item.summary))}` : ''}</li>`).join('')}</ul></section>` : ''}
+      ${claim.evidence?.length ? `<section><h2>${escapeHtml(t.evidence)}</h2><ul>${claim.evidence.map((item) => `<li>${item.sourceUrl ? `<a href="${escapeHtml(item.sourceUrl)}"${en}>${escapeHtml(item.sourceTitle ?? item.sourceUrl)}</a>` : `<cite${en}>${escapeHtml(item.sourceTitle ?? '')}</cite>`}${item.summary ? ` — ${bodyText((item.summary))}` : ''}</li>`).join('')}</ul></section>` : ''}
       ${list(t.evaluationCriteria, claim.evaluationCriteria)}
     </article>
   </main>`;
@@ -358,15 +362,21 @@ function claimStructuredData(doctrine: RawDoctrine, claim: RawClaim, locale: Loc
       '@type': 'CreativeWork',
       '@id': `${url}#claim`,
       name: claim.title,
-      text: stripMarkdown(claim.statement ?? ''),
-      abstract: stripMarkdown(claim.rationale ?? ''),
+      text: stripLangSpans(stripMarkdown(claim.statement ?? '')),
+      abstract: stripLangSpans(stripMarkdown(claim.rationale ?? '')),
       author: { '@type': 'Person', name: doctrine.author?.name ?? 'Coty Beasley' },
     },
   };
 }
 
+/** Removes markdown emphasis and links; keeps `[text]{lang=xx}` spans (rendered or stripped by the caller). */
 function stripMarkdown(value: string): string {
   return value.replace(/[*_~`#]/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+}
+
+/** Body text: escape, then turn language-of-parts spans into <span lang>. */
+function bodyText(value: string): string {
+  return langSpansToHtml(escapeHtml(stripMarkdown(value)));
 }
 
 function safeJson(value: object): string {

@@ -1,6 +1,7 @@
 import type { Request, Response, RequestHandler } from 'express';
 import { loadLocalizedCorpus } from '../lib/corpus.js';
 import { getAgentLabels, type AgentLabels } from '../lib/agent-labels.js';
+import { stripLangSpans } from '../../src/lib/i18n/inline-lang.js';
 import { LOCALES, LOCALE_META, localizedAsset, localizePath, type Locale } from '../../src/lib/i18n/locales.js';
 
 function sendMarkdown(res: Response, locale: Locale, file: string, body: string) {
@@ -31,7 +32,7 @@ ${LOCALES.filter((l) => l !== locale).map((l) => `- [${LOCALE_META[l].nativeName
 export function generateLlmsTxt(corpus: any, locale: Locale): string {
   const L = getAgentLabels(locale);
   const base = corpus.canonicalUrl;
-  return `# ${corpus.identity.name}
+  return stripLangSpans(`# ${corpus.identity.name}
 
 > ${corpus.canonicalBio}
 
@@ -51,7 +52,7 @@ ${corpus.narrativeThroughLine.description} ${L.generatedNote(corpus.lastUpdated)
 - [LinkedIn](${corpus.identity.linkedin}): ${L.linkedinDesc}
 - [GitHub](${corpus.identity.github}): ${L.githubDesc}
 
-${otherLanguagesSection(corpus, 'llms.txt', locale, L)}`;
+${otherLanguagesSection(corpus, 'llms.txt', locale, L)}`);
 }
 
 function renderDesignSystemsMarkdown(experience: any, L: AgentLabels): string {
@@ -313,5 +314,6 @@ ${L.doctrineBody(`${corpus.contactAndDiscovery.website}${localizePath('/doctrine
 
 ${otherLanguagesSection(corpus, 'llms-full.txt', locale, L)}`;
 
-  return content;
+  // Markdown has no language-of-parts syntax agents rely on; emit bare text.
+  return stripLangSpans(content);
 }
