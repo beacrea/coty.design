@@ -795,6 +795,18 @@
       "h": "e351532f07",
       "t": "A fondé une association pour la communauté du design ; actif dans des organisations civiques et professionnelles"
     },
+    "expertiseDomains[10].domain": {
+      "h": "a2a1677ecb",
+      "t": "Dispositifs médicaux et aide à la décision clinique"
+    },
+    "expertiseDomains[10].evidence": {
+      "h": "23f8798fa4",
+      "t": "Interface d’un appareil de PPC (CPAP) hospitalier ; application au point de soins avec SORA (devenue Redivus Health)"
+    },
+    "expertiseDomains[10].depth": {
+      "h": "242c01f8ca",
+      "t": "A conçu l’interface complète d’un appareil de PPC (CPAP) hospitalier, avec tous ses états, fonctions de diagnostic et affichages, à partir du comportement du système et des spécifications définis par les ingénieurs matériel. Plus tard, avec SORA (devenue Redivus Health), a créé une application utilisée par les médecins, le personnel infirmier et les ambulanciers lors des réanimations ([code blue]{lang=en}) et de la prise en charge du sepsis, au moment même des soins : un système expert indiquant quels médicaments administrer et à quelles doses, intégrant l’ECG en temps réel et conçu avec une grande attention à la charge cognitive et à la précision."
+    },
     "differentiators.coreCapability": {
       "h": "b7041ca4ea",
       "t": "Contrôle sémantique : définir des règles, schémas, contrats et spécifications d’interface canoniques, pour que des produits complexes impliquant de multiples parties ne se fragmentent pas en contradictions."

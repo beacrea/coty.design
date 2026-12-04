@@ -446,6 +446,11 @@
       "domain": "Community Organizing & Civic Leadership",
       "evidence": "Functional Kansas City founder, AIGA KC, Rotary Club of Manhattan",
       "depth": "Founded a design community organization; active in civic and professional associations"
+    },
+    {
+      "domain": "Medical Devices & Clinical Decision Support",
+      "evidence": "Hospital CPAP machine operator interface; SORA (later Redivus Health) point-of-care app",
+      "depth": "Created the complete operator interface for a hospital CPAP machine, covering every state, diagnostic, and readout, built from the system behaviors and specifications defined by the hardware engineers. Later, with SORA (later rebranded Redivus Health), created an app used by doctors, nurses, and paramedics for code blue and sepsis support at the moment of care: an expert system guiding which drugs to administer and in what doses, reflecting EKG readings in real time, and designed with close attention to cognitive load and accuracy."
     }
   ],
 

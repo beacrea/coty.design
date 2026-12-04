@@ -795,6 +795,18 @@
       "h": "e351532f07",
       "t": "Hat eine Organisation für die Design-Community gegründet; engagiert sich in zivilgesellschaftlichen Vereinigungen und Berufsverbänden"
     },
+    "expertiseDomains[10].domain": {
+      "h": "a2a1677ecb",
+      "t": "Medizintechnik und klinische Entscheidungsunterstützung"
+    },
+    "expertiseDomains[10].evidence": {
+      "h": "23f8798fa4",
+      "t": "Bedienoberfläche eines CPAP-Geräts für Krankenhäuser; Point-of-Care-App mit SORA (später Redivus Health)"
+    },
+    "expertiseDomains[10].depth": {
+      "h": "242c01f8ca",
+      "t": "Gestaltete die vollständige Bedienoberfläche eines CPAP-Geräts für Krankenhäuser mit allen Zuständen, Diagnosefunktionen und Anzeigen, abgeleitet aus dem Systemverhalten und den Spezifikationen der Hardware-Ingenieure. Entwickelte später mit SORA (später in Redivus Health umbenannt) eine App, die Ärzteschaft, Pflege und Rettungsdienst bei Reanimationen ([code blue]{lang=en}) und Sepsis direkt bei der Behandlung unterstützt: ein Expertensystem, das angibt, welche Medikamente in welcher Dosis zu verabreichen sind, EKG-Werte in Echtzeit einbezieht und mit besonderer Sorgfalt im Hinblick auf kognitive Belastung und Genauigkeit gestaltet ist."
+    },
     "differentiators.coreCapability": {
       "h": "b7041ca4ea",
       "t": "Semantische Steuerung: kanonische Regeln, Schemas, Verträge und Schnittstellenspezifikationen festlegen, damit komplexe Produkte mit vielen Beteiligten nicht in Widersprüche zerfallen."

@@ -795,6 +795,18 @@
       "h": "e351532f07",
       "t": "Richtte een organisatie voor de designgemeenschap op; actief in maatschappelijke en beroepsverenigingen"
     },
+    "expertiseDomains[10].domain": {
+      "h": "a2a1677ecb",
+      "t": "Medische hulpmiddelen en klinische beslissingsondersteuning"
+    },
+    "expertiseDomains[10].evidence": {
+      "h": "23f8798fa4",
+      "t": "Bedieningsinterface voor een CPAP-apparaat in ziekenhuizen; point-of-care-app met SORA (later Redivus Health)"
+    },
+    "expertiseDomains[10].depth": {
+      "h": "242c01f8ca",
+      "t": "Ontwierp de volledige bedieningsinterface van een CPAP-apparaat voor ziekenhuizen, met alle toestanden, diagnosefuncties en weergaven, op basis van het systeemgedrag en de specificaties van de hardware-engineers. Bouwde later met SORA (later Redivus Health) een app voor artsen, verpleegkundigen en ambulancepersoneel bij reanimaties ([code blue]{lang=en}) en sepsis, tijdens de behandeling: een expertsysteem dat aangeeft welke medicatie in welke dosering toe te dienen, met realtime ECG-integratie en ontworpen met veel aandacht voor cognitieve belasting en nauwkeurigheid."
+    },
     "differentiators.coreCapability": {
       "h": "b7041ca4ea",
       "t": "Semantische regie: canonieke regels, schema’s, contracten en interfacespecificaties vastleggen, zodat complexe producten met veel betrokken partijen niet uiteenvallen in tegenstrijdigheden."
