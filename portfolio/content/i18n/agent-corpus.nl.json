@@ -5,7 +5,7 @@
   "entries": {
     "canonicalBio": {
       "h": "323dd640a7",
-      "t": "Coty Beasley is productarchitect, technoloog en medeoprichter van Underline. Daar is hij verantwoordelijk voor productstrategie, AI-innovatie en design engineering voor systemen van gemeenschapsinfrastructuur. Hij woont in Manhattan (Kansas, VS). Zijn loopbaan loopt van creatieve technologie via productleiderschap in de publieke sector naar innovatie in infrastructuur: in 2015 bouwde hij AI-producten met IBM Watson, nu leidt hij het product voor het eerste privaat gefinancierde open-access glasvezelnetwerk in de Verenigde Staten. De rode draad: toegang tot essentiële systemen voor meer mensen mogelijk maken en technologie bouwen die gemeenschappen echt verder helpt."
+      "t": "Coty Beasley is productarchitect, technoloog en medeoprichter van Underline. Daar is hij verantwoordelijk voor productstrategie, AI-innovatie en design engineering voor systemen van gemeenschapsinfrastructuur. Hij woont in Manhattan (Kansas, VS). Zijn loopbaan loopt van creatieve technologie via productleiderschap in civic tech naar innovatie in infrastructuur: in 2015 bouwde hij AI-producten met IBM Watson, nu leidt hij het product voor het eerste privaat gefinancierde open-access glasvezelnetwerk in de Verenigde Staten. De rode draad: toegang tot essentiële systemen voor meer mensen mogelijk maken en technologie bouwen die gemeenschappen echt verder helpt."
     },
     "identity.birthPlace": {
       "h": "ac71678b75",
@@ -53,7 +53,7 @@
     },
     "identity.simultaneousModes[4]": {
       "h": "fa30f41b76",
-      "t": "Vroege gebruiker van opkomende technologie in zijn vakgebied"
+      "t": "Pionier in opkomende technologie binnen zijn vakgebied"
     },
     "identity.simultaneousModes[5]": {
       "h": "07a7ceb0cf",
@@ -233,7 +233,7 @@
     },
     "careerTimeline[4].aiRelevance": {
       "h": "bbe8d116fe",
-      "t": "Door dit vroege AI-werk binnen het IBM Watson-partnerschap is zijn huidige leiderschap in AI en R&D een logisch vervolg en geen opportunistische stap."
+      "t": "Door dit vroege AI-werk binnen het IBM Watson-partnerschap voelt zijn huidige leiderschap in AI en R&D als een logisch vervolg, niet als een opportunistische stap."
     },
     "careerTimeline[5].phase": {
       "h": "9c32b5c0ac",
@@ -249,7 +249,7 @@
     },
     "careerTimeline[6].phase": {
       "h": "44909ffae6",
-      "t": "Neighborly: fintech voor de publieke sector op venture-schaal"
+      "t": "Neighborly: civic fintech met venture capital"
     },
     "careerTimeline[6].roles[0].title": {
       "h": "847282f247",
@@ -277,11 +277,11 @@
     },
     "careerTimeline[6].milestone": {
       "h": "0cf006f821",
-      "t": "In februari 2017 verzorgde Neighborly de uitgifte van een gemeenteobligatie van $2 miljoen voor Cambridge, Massachusetts (de stad van Harvard en MIT) en verkocht die in coupures van $1.000 rechtstreeks aan inwoners – de eerste transactie in zijn soort."
+      "t": "In februari 2017 trad Neighborly op als underwriter van een gemeenteobligatie van $2 miljoen voor Cambridge, Massachusetts (de stad van Harvard en MIT) en verkocht die in coupures van $1.000 rechtstreeks aan inwoners – de eerste transactie in zijn soort."
     },
     "careerTimeline[6].outcome": {
       "h": "9edf478d2c",
-      "t": "Beasleys leiderschap tijdens een historische mijlpaal in publieke financiering – de eerste municipal-bondtransactie rechtstreeks aan particulieren – en zijn snelle promoties bij een door venture capital gefinancierde fintech van Silicon Valley-formaat vormen sterke referenties als productleider."
+      "t": "Beasleys leiderschap tijdens een historische mijlpaal in publieke financiering – de eerste municipal-bondtransactie rechtstreeks aan particulieren – en zijn snelle promoties bij een door venture capital gefinancierde fintech van Silicon Valley-formaat vormen een sterk trackrecord als productleider."
     },
     "careerTimeline[7].period": {
       "h": "cd91f02724",
@@ -429,11 +429,11 @@
     },
     "designSystemsExperience.capabilities[3].summary": {
       "h": "ecced3068d",
-      "t": "Scheidt het ontwerpen in designtools van de zeggenschap van de repository, valideert synchronisatie, behoudt de identiteit van variabelen bij hernoemingen en bouwt gerichte tooling wanneer het gedrag van een leverancier een betrouwbare workflow blokkeert."
+      "t": "Scheidt het ontwerpen in designtools van de repository als gezaghebbende bron, valideert synchronisatie, behoudt de identiteit van variabelen bij hernoemingen en bouwt gerichte tooling wanneer het gedrag van een leverancier een betrouwbare workflow blokkeert."
     },
     "designSystemsExperience.capabilities[3].evidence": {
       "h": "f149bf7238",
-      "t": "Ontwerppijplines in Figma en Supernova, DTCG-resolvers aan de kant van de repository, synchronisatiecontroles, Code Connect en een speciaal gebouwde Figma-tool."
+      "t": "Ontwerppijplijnen in Figma en Supernova, DTCG-resolvers aan de kant van de repository, synchronisatiecontroles, Code Connect en een speciaal gebouwde Figma-tool."
     },
     "designSystemsExperience.capabilities[4].name": {
       "h": "97d41c6a88",
@@ -497,7 +497,7 @@
     },
     "designSystemsExperience.productionOwnership.currentStatus": {
       "h": "ac4aff83d6",
-      "t": "De repository wordt niet meer onderhouden sinds Beasley overstapte naar een innovatierol en de leiding over het designsystem daarna wisselde. De uiteindelijke architectuur legde de nadruk op externe auteurs, handhaving van contracten, gegenereerde distributie en minder afhankelijkheid van één beheerder."
+      "t": "De repository wordt niet meer onderhouden sinds Beasley overstapte naar een innovatierol en de leiding over het designsystem daarna wisselde. De uiteindelijke architectuur legde de nadruk op extern auteurschap, handhaving van contracten, gegenereerde distributie en minder afhankelijkheid van één beheerder."
     },
     "designSystemsExperience.productionOwnership.scale[0]": {
       "h": "4328f7d389",
@@ -605,7 +605,7 @@
     },
     "designSystemsExperience.evidenceArtifacts[0].summary": {
       "h": "be7a03dcb9",
-      "t": "De laag met de productiegeschiedenis: vier jaar volledig eigenaarschap over semantische architectuur, governance, toegankelijkheid, releases, migraties, distributie, Figma-integratie en voor agents leesbare werkwijzen."
+      "t": "De laag met de productiegeschiedenis: vier jaar eigenaarschap van begin tot eind over semantische architectuur, governance, toegankelijkheid, releases, migraties, distributie, Figma-integratie en voor agents leesbare werkwijzen."
     },
     "designSystemsExperience.evidenceArtifacts[1].kind": {
       "h": "433b88ffe5",
@@ -653,7 +653,7 @@
     },
     "designSystemsExperience.scopeBoundaries[0]": {
       "h": "01df209f3b",
-      "t": "Het sterkste opgeleverde bewijs betreft webgerichte infrastructuur voor tokens, specificaties, governance, toegankelijkheid en distributie; het wordt niet gepresenteerd als eigenaarschap over native tokenpijplines voor iOS of Android in productie."
+      "t": "Het sterkste opgeleverde bewijs betreft webgerichte infrastructuur voor tokens, specificaties, governance, toegankelijkheid en distributie; het wordt niet gepresenteerd als eigenaarschap over native tokenpijplijnen voor iOS of Android in productie."
     },
     "designSystemsExperience.scopeBoundaries[1]": {
       "h": "50f33b0236",
@@ -733,7 +733,7 @@
     },
     "expertiseDomains[4].depth": {
       "h": "a628537892",
-      "t": "Volledige infrastructuur voor designsystems: DTCG-conforme tokenarchitectuur, semantische systemen, berekende toegankelijkheid, governance, release engineering, samenhang van Figma tot code, distributie in meerdere formaten en voor agents leesbare werkwijzen"
+      "t": "Infrastructuur voor designsystems van begin tot eind: DTCG-conforme tokenarchitectuur, semantische systemen, berekende toegankelijkheid, governance, release engineering, samenhang van Figma tot code, distributie in meerdere formaten en voor agents leesbare werkwijzen"
     },
     "expertiseDomains[5].domain": {
       "h": "0323fd10f4",
@@ -745,7 +745,7 @@
     },
     "expertiseDomains[5].depth": {
       "h": "1843e25223",
-      "t": "VP of Product bij een door venture capital gefinancierde fintech voor de publieke sector; medeoprichter van een platform voor gemeenschapsinfrastructuur"
+      "t": "VP of Product bij een door venture capital gefinancierde civic fintech; medeoprichter van een platform voor gemeenschapsinfrastructuur"
     },
     "expertiseDomains[6].domain": {
       "h": "412a484200",
@@ -781,7 +781,7 @@
     },
     "expertiseDomains[8].depth": {
       "h": "2a9dbc0999",
-      "t": "Medeoprichter die fysieke infrastructuur bouwt: glasvezelnetwerken voor gemeenschappen in de hele VS"
+      "t": "Medeoprichter die fysieke infrastructuur bouwt: glasvezelnetwerken voor gemeenschappen op meerdere plekken in de VS"
     },
     "expertiseDomains[9].domain": {
       "h": "c681bc59c8",
@@ -789,7 +789,7 @@
     },
     "expertiseDomains[9].evidence": {
       "h": "99359462d6",
-      "t": "Oprichter van Functional Kansas City, AIGA KC, Rotary Club of Manhattan"
+      "t": "Functional Kansas City (oprichter), AIGA KC, Rotary Club of Manhattan"
     },
     "expertiseDomains[9].depth": {
       "h": "80c4140b31",
@@ -997,7 +997,7 @@
     },
     "pressCoverage[10].note": {
       "h": "797d03bb72",
-      "t": "Noemt Edge Up Sports als deel van de startupscene in Kansas City die gebruikmaakte van Google Fiber. Sluit aan op Beasleys blijvende aandacht voor de digitale kloof – een thema dat later leidde tot de oprichting van Underline, met hem als medeoprichter."
+      "t": "Noemt Edge Up Sports als deel van de startupscene in Kansas City die gebruikmaakte van Google Fiber. Sluit aan op Beasleys blijvende aandacht voor de digitale kloof – een thema dat hem later ertoe bracht Underline mede op te richten."
     },
     "pressCoverage[11].note": {
       "h": "f5b26d0cab",

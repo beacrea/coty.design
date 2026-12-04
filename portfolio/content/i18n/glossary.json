@@ -55,6 +55,13 @@
       "fr": "autorité",
       "nl": "gezag",
       "note": "Organizational authority (claim 4). The technical \"source of truth\" sense (repository authority) is excluded and rendered as maßgeblich / référence / bron."
+    },
+    {
+      "en": "\\b[Cc]ivic (tech|fintech|product)",
+      "de": "Civic",
+      "fr": "civi",
+      "nl": "civic",
+      "note": "Civic tech = private companies building for citizens and municipalities, not government. \"Public sector\" (öffentlicher Sektor, publieke sector) reads as working for government (nl agent-corpus review, 2026-12)."
     }
   ]
 }

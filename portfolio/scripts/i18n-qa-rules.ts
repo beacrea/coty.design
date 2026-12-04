@@ -23,6 +23,7 @@ export const FALSE_FRIENDS: { en: RegExp; target: Partial<Record<Lang, RegExp>>;
   { en: /\bconsequently\b/i, target: { de: /\bkonsequent/iu }, severity: 'error', note: 'consequently = folglich; konsequent = consistent' },
   { en: /\bbecomes?\b/i, target: { de: /\bbekomm/iu }, severity: 'error', note: 'become = werden; bekommen = to receive' },
   { en: /\blibrary\b/i, target: { fr: /(?<!\p{L})librairie/iu }, severity: 'error', note: 'library = bibliothèque; librairie = bookshop' },
+  { en: /\bpipelines?\b/i, target: { nl: /pijpline/iu }, severity: 'error', note: 'pipeline = pijplijn; *pijpline* is an English–Dutch hybrid misspelling (nl agent-corpus review, 2026-12)' },
   { en: /\brealiz/i, target: { de: /\brealisier/iu, fr: /(?<!\p{L})réalis/iu, nl: /\brealiseer/iu }, severity: 'review', note: 'realize = understand (erkennen / se rendre compte / beseffen) or implement (realisieren / réaliser / realiseren) — check which' },
   { en: /\bcontrol/i, target: { de: /\bkontroll/iu, fr: /(?<!\p{L})contrôl/iu, nl: /\bcontrole/iu }, severity: 'review', note: 'control = steer (steuern / maîtriser / sturen) vs. check (kontrollieren / contrôler / controleren)' },
 ];
