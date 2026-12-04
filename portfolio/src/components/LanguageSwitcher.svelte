@@ -1,6 +1,12 @@
 <script lang="ts">
   import { locale, basePath, t } from '../stores/router';
-  import { LOCALES, LOCALE_META, localizePath } from '../lib/i18n/locales';
+  import { LOCALES, LOCALE_COOKIE, LOCALE_META, localizePath, type Locale } from '../lib/i18n/locales';
+
+  // An explicit pick outranks the browser's Accept-Language on later visits,
+  // otherwise choosing English would bounce straight back to /de or /fr.
+  function remember(code: Locale) {
+    document.cookie = `${LOCALE_COOKIE}=${code}; Path=/; Max-Age=31536000; SameSite=Lax`;
+  }
 </script>
 
 <nav class="language-switcher" aria-label={$t.ui.languageNav}>
@@ -14,6 +20,7 @@
           title={LOCALE_META[code].nativeName}
           aria-current={code === $locale ? 'page' : undefined}
           data-route
+          on:click={() => remember(code)}
         >
           <span aria-hidden="true">{code.toUpperCase()}</span>
           <span class="sr-only">{LOCALE_META[code].nativeName}</span>

@@ -5,6 +5,7 @@ import http from 'http';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { agentDetectionMiddleware } from './middleware/agent-detection.js';
+import { localeRedirectMiddleware } from './middleware/locale-negotiation.js';
 import { serveDossier } from './routes/dossier.js';
 import { agentPreview } from './routes/agent-preview.js';
 import { agentInsights, agentInsightsData } from './routes/agent-insights.js';
@@ -14,7 +15,7 @@ import { syncDoctrine } from './routes/sync-doctrine.js';
 import { logAgentVisit, initAnalyticsDb } from './middleware/analytics.js';
 import { registerRoute, mountRegisteredRoutes } from './lib/routes.js';
 import { resolvePageMeta, injectMetaTags, injectDoctrinePage, getIndexHtml, HOME_META, loadDoctrine } from './lib/og-meta.js';
-import { TRANSLATED_LOCALES, LOCALE_META, localizedAsset, parseLocalePath } from '../src/lib/i18n/locales.js';
+import { TRANSLATED_LOCALES, LOCALE_META, localizedAsset, parseLocalePath, negotiateLocale } from '../src/lib/i18n/locales.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -88,13 +89,16 @@ app.use('/.well-known', express.static(path.resolve(__dirname, '../public/.well-
 
 app.use(logAgentVisit);
 app.use(agentDetectionMiddleware);
+app.use(localeRedirectMiddleware);
 
 if (process.env.NODE_ENV === 'production') {
   const distPath = path.resolve(__dirname, '../dist');
 
   app.get(['/', ...TRANSLATED_LOCALES.map((l) => `/${l}`)], (req, res, next) => {
     if (res.locals.isAIAgent) {
-      return serveDossier(req, res, parseLocalePath(req.path).locale);
+      // Agents aren't redirected; on `/` they get the dossier in their Accept-Language instead.
+      const { locale } = parseLocalePath(req.path);
+      return serveDossier(req, res, req.path === '/' ? negotiateLocale(req.headers['accept-language']) ?? locale : locale);
     }
     res.setHeader('Cache-Control', 'no-cache, must-revalidate');
     const meta = resolvePageMeta(req.path) ?? HOME_META;
@@ -147,7 +151,9 @@ if (process.env.NODE_ENV === 'production') {
 
   app.get(['/', ...TRANSLATED_LOCALES.map((l) => `/${l}`)], (req, res, next) => {
     if (res.locals.isAIAgent) {
-      return serveDossier(req, res, parseLocalePath(req.path).locale);
+      // Agents aren't redirected; on `/` they get the dossier in their Accept-Language instead.
+      const { locale } = parseLocalePath(req.path);
+      return serveDossier(req, res, req.path === '/' ? negotiateLocale(req.headers['accept-language']) ?? locale : locale);
     }
     next();
   });

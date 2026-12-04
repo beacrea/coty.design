@@ -43,3 +43,28 @@ export function localizePath(path: string, locale: Locale): string {
 export function localizedAsset(file: string, locale: Locale): string {
   return locale === DEFAULT_LOCALE ? `/${file}` : `/${locale}/${file}`;
 }
+
+/** Cookie set when a visitor explicitly picks a language; outranks Accept-Language. */
+export const LOCALE_COOKIE = 'lang';
+
+/**
+ * Pick the best supported locale from an Accept-Language header (RFC 9110).
+ * Regional variants collapse to their language (`de-CH` → `de`, `fr-BE` → `fr`);
+ * q-weights are honored, ties keep header order, `q=0` excludes. Returns null
+ * when nothing supported is acceptable, so callers can fall back to English.
+ */
+export function negotiateLocale(header: string | undefined | null): Locale | null {
+  if (!header) return null;
+  const ranked = header
+    .split(',')
+    .map((part, index) => {
+      const [tag, ...params] = part.trim().split(';');
+      const q = params.map((p) => p.trim()).find((p) => p.startsWith('q='));
+      const weight = q ? Number(q.slice(2)) : 1;
+      return { lang: tag.trim().toLowerCase().split('-')[0], weight: Number.isFinite(weight) ? weight : 0, index };
+    })
+    .filter((e) => e.lang && e.weight > 0)
+    .sort((a, b) => b.weight - a.weight || a.index - b.index);
+  const hit = ranked.find((e) => isLocale(e.lang));
+  return hit ? (hit.lang as Locale) : null;
+}
