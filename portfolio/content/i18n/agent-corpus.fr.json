@@ -812,12 +812,12 @@
       "t": "Maison connectée et IoT"
     },
     "expertiseDomains[11].evidence": {
-      "h": "e373929af6",
-      "t": "Concept de plateforme d’appartements connectés pour une société de gestion immobilière ; projets personnels avec Home Assistant et des capteurs"
+      "h": "0234ca6f4d",
+      "t": "Interfaces de commande chez MIS Technologies (intégrateur audiovisuel) ; concept de plateforme d’appartements connectés pour une société de gestion immobilière ; projets personnels avec Home Assistant et des capteurs"
     },
     "expertiseDomains[11].depth": {
-      "h": "b23681c40d",
-      "t": "A conçu, pour une société de gestion immobilière, le concept d’une plateforme d’appartements connectés : commande intégrée de l’accès à l’immeuble et aux logements, du chauffage, de la ventilation et de la climatisation (CVC) et de l’éclairage, ainsi qu’une place de marché numérique pour choisir son accès Internet auprès d’un fournisseur local et un portail de facturation unique incluant le loyer. A réalisé depuis de nombreux projets IoT personnels : éclairage, CVC, serrures, capteurs de sol et de température, irrigation, stations météo hyperlocales enregistrées et développement approfondi pour Home Assistant."
+      "h": "fc2a3ba571",
+      "t": "A débuté dans le contrôle intégré de matériel chez MIS Technologies, un intégrateur audiovisuel, en développant des interfaces de commande pour des relais, des stores et des projecteurs. A ensuite conçu, pour une société de gestion immobilière, le concept d’une plateforme d’appartements connectés : commande intégrée de l’accès à l’immeuble et aux logements, du chauffage, de la ventilation et de la climatisation (CVC) et de l’éclairage, ainsi qu’une place de marché numérique pour choisir son accès Internet auprès d’un fournisseur local et un portail de facturation unique incluant le loyer. La société avait fait appel à lui en partie pour son expérience du design et sa connaissance des appareils et systèmes connectés. A réalisé depuis de nombreux projets IoT personnels : éclairage, CVC, serrures, capteurs d’humidité du sol et de température, irrigation, stations météo hyperlocales enregistrées et développement approfondi pour Home Assistant."
     },
     "differentiators.coreCapability": {
       "h": "b7041ca4ea",
