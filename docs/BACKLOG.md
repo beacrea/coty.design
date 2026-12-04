@@ -123,6 +123,38 @@ The text is fully understandable in Québec, but it reads as written from France
 - a recommendation (1 only, or 1 then 2) with a Québécois reader's review of about 30 representative strings (`npm run i18n -- review fr`, filtered);
 - an anglicism glossary decision recorded in `content/i18n/glossary.json`.
 
+### BL-005: Native-speaker review of the Spanish (`es`) locale
+
+**Priority:** P2
+**Scope:** `/portfolio`
+**Status:** Accepted (todo)
+**Added:** 2026-12-04
+
+**Description:**
+So far `/es` has been checked mechanically and by blind back-translation (`portfolio/content/i18n/reviews/2026-12-04-es.md`). Neither can confirm that the neutral register reads naturally to people on both sides of the Atlantic.
+Have two native speakers read it before `/es` is promoted widely:
+- one Latin American reader (Mexico or Colombia preferred, the largest neutral-Spanish markets);
+- one reader from Spain.
+
+**What they read** (about 60 strings, about 30 minutes each):
+- the homepage (`src/lib/i18n/catalogs/es.ts`): opener, bio, and what-I-do;
+- the doctrine overview, plus two claims in full: one statement-heavy (claim 4, *authority shift*) and one evidence-heavy (claim 5c, *broken bottom rung*);
+- the llms.txt summary and `canonicalBio`.
+Build the packet with `npm run i18n -- review es`, filtered to those keys.
+
+**Questions for them:**
+1. Does anything sound translated, regional, or foreign to them? For the Spain reader: do the Latin American forms (*costo*, *portafolio*, *videos*) grate, or just read as Latin American?
+2. Is the tone right for a senior professional profile: not boastful, not stiff?
+3. Do the English terms kept by the brief (*harness*, *prompt*, *skunkworks*, *context engineering*, the job titles) read as practitioner usage or as untranslated text?
+4. Are the numbers (26.08, 4 867, 26 %) and quotes (“…”) natural, or do they look wrong in their region?
+
+**Outcome:**
+- Fix any findings in the overlays and catalog. Promote recurring classes to `scripts/i18n-qa-rules.ts` or `glossary.json`.
+- Add an addendum to the es review record.
+- Revisit the "no derived `es-ES`" decision (ADR-005 §13) only if the Spain reader flags vocabulary that neutral choices can't solve.
+
+**Optional extension:** the same read for `de`, `fr` (including one Québécois reader, per BL-004), and `nl`, which have also only been reviewed by machine.
+
 ---
 
 ## Completed
