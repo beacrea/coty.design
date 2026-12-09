@@ -1341,7 +1341,7 @@
     },
     "claims[#claim-5d].challenges[0]": {
       "h": "215714c66b",
-      "t": "Die Arbeitslosigkeit von Hochschulabsolventen zeigt keinen Ausschlag (eine andere Größe als Einstellungsströme)"
+      "t": "Die Arbeitslosigkeit frischer Hochschulabsolventen zeigt keinen Ausschlag (eine andere Größe als Einstellungsströme)"
     },
     "claims[#claim-5d].challenges[1]": {
       "h": "a5c6e1d40f",
@@ -1369,7 +1369,7 @@
     },
     "claims[#claim-5d].observations[0].notes[1]": {
       "h": "262f6943aa",
-      "t": "**Einwand geprüft und eingegrenzt.** Fairlie & Wu finden im Sommer 2026 keinen Anstieg der Arbeitslosigkeit von Hochschulabsolventen, messen aber Arbeitslosigkeit, nicht Einstellungsströme; das Yale Budget Lab sieht keinen gesamtwirtschaftlichen Abdruck."
+      "t": "**Einwand geprüft und eingegrenzt.** Fairlie & Wu finden im Sommer 2026 keinen Anstieg der Arbeitslosigkeit frischer Hochschulabsolventen, messen aber Arbeitslosigkeit, nicht Einstellungsströme; das Yale Budget Lab sieht keinen gesamtwirtschaftlichen Abdruck."
     },
     "claims[#claim-5d].observations[0].notes[2]": {
       "h": "5bffdf2450",
@@ -1401,7 +1401,7 @@
     },
     "claims[#claim-5d].evidence[6].summary": {
       "h": "d333e0fa94",
-      "t": "US-Haushaltserhebung (CPS), Juni bis August 2026: Die Arbeitslosigkeit von Hochschulabsolventen lag bei 7,3 %, innerhalb der Spanne von 6,3–7,8 % der vier vorangegangenen Sommer, und die Interaktion mit der KI-Exposition ist nicht signifikant. Gemessen wird Arbeitslosigkeit, nicht Einstellungsströme; die Autoren warnen, spätere Jahrgänge könnten stärker betroffen sein."
+      "t": "US-Haushaltserhebung (CPS), Juni bis August 2026: Die Arbeitslosigkeit frischer Hochschulabsolventen lag bei 7,3 %, innerhalb der Spanne von 6,3–7,8 % der vier vorangegangenen Sommer, und die Interaktion mit der KI-Exposition ist nicht signifikant. Gemessen wird Arbeitslosigkeit, nicht Einstellungsströme; die Autoren warnen, spätere Jahrgänge könnten stärker betroffen sein."
     },
     "claims[#claim-5d].evidence[7].summary": {
       "h": "89e75695ff",
@@ -1597,7 +1597,7 @@
     },
     "claims[#claim-6a].evidence[23].summary": {
       "h": "a8dcd0dccb",
-      "t": "487 belegte Agent-Vorfälle (2022–2026): In 81 von 336 Einträgen, in denen ein generativer Agent handelte, trat ein Schaden ein, darunter 92 Sicherheitsfehler ohne Angreifer. Beschreibt die Sammlung, nicht das Risiko im Einsatz."
+      "t": "487 belegte Agent-Vorfälle (2022–2026): In 81 von 336 Einträgen, in denen ein generativer Agent handelte, trat ein Schaden ein, darunter 92 Fehler der Betriebssicherheit ohne Angreifer. Beschreibt die Sammlung, nicht das Risiko im Einsatz."
     },
     "claims[#claim-6a].evidence[24].summary": {
       "h": "fa863db517",

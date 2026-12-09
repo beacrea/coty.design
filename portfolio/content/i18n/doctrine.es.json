@@ -101,7 +101,7 @@
     },
     "claims[#claim-1].observations[0].notes[0]": {
       "h": "4769965e32",
-      "t": "**Contraseñal retirada.** El estudio de seguimiento de METR de febrero de 2026 califica de poco fiable su propio resultado de 2025 (una ralentización) y estima que a comienzos de 2026 los desarrolladores trabajaban más rápido; el ensayo aleatorizado pasa a considerarse contextual."
+      "t": "**Se retira la señal en contra.** El estudio de seguimiento de METR de febrero de 2026 califica de poco fiable su propio resultado de 2025 (una ralentización) y estima que a comienzos de 2026 los desarrolladores trabajaban más rápido; el ensayo aleatorizado pasa a considerarse contextual."
     },
     "claims[#claim-1].observations[0].notes[1]": {
       "h": "5c053b94d6",
@@ -233,7 +233,7 @@
     },
     "claims[#claim-1].evidence[22].summary": {
       "h": "bcaf4dd983",
-      "t": "Seguimiento del ensayo de METR de 2025 (57 desarrolladores, más de 800 tareas): desarrolladores que repiten, −18 % de tiempo por tarea (IC del 95 %: de −38 % a +9 %); desarrolladores nuevos, −4 %. METR considera poco fiable la señal porque entre el 30 y el 50 % de los participantes retuvo tareas que no quería hacer sin IA, y está rediseñando el estudio. La ralentización de 2025 deja de contar como contraseñal."
+      "t": "Seguimiento del ensayo de METR de 2025 (57 desarrolladores, más de 800 tareas): desarrolladores que repiten, −18 % de tiempo por tarea (IC del 95 %: de −38 % a +9 %); desarrolladores nuevos, −4 %. METR considera poco fiable la señal porque entre el 30 y el 50 % de los participantes retuvo tareas que no quería hacer sin IA, y está rediseñando el estudio. La ralentización de 2025 deja de contar como señal en contra."
     },
     "claims[#claim-1].evidence[23].summary": {
       "h": "8fddbb18f9",
@@ -1021,11 +1021,11 @@
     },
     "claims[#claim-5a].evidence[12].summary": {
       "h": "9eb0dd9591",
-      "t": "El 71 % del aumento de las ofertas de software en EE. UU. entre mayo de 2025 y mayo de 2026 correspondió a puestos sénior y el 37 % a puestos con IA en el título; las ofertas de software siguen un 27.5 % por debajo de los niveles previos a la pandemia."
+      "t": "El 71 % del aumento de las ofertas de software en EE. UU. entre mayo de 2025 y mayo de 2026 correspondió a puestos sénior y el 37 % a puestos con IA en el título; las ofertas de software siguen alrededor de un 27.5 % por debajo de los niveles previos a la pandemia."
     },
     "claims[#claim-5a].evidence[13].summary": {
       "h": "42ee5218f0",
-      "t": "Las startups nacidas con IA serían un 25 % más pequeñas y medio nivel más planas, con una proporción de personal de nivel inicial y de mandos un 15 % menor. Cifras confirmadas solo por la prensa; el artículo original aún no se ha revisado."
+      "t": "Las startups nacidas con IA serían alrededor de un 25 % más pequeñas y medio nivel más planas, con una proporción de personal de nivel inicial y de mandos cerca de un 15 % menor. Cifras confirmadas solo por la prensa; el artículo original aún no se ha revisado."
     },
     "claims[#claim-5a].evidence[14].summary": {
       "h": "a2ba589dac",
@@ -1113,7 +1113,7 @@
     },
     "claims[#claim-5b].observations[0].notes[2]": {
       "h": "1670dbe3af",
-      "t": "**Objeción revisada.** El Yale Budget Lab no encuentra una perturbación clara en el conjunto de la economía. Aún no existe un análisis específico de grandes empresas o sectores regulados; ese es el próximo objetivo de evidencia."
+      "t": "**Objeción examinada.** El Yale Budget Lab no encuentra una perturbación clara en el conjunto de la economía. Aún no existe un análisis específico de grandes empresas o sectores regulados; ese es el próximo objetivo de evidencia."
     },
     "claims[#claim-5b].observations[1].notes[0]": {
       "h": "0259be42ee",
@@ -1369,7 +1369,7 @@
     },
     "claims[#claim-5d].observations[0].notes[1]": {
       "h": "262f6943aa",
-      "t": "**Objeción revisada y acotada.** Fairlie & Wu no encuentran un repunte del desempleo de los recién graduados en el verano de 2026, pero miden desempleo, no flujos de contratación; el Yale Budget Lab no ve una huella agregada."
+      "t": "**Objeción examinada y acotada.** Fairlie & Wu no encuentran un repunte del desempleo de los recién graduados en el verano de 2026, pero miden desempleo, no flujos de contratación; el Yale Budget Lab no ve una huella agregada."
     },
     "claims[#claim-5d].observations[0].notes[2]": {
       "h": "5bffdf2450",
@@ -1389,7 +1389,7 @@
     },
     "claims[#claim-5d].evidence[3].summary": {
       "h": "9eb0dd9591",
-      "t": "El 71 % del aumento de las ofertas de software en EE. UU. entre mayo de 2025 y mayo de 2026 correspondió a puestos sénior y el 37 % a puestos con IA en el título; las ofertas de software siguen un 27.5 % por debajo de los niveles previos a la pandemia."
+      "t": "El 71 % del aumento de las ofertas de software en EE. UU. entre mayo de 2025 y mayo de 2026 correspondió a puestos sénior y el 37 % a puestos con IA en el título; las ofertas de software siguen alrededor de un 27.5 % por debajo de los niveles previos a la pandemia."
     },
     "claims[#claim-5d].evidence[4].summary": {
       "h": "26d686241b",
@@ -1645,7 +1645,7 @@
     },
     "claims[#claim-6b].challenges[1]": {
       "h": "c451faca0f",
-      "t": "Los agentes que vigilan pueden desactivar los puntos de control en tiempo de ejecución"
+      "t": "Los propios agentes vigilados pueden desactivar los puntos de control en tiempo de ejecución"
     },
     "claims[#claim-6b].evaluationCriteria[0]": {
       "h": "616c2e40c2",
@@ -1661,7 +1661,7 @@
     },
     "claims[#claim-6b].observations[0].notes[1]": {
       "h": "28b4581206",
-      "t": "**Objeción revisada.** En 192 sesiones reales con agentes de uso de computadora, ninguna estrategia de supervisión se impuso de forma fiable, y la aprobación previa del plan redujo después la atención: debilita las aprobaciones previas sin mostrar que los puntos de control continuos sean mejores."
+      "t": "**Objeción examinada.** En 192 sesiones reales con agentes de uso de computadora, ninguna estrategia de supervisión se impuso de forma fiable, y la aprobación previa del plan redujo después la atención: debilita las aprobaciones previas sin mostrar que los puntos de control continuos sean mejores."
     },
     "claims[#claim-6b].observations[0].notes[2]": {
       "h": "0c293b59d8",

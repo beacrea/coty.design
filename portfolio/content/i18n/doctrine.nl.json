@@ -489,7 +489,7 @@
     },
     "claims[#claim-2b].observations[0].notes[2]": {
       "h": "e166fb4ce9",
-      "t": "Het verschil van 8 keer zoveel commits dat Octoverse ziet bij repositories met agentconfiguratiebestanden is correlatie: actieve projecten voegen die eerder toe."
+      "t": "Het verschil van 8 keer zoveel commits dat Octoverse ziet bij repositories met agentconfiguratiebestanden is correlatie: actieve projecten voegen die vaker toe."
     },
     "claims[#claim-2b].evidence[0].summary": {
       "h": "b218c8cff8",
@@ -497,7 +497,7 @@
     },
     "claims[#claim-2b].evidence[1].summary": {
       "h": "d56101b502",
-      "t": "Van 22.854 repositories met minstens 1.000 sterren bevat 26,3% instructiebestanden voor agents, bij de meest bekeken 59,6%; 74,0% van de instructies geeft geen reden. De ontologische laag wordt snel en dun geschreven."
+      "t": "Van 22.854 repositories met minstens 1.000 sterren bevat 26,3% instructiebestanden voor agents, bij de repositories met de meeste sterren 59,6%; 74,0% van de instructies geeft geen reden. De ontologische laag wordt snel en dun geschreven."
     },
     "claims[#claim-2b].evidence[2].summary": {
       "h": "dff9250e55",
