@@ -4,7 +4,7 @@
     {
       "check": "numbers",
       "locale": "nl",
-      "key": "doctrine.claims[#claim-2].observations[0].notes[0]",
+      "key": "doctrine.claims[#claim-2a].observations[1].notes[0]",
       "value": "5",
       "reason": "\"~50% lower cost\" is rendered as \"ongeveer de helft van de kosten\" (about half the cost): same quantity, written in words."
     },
