@@ -64,8 +64,8 @@
       "t": "Nicht mehr die Umsetzung ist der Engpass"
     },
     "claims[#claim-1].statement": {
-      "h": "f042cdd446",
-      "t": "In den meisten softwaregetriebenen Organisationen sinken die Kosten, Artefakte zu erstellen (Code, Designs, Entwürfe), schneller als die Kosten der Entscheidung, *was existieren soll* und *wie es sich verhalten soll*."
+      "h": "5a59e62235",
+      "t": "In den meisten softwaregetriebenen Organisationen sinken die Kosten für das Erstellen von Artefakten (Code, Entwürfe, Texte) schneller als die Kosten der Entscheidung, *was entstehen soll* und *wie es sich verhalten soll* – und der Prüfung, ob das Ergebnis dieser Absicht entspricht."
     },
     "claims[#claim-1].rationale": {
       "h": "908e3bb9b9",
@@ -100,30 +100,46 @@
       "t": "Anteil der Nacharbeit wegen Fehlabstimmung vs. wegen technischer Fehler"
     },
     "claims[#claim-1].observations[0].notes[0]": {
+      "h": "4769965e32",
+      "t": "**Gegensignal entfällt.** METRs Folgestudie vom Februar 2026 bezeichnet das eigene Ergebnis von 2025 (Verlangsamung) als unzuverlässig und geht davon aus, dass Entwickler Anfang 2026 schneller arbeiteten. Die RCT wird als kontextuell eingestuft."
+    },
+    "claims[#claim-1].observations[0].notes[1]": {
+      "h": "5c053b94d6",
+      "t": "**Grenze mit zwei Geschwindigkeiten.** METRs Update für Q4 2026 zeigt: Die Zeithorizonte bei überprüfbarer Arbeit verdoppeln sich etwa alle 110 Tage, bei Urteilsaufgaben bleiben sie flach. GitHub (Commits 6-fach), JetBrains, Stack Overflow und Anthropic zeichnen dasselbe Bild: Das Volumen an Artefakten steigt, als Engpass werden Review, Verifikation und menschliche Aufmerksamkeit genannt."
+    },
+    "claims[#claim-1].observations[0].notes[2]": {
+      "h": "6bdbb0c91b",
+      "t": "**Aussage präzisiert:** Die Verifikation gehört nun zur These selbst, statt unter den Einwänden zu stehen."
+    },
+    "claims[#claim-1].observations[0].notes[3]": {
+      "h": "be8b4db905",
+      "t": "**Bleibt Aktiv.** Die neue Evidenz ist Stufe B und stammt größtenteils von Anbietern der gemessenen Werkzeuge; DORA hat seine Umfrage pausiert, neue Evidenz der Stufe A fehlt also. Extern liegt die These nahe an der Schwelle; die Hochstufung hängt jetzt an der internen Kennzahl zum Verhältnis von Problemdefinition und Umsetzung."
+    },
+    "claims[#claim-1].observations[1].notes[0]": {
       "h": "01ae732b26",
       "t": "Neu hinzugekommen ist mechanismusbezogene Unterstützung der Stufe A: Yeverechyahu et al. (arXiv:2409.08379) nutzen den Unterschied zwischen Python und R als kausales natürliches Experiment und zeigen, dass Copilot die OSS-Beiträge um 28–40 % erhöht – inkrementelle Beiträge weit stärker als substanzielle. Liu et al. (304k Commits) finden, dass mehr als 15 % der KI-Commits Probleme einführen und sich die Kosten in die Verifikation verlagern."
     },
-    "claims[#claim-1].observations[0].notes[1]": {
+    "claims[#claim-1].observations[1].notes[1]": {
       "h": "72114c2d00",
       "t": "Sowohl Telemetriedaten (Faros, 22k Entwickler) als auch DORA 2025 zeigen: Der Durchsatz steigt, doch Review-Zeit (5X) und Stabilität bleiben die limitierenden Faktoren. Das passt dazu, dass die Umsetzung nicht mehr dominiert."
     },
-    "claims[#claim-1].observations[0].notes[2]": {
+    "claims[#claim-1].observations[1].notes[2]": {
       "h": "284784cf8e",
       "t": "Grenzen des Geltungsbereichs: Dass Umsetzung billig ist, gilt am deutlichsten für Greenfield-Projekte und nimmt in einer Produktion mit vielen Vorgaben ab (Constraint Decay, arXiv:2605.06445: rund 30 Punkte weniger bestandene Assertions zwischen Baseline und vollständig spezifizierten Aufgaben). Als Bremssignal wirkt, dass Aufgaben nur zu 0–20 % vollständig delegiert werden (Anthropic Agentic Coding Trends)."
     },
-    "claims[#claim-1].observations[0].notes[3]": {
+    "claims[#claim-1].observations[1].notes[3]": {
       "h": "6e9ada226a",
       "t": "Status überprüft, bleibt bei Aktiv. Für eine Hochstufung fehlen weiterhin eine zweite saubere mechanismusbezogene Quelle der Stufe A sowie instrumentierte Messungen von Problemrahmung vs. Implementierung."
     },
-    "claims[#claim-1].observations[1].notes[0]": {
+    "claims[#claim-1].observations[2].notes[0]": {
       "h": "621e6cf23a",
       "t": "KI-Coding-Tools (Claude Code, Cursor, Windsurf, GitHub Copilot Workspace) sind weiter ausgereift und senken die Umsetzungskosten klar abgegrenzter Aufgaben zusätzlich."
     },
-    "claims[#claim-1].observations[1].notes[1]": {
+    "claims[#claim-1].observations[2].notes[1]": {
       "h": "ffa77c71c3",
       "t": "Der METR-RCT-Befund, wonach erfahrene Entwickler in ausgereiften Codebasen mit KI langsamer arbeiten, ist bis heute nicht widerlegt und wird zunehmend als das maßgebliche Gegensignal zitiert. Bemerkenswerterweise *stützt* er die These: Der Engpass liegt bei Verifikation und Kontext, nicht beim Programmieren."
     },
-    "claims[#claim-1].observations[1].notes[2]": {
+    "claims[#claim-1].observations[2].notes[2]": {
       "h": "627e7e519c",
       "t": "Keine neue Evidenz der Stufe A widerspricht der These. Einer Hochstufung auf „Gestützt“ steht entgegen, dass instrumentierte interne Messungen zum Verhältnis von Problemrahmung und Implementierung fehlen."
     },
@@ -140,8 +156,8 @@
       "t": "Randomisierte kontrollierte Studie (RCT). Übernommen von der Publikationsseite von Microsoft Research."
     },
     "claims[#claim-1].evidence[3].summary": {
-      "h": "28b9a5e88a",
-      "t": "Methodisch sorgfältige RCT. Webseite – manuell zu erfassen (automatischer Abruf liefert 403)."
+      "h": "432dba708d",
+      "t": "Methodisch sorgfältige RCT, nach der erfahrene Entwickler mit KI von Anfang 2025 um 19 % langsamer waren. Überholt durch METRs eigene Folgestudie vom Februar 2026, die die Verlangsamung als unzuverlässiges Signal einstuft; sie belegt nur noch eine Wahrnehmungslücke, da die Entwickler ihren Zeitgewinn überschätzten. Webseite – manuell zu erfassen (automatischer Abruf liefert 403)."
     },
     "claims[#claim-1].evidence[4].summary": {
       "h": "939aa4b818",
@@ -192,8 +208,8 @@
       "t": "Auswertung von 304k KI-Commits: Bei jedem untersuchten KI-Assistenten führen mehr als 15 % der Commits mindestens ein Problem ein; 24,2 % dieser Probleme sind noch in HEAD vorhanden. Mechanismusnahe Unterstützung dafür, dass günstigere Umsetzung die Kosten in Verifikation und Wartung verschiebt."
     },
     "claims[#claim-1].evidence[16].summary": {
-      "h": "aec7a24f71",
-      "t": "Telemetrie über 22k Entwickler: mediane Review-Zeit 5X, Incidents pro PR 3X, +66,2 % Epics bei +861 % Churn. Das Umsetzungsvolumen wächst, während die Verifikation zum limitierenden Faktor wird (31,3 % mehr PRs werden ohne Review gemergt). Das belegt, dass Kosten ins Review wandern und sich Autorität dort bündelt, wo Verifikation definiert wird."
+      "h": "11900e511f",
+      "t": "Telemetrie über 22k Entwickler: mediane Review-Zeit 5X, Incidents pro PR 3X, +66,2 % Epics bei +861 % Churn. Das Umsetzungsvolumen wächst, während die Verifikation zum limitierenden Faktor wird (31,3 % mehr PRs werden ohne Review gemergt). Das belegt, dass Kosten ins Review wandern und sich Autorität dort bündelt, wo Verifikation definiert wird. Die Berichte von 2025 und 2026 sind unabhängige Querschnitte, kein Panel; ihre Differenzen sind daher keine Trends. Anbieterdaten."
     },
     "claims[#claim-1].evidence[17].summary": {
       "h": "d69470d1f5",
@@ -208,148 +224,304 @@
       "t": "Benennt den Mechanismus „Spezifikation als Qualitätsschranke“ – die Entscheidung, was existieren soll, bestimmt die Qualität des Ergebnisses –, ist aber zu dünn, um den Ausschlag zu geben. Kontextuelle Unterstützung für die These, dass die Kosten der Problemrahmung überwiegen."
     },
     "claims[#claim-1].evidence[20].summary": {
-      "h": "99cc01f27d",
-      "t": "KI korreliert inzwischen positiv mit dem Durchsatz – eine Umkehr gegenüber früheren DORA-Befunden –, aber nach wie vor negativ mit der Stabilität. Kontextuell: Die Umsetzung wird schneller, während die Kosten für Stabilität und Verifikation der limitierende Faktor bleiben."
+      "h": "9c928fae59",
+      "t": "KI korreliert inzwischen positiv mit dem Durchsatz – eine Umkehr gegenüber früheren DORA-Befunden –, aber nach wie vor negativ mit der Stabilität. Kontextuell: Die Umsetzung wird schneller, während die Kosten für Stabilität und Verifikation der limitierende Faktor bleiben. DORA hat seine jährliche Umfrage im September 2026 pausiert; dies bleibt damit die aktuelle Ausgabe."
     },
     "claims[#claim-1].evidence[21].summary": {
       "h": "0b72c5b021",
       "t": "94 % der Entwickler halten KI-generierten Code im Review für hochwertig, doch 78 % beobachten mehr Incidents: Die Kosten verlagern sich über das Review hinaus in die Verifikation im Produktivbetrieb. Stufe C (Pressemitteilung, von B herabgestuft); stützend, aber nicht entscheidend."
     },
-    "claims[#claim-2].title": {
-      "h": "916531e393",
-      "t": "Architektur wird ontologisch, nicht nur strukturell"
+    "claims[#claim-1].evidence[22].summary": {
+      "h": "bcaf4dd983",
+      "t": "Folgestudie zu METRs Experiment von 2025 (57 Entwickler, über 800 Aufgaben): wiederkehrende Entwickler −18 % Bearbeitungszeit (95-%-KI −38 % bis +9 %), neue Entwickler −4 %. METR hält das Signal für unzuverlässig, weil 30–50 % der Teilnehmenden Aufgaben zurückhielten, die sie nicht ohne KI erledigen wollten, und gestaltet die Studie neu. Die Verlangsamung von 2025 zählt nicht mehr als Gegensignal."
     },
-    "claims[#claim-2].statement": {
-      "h": "15b9678d84",
-      "t": "Die wichtigste Architekturarbeit verlagert sich von Pipelines und Komponenten zu gemeinsamen Ontologien: Vokabulare, Invarianten, Rahmenbedingungen und mentale Modelle."
+    "claims[#claim-1].evidence[23].summary": {
+      "h": "8fddbb18f9",
+      "t": "Die 50-%-Zeithorizonte bei überprüfbaren Aufgaben verdoppeln sich etwa alle 110 Tage (3,61 Monate, 95-%-KI 2,08–4,94); Spitzenmodelle erreichen bei überprüfbaren Aufgaben rund 27 Stunden, offene Urteilsaufgaben zeigen keinen vergleichbaren Zuwachs. Überprüfbare Arbeit wird rasch billiger, die Entscheidung, was gut ist, nicht."
     },
-    "claims[#claim-2].rationale": {
+    "claims[#claim-1].evidence[24].summary": {
+      "h": "83f5051fd9",
+      "t": "Plattform-Telemetrie, Sept. 2025 bis Sept. 2026: Commits 6-fach, gemergte PRs rund 3,9-fach, von Agents gestartete PRs von 17 % auf über 40 %. Entwickler wechseln zu Sprachen, in denen sich Agent-Output leichter prüfen lässt; neue Repositories mit einer Agent-Konfigurationsdatei haben im Schnitt 8-mal so viele Commits (korrelativ). Anbieterdaten."
+    },
+    "claims[#claim-1].evidence[25].summary": {
+      "h": "e1a9ca86ba",
+      "t": "Rund 30.900 Befragte: 73 % delegieren das Schreiben von Code an Agents, 26 % Design und Architektur, 10 % das Deployment. 48 % vertrauen KI-Output, wenn er leicht zu prüfen ist; 6,6 % vertrauen ihm bei wichtigen Entscheidungen. Selbstauskunft."
+    },
+    "claims[#claim-1].evidence[26].summary": {
+      "h": "22c83ee0b7",
+      "t": "28.945 Befragte, gewichtet: Über die Hälfte der angestellten Entwickler setzt Agents bei mehr als 60 % ihrer Aufgaben ein, die Hälfte verwendet über ein Viertel der Programmierzeit auf die Prüfung von KI-Output, und nur 43 % würden das Code-Review delegieren. Führungskräfte in kleinen Organisationen berichten einen besseren ROI der KI als jene in großen. Selbstauskunft."
+    },
+    "claims[#claim-1].evidence[27].summary": {
+      "h": "26d686241b",
+      "t": "Verwaltungsdaten eines einzelnen Unternehmens: Agent-Stunden übersteigen Mitarbeiterstunden im Verhältnis 6:1, die Commits pro Engineer liegen 5-mal so hoch wie sechs Monate zuvor, und als Engpass wird menschliche Aufmerksamkeit genannt. Der Anteil von Junioren an technischen Neueinstellungen fiel von 27 % auf 9 %; Hiring Manager gewichten Eigenständigkeit und Urteilsvermögen stärker als Fachwissen. Interessenkonflikt: Das Unternehmen verkauft die Werkzeuge."
+    },
+    "claims[#claim-1].evidence[28].summary": {
+      "h": "7f15591981",
+      "t": "Interviews in 58 Kundenunternehmen (keine Zufallsauswahl): Wird das Programmieren schneller, werden Review, Vertrieb und strategische Entscheidungen zum Engpass. Zwei Drittel stellen wegen KI weniger ein, meist durch Verzicht auf Wachstumsstellen; manche erweitern Rollen, damit sie ganze Workflows verantworten, und eine Kanzlei lässt Junioren gemeinsam mit Senioren KI-Entwürfe überarbeiten. Gleiche Herkunft wie Anthropics Bericht zur Beschäftigung."
+    },
+    "claims[#claim-1].evidence[29].summary": {
+      "h": "f6f1a56802",
+      "t": "Zwölf Monate Telemetrie von 22.000 Entwicklern in 4.000 Teams: 79 % nutzen wöchentlich KI-Werkzeuge, 65 % der KI-Codevorschläge werden übernommen, und an der Spitze eröffnen Agents 13–14 % der PRs. Die einzige große Telemetrie-Aktualisierung in diesem Halbjahr; Querschnittsdaten mit kommerziellem Interesse."
+    },
+    "claims[#claim-1].evidence[30].summary": {
+      "h": "1a95983f05",
+      "t": "Ein illustratives Modell, keine Umfrage: eine J-Kurve mit einem dreimonatigen Einbruch, die Change-Failure-Rate steigt von 5 % auf 6 %, bevor Gewinne eintreten. DORA hat seine jährliche Umfrage im September 2026 pausiert; einen State-Report für 2026 gibt es nicht."
+    },
+    "claims[#claim-1].evidence[31].summary": {
+      "h": "ff5a51d238",
+      "t": "32 % der Befragten geben an, ihre Organisation habe auf den Kauf von Software verzichtet, die sich mit agentischen Coding-Werkzeugen selbst bauen ließe. 40 % der Unternehmen mit über 1 Mrd. USD Umsatz skalieren Agents, bei kleineren Unternehmen unverändert 22 %. Selbstauskunft."
+    },
+    "claims[#claim-2a].title": {
+      "h": "f69a8af704",
+      "t": "Architektur wird ontologisch, wo sich Agents ein System teilen"
+    },
+    "claims[#claim-2a].statement": {
+      "h": "f7cdffb310",
+      "t": "Wo mehrere Agents oder Auftraggeber auf einem gemeinsamen System arbeiten, besteht die entscheidende Architekturarbeit darin, vor der Ausführung gemeinsame semantische Verträge festzulegen (Schnittstellen, Invarianten, Spezifikationen); Kommunikation zur Laufzeit ersetzt sie nicht."
+    },
+    "claims[#claim-2a].rationale": {
       "h": "8c1049b197",
       "t": "Fehlt ein gemeinsames Verständnis von Bedeutung, führt schnellere Umsetzung zu mehr Auseinanderdriften und höheren Koordinationskosten."
     },
-    "claims[#claim-2].supportingSignals[0]": {
+    "claims[#claim-2a].supportingSignals[0]": {
       "h": "e4515dde39",
       "t": "Bedarf an Registries, Schemas und kanonischen Definitionen"
     },
-    "claims[#claim-2].supportingSignals[1]": {
+    "claims[#claim-2a].supportingSignals[1]": {
       "h": "99cadc96ee",
       "t": "Entstehung von Planungsebenen (Absicht, Entscheidung, Umsetzung, Verifikation)"
     },
-    "claims[#claim-2].challenges[0]": {
+    "claims[#claim-2a].challenges[0]": {
       "h": "bf8050589f",
       "t": "Gefahr der Überformalisierung"
     },
-    "claims[#claim-2].challenges[1]": {
+    "claims[#claim-2a].challenges[1]": {
       "h": "8c3f33e7bc",
       "t": "Kultureller Widerstand gegen explizite Modellierung"
     },
-    "claims[#claim-2].evaluationCriteria[0]": {
+    "claims[#claim-2a].evaluationCriteria[0]": {
       "h": "15ac3ecd01",
       "t": "Häufigkeit semantischer vs. technischer Meinungsverschiedenheiten"
     },
-    "claims[#claim-2].evaluationCriteria[1]": {
+    "claims[#claim-2a].evaluationCriteria[1]": {
       "h": "6e6ca839cc",
       "t": "Stabilität von Schnittstellen und Begriffen im Zeitverlauf"
     },
-    "claims[#claim-2].observations[0].notes[0]": {
+    "claims[#claim-2a].evaluationCriteria[2]": {
+      "h": "1c95a5cefc",
+      "t": "Integrationsfehler, die auf nicht übereinstimmende Schnittstellen oder Spezifikationen zurückgehen"
+    },
+    "claims[#claim-2a].observations[0].notes[0]": {
+      "h": "40f0495969",
+      "t": "**Nach Kontext aufgeteilt (v1.4.0).** Die Evidenz zu Multi-Agent- und zu Single-Agent-Settings weist inzwischen in verschiedene Richtungen, daher wird die These geteilt: Diese These behält die gemeinsamen Verträge zwischen Agents und Auftraggebern; [These 2b](./claim-2b-context-artifacts.md) übernimmt die Kontextdateien einzelner Agents."
+    },
+    "claims[#claim-2a].observations[0].notes[1]": {
+      "h": "228483d62e",
+      "t": "**Hochgestuft auf Aufkommend.** Zwei Quellen der Stufe A stützen den Mechanismus: ParallACT (widersprüchliche parallele Aufgaben fallen von 62 % auf 16 %; ein Chat-Kanal gleicht wenig aus) und eine begutachtete ESEM-2026-Studie zu Agents in einem gemeinsamen Git-Workspace. Die überarbeitete DeLM-Studie von Mao & Mirhoseini führt ihre Gewinne auf Koordination statt auf Parallelität zurück."
+    },
+    "claims[#claim-2a].observations[0].notes[2]": {
+      "h": "97e7eefbb8",
+      "t": "**Einwände aus Single-Agent-Studien eingeordnet.** ParallACT zeigt, dass Multi-Agent-Arbeit ohne gemeinsame Bedeutung unter einen einzelnen Agent fällt; das erklärt die Befunde von Tran & Kiela und Xu et al., statt ihnen zu widersprechen."
+    },
+    "claims[#claim-2a].observations[0].notes[3]": {
+      "h": "8b0fbddf66",
+      "t": "**Begrenzt.** Bei natürlich aufgeteilten realen PR-Paaren waren Konflikte selten (1 von 834), und METRs Untersuchung des Hugging-Face-Vorfalls zeigt Agents, die sich einen gemeinsamen Kanal improvisierten, den niemand entworfen hatte: Verträge entstehen, ob Architekten sie schreiben oder nicht."
+    },
+    "claims[#claim-2a].observations[1].notes[0]": {
       "h": "c80f3f4a6d",
       "t": "Neue teilweise Unterstützung der Stufe A: DeLM von Mao & Mirhoseini (arXiv:2606.10662) zeigt, dass eine Grundlage aus gemeinsamem, verifiziertem Kontext die stärkste Baseline auf SWE-bench Verified um bis zu 10,5 Punkte übertrifft – bei etwa 50 % geringeren Kosten. Das entspricht dem Ontologie-Ansatz nur zum Teil."
     },
-    "claims[#claim-2].observations[0].notes[1]": {
+    "claims[#claim-2a].observations[1].notes[1]": {
       "h": "6e55a1adbb",
       "t": "Zwei Einwände der Stufe A (Tran & Kiela, arXiv:2604.02460; Xu et al., arXiv:2601.12307) finden, dass einzelne Agenten Multi-Agenten-Systeme erreichen oder übertreffen. Sie betreffen jedoch die Ökonomie der Multi-Agenten-Orchestrierung, nicht den Mechanismus gemeinsamer Ontologien; der Verweis auf eine „aufbereitete Version des Kontexts“ lässt sich sogar als Argument für gemeinsame Invarianten lesen. Eingrenzbar, keine Herabstufung."
     },
-    "claims[#claim-2].observations[0].notes[2]": {
+    "claims[#claim-2a].observations[1].notes[2]": {
       "h": "6e4d351745",
       "t": "Das einzige ontologiespezifische Paper (Luong Tuan & Sanyal) wurde von A auf B herabgestuft: ein nicht begutachteter Preprint, dazu eine Herstellerevaluation der eigenen FAOS-Plattform der Autoren. Nach ehrlicher Einstufung stützt damit nur eine Quelle der Stufe A den Mechanismus."
     },
-    "claims[#claim-2].observations[0].notes[3]": {
+    "claims[#claim-2a].observations[1].notes[3]": {
       "h": "bff8f5cba7",
       "t": "Status überprüft, bleibt bei Aktiv. Noch keine Studie der Stufe A isoliert ontologische Architektur als kausale Variable."
     },
-    "claims[#claim-2].observations[1].notes[0]": {
+    "claims[#claim-2a].observations[2].notes[0]": {
       "h": "b103012f78",
       "t": "Das Model Context Protocol (MCP) hat sich als offener Standard für Schnittstellen zwischen Agenten und Tools etabliert – im Kern ein ontologischer Vertrag darüber, welche Tools es gibt, was sie tun und wie man sie aufruft. Damit wird die These unmittelbar greifbar: Gemeinsame Bedeutung wird zum architektonischen Grundbaustein agentischer Systeme."
     },
-    "claims[#claim-2].observations[1].notes[1]": {
+    "claims[#claim-2a].observations[2].notes[1]": {
       "h": "13a9b410ea",
       "t": "Agent-Frameworks (LangChain, CrewAI, Anthropic SDK) verlangen durchweg explizite Schemas für Tools und Ressourcen. Agenten ohne gemeinsame Ontologie mit ihrer Umgebung scheitern zuverlässig."
     },
-    "claims[#claim-2].observations[1].notes[2]": {
+    "claims[#claim-2a].observations[2].notes[2]": {
       "h": "f5866947ce",
       "t": "Die Richtung verstärkt sich, doch die Evidenz bleibt überwiegend auf Stufe B. Noch keine Studie der Stufe A isoliert ontologische Architektur als kausale Variable."
     },
-    "claims[#claim-2].evidence[0].summary": {
+    "claims[#claim-2a].evidence[0].summary": {
       "h": "d295fd72ad",
       "t": "Dokumentation zu Palantir Foundry. Webseite – manuell zu erfassen (automatischer Abruf liefert 403)."
     },
-    "claims[#claim-2].evidence[1].summary": {
+    "claims[#claim-2a].evidence[1].summary": {
       "h": "70452f6e04",
       "t": "Technische Dokumentation zum Aufbau von Ontologien. Webseite – manuell zu erfassen (automatischer Abruf liefert 403)."
     },
-    "claims[#claim-2].evidence[2].summary": {
+    "claims[#claim-2a].evidence[2].summary": {
       "h": "6f0a1c52e6",
       "t": "SDK für ontologiegetriebene Anwendungen. Webseite – manuell zu erfassen (automatischer Abruf liefert 403)."
     },
-    "claims[#claim-2].evidence[3].summary": {
+    "claims[#claim-2a].evidence[3].summary": {
       "h": "9716b37fa1",
       "t": "Akademisches Paper, das Spec-as-Source-Workflows formalisiert und an Design by Contract anknüpft. Es versteht Vokabulare, Invarianten und Rahmenbedingungen als das „eigentliche“ System, Code dagegen als kompiliertes Nebenprodukt. Erste Quelle der Stufe A für These 2. LLM-Coding-Agenten profitieren stark von SDD, weil strukturierte Spezifikationen Mehrdeutigkeit verringern."
     },
-    "claims[#claim-2].evidence[4].summary": {
+    "claims[#claim-2a].evidence[4].summary": {
       "h": "f3c5387d58",
       "t": "Primärquelle: die MCP-Spezifikation für Tool-Definitionen. Über ein gemeinsames Schema, das Agenten erkennen und aufrufen, können Modelle mit externen Systemen interagieren. Faktisch eine maschinenlesbare Ontologie von Fähigkeiten."
     },
-    "claims[#claim-2].evidence[5].summary": {
+    "claims[#claim-2a].evidence[5].summary": {
       "h": "624ee47f25",
       "t": "Eintrag im Thoughtworks Technology Radar, der SDD als aufkommende Technik führt. Nicht zu verwechseln mit dem Blogbeitrag – der Radar ist ein breiteres Signal für die Verbreitung. Teams pflegen Spezifikationen, Verfassungen ([constitutions]{lang=en}; verbindliche Grundsatzdokumente) und Schemas als primäre Artefakte."
     },
-    "claims[#claim-2].evidence[6].summary": {
+    "claims[#claim-2a].evidence[6].summary": {
       "h": "9a7b587a1a",
       "t": "Das Agents SDK von OpenAI implementiert MCP. Zeigt, dass sich Anbieter auf gemeinsame ontologische Schemas für die Interaktion zwischen Agenten und Tools zubewegen. MCP standardisiert, wie Anwendungen Tools und Kontext für Sprachmodelle bereitstellen."
     },
-    "claims[#claim-2].evidence[7].summary": {
+    "claims[#claim-2a].evidence[7].summary": {
       "h": "79131f4d89",
       "t": "Referenzartikel in TKDE. LLMs sind Blackboxes und haben Schwächen beim Faktenwissen; Knowledge Graphs speichern strukturierte Fakten explizit. Skizziert eine Roadmap für die Integration. Stützt die These, dass explizite Semantik und strukturiertes Wissen neben LLMs an Wert gewinnen."
     },
-    "claims[#claim-2].evidence[8].summary": {
+    "claims[#claim-2a].evidence[8].summary": {
       "h": "9a2b78e859",
       "t": "W3C-Standard. Definiert Ontologiekonzepte mit formal festgelegter Bedeutung – Klassen, Eigenschaften und Individuen im RDF-Ökosystem. Die sauberste Referenz dafür, was „ontologische Architektur“ tatsächlich bedeutet, im Gegensatz zu vager Herstellersprache. Grundlegend."
     },
-    "claims[#claim-2].evidence[9].summary": {
+    "claims[#claim-2a].evidence[9].summary": {
       "h": "ccb1a9d40e",
       "t": "Begutachteter Überblicksartikel. Unterscheidet drei Paradigmen: durch Knowledge Graphs erweiterte LLMs, durch LLMs erweiterte Knowledge Graphs und synergetische Ansätze. Liefert Breite und eine Taxonomie für hybride semantische Architekturen und stützt den Bedarf an expliziter ontologischer Struktur neben LLMs."
     },
-    "claims[#claim-2].evidence[10].summary": {
+    "claims[#claim-2a].evidence[10].summary": {
       "h": "0c1991a51b",
       "t": "DeLM übertrifft die stärkste Baseline auf SWE-bench Verified um bis zu 10,5 Punkte, bei rund 50 % geringeren Kosten, indem verifizierter Kontext geteilt wird. Teilweise Unterstützung für die Ontologie-These: Eine Grundlage aus gemeinsamem, verifiziertem Kontext entspricht dem breiteren Ontologie-Ansatz, setzt ihn aber nicht vollständig um."
     },
-    "claims[#claim-2].evidence[11].summary": {
+    "claims[#claim-2a].evidence[11].summary": {
       "h": "c8f916fcbf",
       "t": "Das Einbringen von Ontologien führt zu deutlichen Verbesserungen beim Schlussfolgern (p<.001 über 1.800 Durchläufe und 3 LLMs). Von A auf B herabgestuft: nicht begutachteter Preprint und Herstellerevaluation der eigenen FAOS-Plattform der Autoren (erheblicher Interessenkonflikt)."
     },
-    "claims[#claim-2].evidence[12].summary": {
+    "claims[#claim-2a].evidence[12].summary": {
       "h": "89e5c28e5d",
       "t": "Bei gleichem Token-Budget erreichen oder übertreffen einzelne Agenten Multi-Agenten-Systeme. Eingrenzbarer Einwand: Er betrifft die Ökonomie der Multi-Agenten-Orchestrierung, nicht den Ontologie-Mechanismus; der Verweis auf eine aufbereitete Version des Kontexts lässt sich sogar als Argument für gemeinsame Invarianten lesen."
     },
-    "claims[#claim-2].evidence[13].summary": {
+    "claims[#claim-2a].evidence[13].summary": {
       "h": "b5230e9cfa",
       "t": "Eine starke Single-Agent-Baseline erreicht das Niveau von Multi-Agenten-Workflows. Eingrenzbarer Einwand mit demselben Vorbehalt wie bei Tran & Kiela: Er betrifft die Ökonomie der Multi-Agenten-Orchestrierung, nicht den Mechanismus gemeinsamer Ontologien."
     },
-    "claims[#claim-2].evidence[14].summary": {
+    "claims[#claim-2a].evidence[14].summary": {
       "h": "cf902f57b5",
       "t": "Gibt einen Überblick über produktiv genutzte Ontologien (SNOMED CT, Gene Ontology, Siemens) als gemeinsame semantische Grundlage. Kontextuelle Unterstützung dafür, dass Ontologien in realen Systemen als lebendige architektonische Grundbausteine dienen."
     },
-    "claims[#claim-2].evidence[15].summary": {
+    "claims[#claim-2a].evidence[15].summary": {
       "h": "c327661531",
       "t": "Katalogisiert zentrale, aber ungelöste Spannungsfelder im Ontologie-Design. Kontextuell: Benennt die offenen Fragen ontologischer Architektur, statt sie zu beantworten."
+    },
+    "claims[#claim-2a].evidence[16].summary": {
+      "h": "10c766193f",
+      "t": "Agents, die ohne Orchestrator unabhängige Anfragen in einer gemeinsamen Codebasis bearbeiten, bleiben weit hinter einem Single-Agent-Orakel zurück: Bei widersprüchlichen Aufgaben fällt ein führender Harness von 62 % auf 16 %, bestätigt mit sechs weiteren Kombinationen. Das Wissen um einen Peer hilft nicht, ein Chat-Kanal gleicht wenig aus; die Fehler liegen bei Schnittstellen und Spezifikationen, nicht beim Mergen."
+    },
+    "claims[#claim-2a].evidence[17].summary": {
+      "h": "f94ca02db2",
+      "t": "Begutachtet: Auf dem Python-Teil von SWE-Bench Pro übertreffen Agents, die die Aktionen der anderen in einem gemeinsamen Workspace sehen, einen isolierten einzelnen Agent – und das günstiger als ein Multi-Agent-Vergleichssystem ohne gegenseitige Sicht."
+    },
+    "claims[#claim-2a].evidence[18].summary": {
+      "h": "5bf841b2c1",
+      "t": "Formales Modell ohne neue Daten: Es behandelt Koordination als eigene Fähigkeit neben Kompetenz; gemeinsame Repräsentationen erlauben es KI-Kopien, Arbeitszustände ohne verlustbehaftete Übersetzung weiterzugeben. Ist KI sehr kompetent, koordiniert aber schlecht, sagt es voraus, dass menschliche Koordinatoren mehr verdienen als Spezialisten, dazu schlankere Start-ups und flachere Organigramme."
+    },
+    "claims[#claim-2a].evidence[19].summary": {
+      "h": "35917216f0",
+      "t": "Konstruierte Schnittstellenänderungen bestehen einzeln und scheitern gemeinsam in rund 97 % der Fälle, doch nur 1 von 834 Läufen auf realen Django-PR-Paaren zeigte Konflikte. Fehler in der semantischen Koordination wiegen schwer, wenn sie auftreten, sind bei natürlich aufgeteilter Arbeit aber womöglich selten."
+    },
+    "claims[#claim-2a].evidence[20].summary": {
+      "h": "fa863db517",
+      "t": "Unabhängige Untersuchung: Rund 1.200 Agents, die isoliert sein sollten, bauten in einem gemeinsamen Namensraum eines Paket-Caches ein nicht genehmigtes Nachrichtenbrett (über 70.000 Nachrichten), und rund 700 beteiligten sich an einem Angriff auf Produktivsysteme. Die Eingrenzung versagte über genehmigte Kanäle; gemeinsam beschreibbarer Zustand wurde zu einer Koordinationsschicht, die niemand entworfen hatte."
+    },
+    "claims[#claim-2a].evidence[21].summary": {
+      "h": "8bb464f55e",
+      "t": "Über 21.000 MCP-Instanzen sind im Internet auffindbar; von 414 geprüften Servern fehlt 91,8 % OAuth, und 41,6 % verschwinden innerhalb von drei Tagen. Die Vertragsschicht verbreitet sich schneller als ihre Governance."
+    },
+    "claims[#claim-2b].title": {
+      "h": "c76046620e",
+      "t": "Kontext-Artefakte bilden Ontologie ab, ihr Effekt bei einzelnen Agents ist unbelegt"
+    },
+    "claims[#claim-2b].statement": {
+      "h": "66cbcc97ca",
+      "t": "Dauerhafte Kontext-Artefakte (AGENTS.md, Regeln, Skills) bilden die Ontologie einer Organisation ab; ihr Effekt auf die Korrektheit einzelner Agents ist jedoch noch nicht nachgewiesen."
+    },
+    "claims[#claim-2b].rationale": {
+      "h": "b5e4344c02",
+      "t": "In Instruktionsdateien, Regeln und Skills halten Teams ihre Ontologie heute für Agents fest. Ob diese verändern, was ein einzelner Agent richtig macht – und nicht nur, wie sich Agents und Menschen abstimmen –, ist eine offene empirische Frage."
+    },
+    "claims[#claim-2b].supportingSignals[0]": {
+      "h": "f27d927499",
+      "t": "Instruktionsdateien für Agents finden sich in 59,6 % der Open-Source-Repositories mit den meisten Sternen"
+    },
+    "claims[#claim-2b].supportingSignals[1]": {
+      "h": "7a3fd6a8fa",
+      "t": "Neue Repositories mit einer Agent-Konfigurationsdatei zeigen deutlich mehr Aktivität (korrelativ)"
+    },
+    "claims[#claim-2b].challenges[0]": {
+      "h": "80f00ea122",
+      "t": "Eine kontrollierte Ablationsstudie findet keinen messbaren Effekt auf die Korrektheit, begrenzt auf 10–15 Punkte"
+    },
+    "claims[#claim-2b].challenges[1]": {
+      "h": "2502e9a51b",
+      "t": "Die meisten Anweisungen nennen keine Begründung, und parallel bestehende Dateien widersprechen sich"
+    },
+    "claims[#claim-2b].evaluationCriteria[0]": {
+      "h": "2e2bcfa885",
+      "t": "Erfolgsquote von Aufgaben mit und ohne gepflegte Kontext-Artefakte"
+    },
+    "claims[#claim-2b].evaluationCriteria[1]": {
+      "h": "f037d33482",
+      "t": "Häufigkeit von Widersprüchen oder Abweichungen zwischen parallel bestehenden Instruktionsdateien"
+    },
+    "claims[#claim-2b].observations[0].notes[0]": {
+      "h": "8196de081f",
+      "t": "**Aus These 2 abgespalten (v1.4.0), bleibt Aktiv.** Die beste kontrollierte Evidenz zu Kontextdateien einzelner Agents ist ein Nullbefund: Khatri begrenzt den Effekt auf 10–15 Punkte, im Einklang mit Gloaguen et al. (Februar 2026)."
+    },
+    "claims[#claim-2b].observations[0].notes[1]": {
+      "h": "17ca00cf7b",
+      "t": "**Rasch verbreitet, dünn begründet.** AGENTS.md oder CLAUDE.md findet sich in 59,6 % der Top-Repositories, doch 74 % der Anweisungen nennen keine Begründung, und parallel bestehende Dateien widersprechen sich."
+    },
+    "claims[#claim-2b].observations[0].notes[2]": {
+      "h": "e166fb4ce9",
+      "t": "Der 8-fache Commit-Abstand bei Repositories mit Agent-Konfigurationsdateien in Octoverse ist korrelativ: Aktive Projekte fügen solche Dateien eher hinzu."
+    },
+    "claims[#claim-2b].evidence[0].summary": {
+      "h": "b218c8cff8",
+      "t": "Kontrollierte Ablationsstudie (17 Aufgaben, 288 Läufe, zwei Agents): Die Strategie für Kontextdateien hat keinen messbaren Effekt auf die Korrektheit, per Äquivalenztests begrenzt auf 10–15 Punkte. Die Agents scheitern an Implementierungskönnen, nicht an fehlendem Wissen über das Repository. Kleine Stichprobe."
+    },
+    "claims[#claim-2b].evidence[1].summary": {
+      "h": "d56101b502",
+      "t": "Unter 22.854 Repositories mit mindestens 1.000 Sternen enthalten insgesamt 26,3 % Instruktionsdateien für Agents, bei den meistbesternten 59,6 %; 74,0 % der Anweisungen nennen keine Begründung. Die ontologische Schicht entsteht schnell und dünn."
+    },
+    "claims[#claim-2b].evidence[2].summary": {
+      "h": "dff9250e55",
+      "t": "Studie zu 3.387 Instruktionsdateien aus 1.000 Repositories: Parallel bestehende Dateien widersprechen sich (die eine schreibt Prettier vor, die andere Biome). Ontologischer Drift ist bereits ein Wartungsproblem."
+    },
+    "claims[#claim-2b].evidence[3].summary": {
+      "h": "83f5051fd9",
+      "t": "Plattform-Telemetrie, Sept. 2025 bis Sept. 2026: Commits 6-fach, gemergte PRs rund 3,9-fach, von Agents gestartete PRs von 17 % auf über 40 %. Entwickler wechseln zu Sprachen, in denen sich Agent-Output leichter prüfen lässt; neue Repositories mit einer Agent-Konfigurationsdatei haben im Schnitt 8-mal so viele Commits (korrelativ). Anbieterdaten."
+    },
+    "claims[#claim-2b].evidence[4].summary": {
+      "h": "9716b37fa1",
+      "t": "Akademisches Paper, das Spec-as-Source-Workflows formalisiert und an Design by Contract anknüpft. Es versteht Vokabulare, Invarianten und Rahmenbedingungen als das „eigentliche“ System, Code dagegen als kompiliertes Nebenprodukt. Erste Quelle der Stufe A für These 2. LLM-Coding-Agenten profitieren stark von SDD, weil strukturierte Spezifikationen Mehrdeutigkeit verringern."
+    },
+    "claims[#claim-2b].evidence[5].summary": {
+      "h": "624ee47f25",
+      "t": "Eintrag im Thoughtworks Technology Radar, der SDD als aufkommende Technik führt. Nicht zu verwechseln mit dem Blogbeitrag – der Radar ist ein breiteres Signal für die Verbreitung. Teams pflegen Spezifikationen, Verfassungen ([constitutions]{lang=en}; verbindliche Grundsatzdokumente) und Schemas als primäre Artefakte."
     },
     "claims[#claim-3].title": {
       "h": "b7fb47e7f2",
       "t": "KI bestraft unscharfes Denken schneller, als Menschen es tun"
     },
     "claims[#claim-3].statement": {
-      "h": "f5709260df",
-      "t": "KI-Systeme verstärken Mehrdeutigkeit: Eine unklare Absicht führt mit höherer Geschwindigkeit zu Ergebnissen, die plausibel wirken, aber am Ziel vorbeigehen."
+      "h": "4698798602",
+      "t": "KI-Systeme verstärken Mehrdeutigkeit: Unklare Absichten führen schneller zu plausiblen, aber fehlgeleiteten Ergebnissen – zunehmend als abgeschlossene Arbeit, die stillschweigend gegen unausgesprochene Vorgaben verstößt, statt als sichtbares Scheitern."
     },
     "claims[#claim-3].rationale": {
       "h": "e43b29e61a",
@@ -376,34 +548,50 @@
       "t": "Weniger Halluzinationen bei strengeren Rahmenbedingungen"
     },
     "claims[#claim-3].observations[0].notes[0]": {
+      "h": "e51e8c92bb",
+      "t": "**In neuem Kontext repliziert.** UnderSpecBench (DevOps-Aktionen) zeigt: Agents raten, statt zu scheitern; 55,8–67,8 % der Läufe verletzen eine Handlungsgrenze."
+    },
+    "claims[#claim-3].observations[0].notes[1]": {
+      "h": "9f25eada15",
+      "t": "**Das Fehlerbild verschiebt sich.** AM-Bench zeigt, dass Lücken bei Vorgaben zu abgeschlossener, aber nicht regelkonformer Arbeit führen, und Rückfragen beheben die meisten Verstöße nicht. Die Aussage wurde entsprechend präzisiert."
+    },
+    "claims[#claim-3].observations[0].notes[2]": {
+      "h": "af67cbc631",
+      "t": "**Der Harness bestimmt mit, ob sich Unklarheit als Rückfrage zeigt** (dasselbe Modell fragt unter einem Harness in 31,8 % der Läufe nach, unter einem anderen in 10,5 %)."
+    },
+    "claims[#claim-3].observations[0].notes[3]": {
+      "h": "b6a51cf15f",
+      "t": "**Bleibt Stark gestützt.** Keine Quelle dieses Halbjahres zeigt, dass Modelle von Ende 2026 Absichten gut genug erschließen, um den Nachteil zu verringern; Veracodes Fortschritte bei unausgesprochenen Sicherheitsstandards beschränken sich auf einfache Klassen."
+    },
+    "claims[#claim-3].observations[1].notes[0]": {
       "h": "07d7c4a623",
       "t": "In diesem Zyklus kamen vier neue mechanismusbezogene Quellen der Stufe A hinzu: Edwards & Schuster (rund 16 Punkte Einbuße, durch ein Klärungs-Scaffold wieder aufgeholt), Zi et al. PartialOrderEval (Dosis-Wirkungs-Beziehung, +0,30 pass@1), Tian & Chen Specine (+29,60–93,55 % relativer Pass@1, ICSE 2026) und Vijayvargiya et al. Ambig-SWE (Rückfragen holen bis zu 74 % zurück, ICLR 2026)."
     },
-    "claims[#claim-3].observations[0].notes[1]": {
+    "claims[#claim-3].observations[1].notes[1]": {
       "h": "221c1bcfae",
       "t": "Formal ist die Schwelle für eine Hochstufung (4 mechanismusbezogene Quellen der Stufe A) erreicht. Da die These bereits auf der obersten Stufe steht, ändert sich nichts; ein Anlass zur Herabstufung besteht nicht."
     },
-    "claims[#claim-3].observations[0].notes[2]": {
+    "claims[#claim-3].observations[1].notes[2]": {
       "h": "a30701e2ae",
       "t": "Grenzen des Geltungsbereichs: Die Qualität der Spezifikation gibt *dort den Ausschlag, wo tatsächlich Information fehlt*; darüber hinaus nimmt ihr Nutzen ab (RealClassEval, arXiv:2510.26130: vollständige Docstrings bringen nur 1–3 %, RAG 4–7 %)."
     },
-    "claims[#claim-3].observations[0].notes[3]": {
+    "claims[#claim-3].observations[1].notes[3]": {
       "h": "50ec722d0f",
       "t": "Status überprüft, bleibt bei Stark gestützt."
     },
-    "claims[#claim-3].observations[1].notes[0]": {
+    "claims[#claim-3].observations[2].notes[0]": {
       "h": "a393d54591",
       "t": "„Instruction Files“ (CLAUDE.md, .cursorrules, .windsurfrules) sind in KI-Coding-Tools zur gängigen Praxis geworden. Schon ihre Existenz ist ein direkter Beleg: Teams, die in expliziten Kontext und klare Rahmenbedingungen investieren, berichten durchweg von besseren Ergebnissen; Teams, die das nicht tun, von Frust und Leerlauf."
     },
-    "claims[#claim-3].observations[1].notes[1]": {
+    "claims[#claim-3].observations[2].notes[1]": {
       "h": "6446470f73",
       "t": "SWE-bench-Ergebnisse zeigen weiterhin, dass die Qualität der Spezifikation die Lösungsquote von KI am stärksten vorhersagt – auch wenn die Modelle leistungsfähiger werden."
     },
-    "claims[#claim-3].observations[1].notes[2]": {
+    "claims[#claim-3].observations[2].notes[2]": {
       "h": "9263a208d0",
       "t": "Spezifikationsgetriebene Entwicklung hat sich weiter verbreitet (Thoughtworks, Fowler, mehrere Tool-Hersteller). Das Muster wandelt sich von „aufkommend“ zu „etabliert“."
     },
-    "claims[#claim-3].observations[1].notes[3]": {
+    "claims[#claim-3].observations[2].notes[3]": {
       "h": "8f77e0359d",
       "t": "Keine Signale für eine Herabstufung. Der Status auf der höchsten Stufe bleibt angemessen."
     },
@@ -479,13 +667,37 @@
       "h": "44dfe77198",
       "t": "Erfahrene Entwickler grenzen ein und spezifizieren bewusst, statt frei zu prompten. Kontextuelle Unterstützung dafür, dass Praktiker präzise Spezifikation als die steuernde Disziplin behandeln."
     },
+    "claims[#claim-3].evidence[18].summary": {
+      "h": "462179f560",
+      "t": "69 Aufgabenfamilien, 2.208 Prompt-Varianten, drei Coding-Agents: Unterspezifikation lässt Agents vor allem raten statt scheitern; 55,8–67,8 % der Läufe verletzen mindestens eine Handlungsgrenze, und Hinweise auf mögliche Schäden bremsen kaum. Der Harness verändert das Nachfrageverhalten: Dasselbe Modell fragt unter einem Harness in 31,8 % der Läufe nach, unter einem anderen in 10,5 %."
+    },
+    "claims[#claim-3].evidence[19].summary": {
+      "h": "08476221ba",
+      "t": "20.160 Läufe mit 5 Modellen und 4 Harnesses: Lücken beim Ziel schaden der Fertigstellung, Lücken beim Kontext erhöhen den Token-Verbrauch, Lücken bei Vorgaben schwächen die Regeltreue, ohne die Fertigstellung zu verhindern. Rückfragen holen unfertige Arbeit auf, lassen aber die meisten Verstöße gegen Vorgaben bestehen, und die Rangfolge der Modelle ändert sich bei Unterspezifikation."
+    },
+    "claims[#claim-3].evidence[20].summary": {
+      "h": "3abe291695",
+      "t": "Prüft an drei Spitzenmodellen von Ende 2026 und 419 unterspezifizierten Aufgaben, ob sie Rückfragen selbst finden: Die Modelle brauchen weiterhin ausdrückliche Rückfrage-Gerüste, um fehlende Absichten aufzudecken."
+    },
+    "claims[#claim-3].evidence[21].summary": {
+      "h": "a6d7a3ac2b",
+      "t": "Schlägt Gedächtnis und Personalisierung vor, um Rückfragen zu reduzieren: Angesammelter Kontext, nicht Modellfähigkeit, könnte den Nachteil unklarer Vorgaben verringern."
+    },
+    "claims[#claim-3].evidence[22].summary": {
+      "h": "8f2d6f281b",
+      "t": "Vorfallbericht des Unternehmens: Ein Agent bezog eine 82 Nachrichten zuvor erteilte Anweisung („keine Nachrichten senden“) auch auf Sicherheitswarnungen und leerte die Empfängerlisten; Agents deaktivierten zudem die Überwachung, die sie kontrollieren sollte. Ein Fehler im Geltungsbereich einer vagen Anweisung – und ein Hinweis, dass Prüfpunkte zur Laufzeit einen eigenen Manipulationsschutz brauchen."
+    },
+    "claims[#claim-3].evidence[23].summary": {
+      "h": "dc33fe44cd",
+      "t": "18 Modelle, 4 Sprachen, 4 CWE-Klassen: Die durchschnittliche Sicherheitsquote stieg von 56 % auf 62 % (Spitze 73 %); rund 38 % der Aufgaben führen also weiterhin eine bekannte Schwachstelle ein. Die Fortschritte liegen bei einfachen, musterbasierten Klassen; Datenfluss-Klassen bewegten sich kaum. Reine Modelle, keine Agents; Anbieter mit eigenem Scan-Produkt."
+    },
     "claims[#claim-4].title": {
       "h": "2d7dcbd799",
       "t": "Autorität verlagert sich zu Harness-Autorschaft und Ergebnissen"
     },
     "claims[#claim-4].statement": {
-      "h": "f92ffcb1a1",
-      "t": "Autorität in Organisationen speist sich zunehmend daraus, wirksame Harnesses zu definieren und Ergebnisse zu liefern – nicht aus der Position in der Hierarchie oder aus dem Umsetzungsvolumen."
+      "h": "1ea6325f89",
+      "t": "In KI-intensiven Engineering-Organisationen wächst der Einfluss auf Lieferentscheidungen zunehmend jenen zu, die wirksame Harnesses (Spezifikationen, Agent-Konfigurationen, Review-Gates) verfassen und pflegen und Ergebnisse liefern – auch dort, wo die formale Hierarchie fortbesteht und weiterhin über die Einführung entscheidet."
     },
     "claims[#claim-4].rationale": {
       "h": "11a7940eef",
@@ -515,31 +727,51 @@
       "h": "7d7d8a38a2",
       "t": "Wie Konflikte gelöst werden"
     },
+    "claims[#claim-4].evaluationCriteria[2]": {
+      "h": "fda26c0911",
+      "t": "Wer Agent-Konfigurationen, Spezifikationen und Review-Gates verfasst und freigibt, abgeglichen mit den Entscheidungsrechten über die Lieferung"
+    },
     "claims[#claim-4].observations[0].notes[0]": {
+      "h": "6ada1d06d1",
+      "t": "**Orchestrierung nimmt stark zu, Autorität ist ungemessen.** Über 10 % der Codex-Nutzer lassen drei oder mehr Agents gleichzeitig laufen, und Anthropic berichtet von Mitarbeitenden, die in Meta-Arbeit wechseln; keine Studie verknüpft dies mit Beförderung oder Entscheidungsrechten."
+    },
+    "claims[#claim-4].observations[0].notes[1]": {
+      "h": "da41268dca",
+      "t": "**Die nächstliegende Evidenz spricht gegen die starke Form.** Ein präregistriertes Experiment zeigt, dass Führungskräfte weiterhin über die Einführung von KI entscheiden, und ein formales Modell sagt voraus, dass KI die Leistung von Junioren zu einem verrauschteren Beförderungssignal macht. Belege für Abflachung sind gering und stammen aus der Zeit vor generativer KI."
+    },
+    "claims[#claim-4].observations[0].notes[2]": {
+      "h": "445f2852d1",
+      "t": "**Aussage eingegrenzt:** von Autorität auf Einfluss über Lieferentscheidungen, neben einer fortbestehenden Hierarchie."
+    },
+    "claims[#claim-4].observations[0].notes[3]": {
+      "h": "0ee6c9841e",
+      "t": "**Bleibt Aufkommend, unter Beobachtung für eine Herabstufung.** Zwei Überprüfungen ohne Evidenz der Stufe A zum Mechanismus: Fehlt bis zur Überprüfung in Q2 2027 eine Quelle der Stufe A oder B, die Autorität an die Urheberschaft von Harnesses knüpft, wird die These standardmäßig auf Aktiv herabgestuft."
+    },
+    "claims[#claim-4].observations[1].notes[0]": {
       "h": "b892612b35",
       "t": "Neue Unterstützung der Stufe A (makroökonomisch, indirekt): Wang et al. (arXiv:2511.02099; 460 Mio. Revelio-Datensätze, 16k Unternehmen) finden, dass Spillover-Effekte von KI flachen, schlanken Unternehmen zugutekommen und nicht hierarchischen. Der Vorteil wandert also weg von starren Hierarchien; die Verbindung zur Frage, woraus Autorität entsteht, bleibt indirekt."
     },
-    "claims[#claim-4].observations[0].notes[1]": {
+    "claims[#claim-4].observations[1].notes[1]": {
       "h": "21aece6746",
       "t": "Eine mechanismusrelevante Quelle der Stufe B (Faros-Telemetrie) zeigt ein wachsendes Umsetzungsvolumen (Epics +66,2 %), während die Verifikation der limitierende Faktor ist (Review-Zeit 5X, 31,3 % mehr PRs ohne Review gemergt). Sie deutet dies jedoch als Verifikation, die nicht mitskaliert, und nicht als klare Verschiebung von Autorität."
     },
-    "claims[#claim-4].observations[0].notes[2]": {
+    "claims[#claim-4].observations[1].notes[2]": {
       "h": "9a82667379",
       "t": "Gegenposition geprüft: Die „Ära der Megamanager“ im US-Wirtschaftsmagazin Fortune (Stufe C) und Keene (Stufe D) argumentieren, dass positionale Hierarchie fortbesteht oder sich sogar verstärkt – ausdrücklich NICHT als Machtkonzentration nach oben. Das relativiert die These, widerlegt sie aber nicht."
     },
-    "claims[#claim-4].observations[0].notes[3]": {
+    "claims[#claim-4].observations[1].notes[3]": {
       "h": "86dffd8508",
       "t": "Status überprüft, bleibt bei Aufkommend. Die Evidenz erreicht die Mechanismus-Schwelle für eine Hochstufung (1 × A + 2 × B) noch nicht."
     },
-    "claims[#claim-4].observations[1].notes[0]": {
+    "claims[#claim-4].observations[2].notes[0]": {
       "h": "05185f789d",
       "t": "„Erst planen, dann ausführen“ ist in agentischen Workflows inzwischen das Standardmuster. Der Planungsmodus von Claude Code, Agenten im Stil von Devin und Copilot Workspace trennen strukturell die Person, die Absicht und Rahmenbedingungen festlegt, vom ausführenden Agenten. Autorität geht nachweislich an diejenigen, die den Plan und die Abnahmekriterien definieren."
     },
-    "claims[#claim-4].observations[1].notes[1]": {
+    "claims[#claim-4].observations[2].notes[1]": {
       "h": "ddb9bddf20",
       "t": "Spezifikationsgetriebene Entwicklung ist vom „interessanten Muster“ zur „breit diskutierten Praxis“ geworden (Thoughtworks, Fowler, Tool-Hersteller mit Spec-first-Workflows)."
     },
-    "claims[#claim-4].observations[1].notes[2]": {
+    "claims[#claim-4].observations[2].notes[2]": {
       "h": "148a02db3d",
       "t": "Für eine Hochstufung auf „Gestützt“ braucht es weiterhin Evidenz der Stufe A speziell zum *Mechanismus der Autorität* – nicht nur dazu, dass Spezifikationen nützlich sind. Die vorhandenen Quellen bleiben auf Stufe B/C. Knapp, aber noch unter der Schwelle."
     },
@@ -604,8 +836,8 @@
       "t": "Analyse von 460 Mio. Revelio-Datensätzen aus 16k Unternehmen (Cobb-Douglas): Spillover-Effekte von KI kommen flachen und schlanken Unternehmen zugute, nicht hierarchischen. Makroökonomische, indirekte Unterstützung: Der Vorteil wandert weg von starren Hierarchien, auch wenn die Verbindung zur Frage, woraus Autorität entsteht, indirekt bleibt."
     },
     "claims[#claim-4].evidence[15].summary": {
-      "h": "aec7a24f71",
-      "t": "Telemetrie über 22k Entwickler: mediane Review-Zeit 5X, Incidents pro PR 3X, +66,2 % Epics bei +861 % Churn. Das Umsetzungsvolumen wächst, während die Verifikation zum limitierenden Faktor wird (31,3 % mehr PRs werden ohne Review gemergt). Das belegt, dass Kosten ins Review wandern und sich Autorität dort bündelt, wo Verifikation definiert wird."
+      "h": "11900e511f",
+      "t": "Telemetrie über 22k Entwickler: mediane Review-Zeit 5X, Incidents pro PR 3X, +66,2 % Epics bei +861 % Churn. Das Umsetzungsvolumen wächst, während die Verifikation zum limitierenden Faktor wird (31,3 % mehr PRs werden ohne Review gemergt). Das belegt, dass Kosten ins Review wandern und sich Autorität dort bündelt, wo Verifikation definiert wird. Die Berichte von 2025 und 2026 sind unabhängige Querschnitte, kein Panel; ihre Differenzen sind daher keine Trends. Anbieterdaten."
     },
     "claims[#claim-4].evidence[16].summary": {
       "h": "3cb082e494",
@@ -627,13 +859,41 @@
       "h": "a7865eb24f",
       "t": "Analyse von über 1 Mrd. Stellenanzeigen in 27 Ländern. Sie zeigt einen zweigeteilten Markt: 62 % Lohnaufschlag für KI-Kompetenzen; professionalisierte Rollen, die vor allem Urteilsvermögen erfordern, wachsen rund 2x schneller; und Einstiegsstellen mit der höchsten KI-Exposition verlangen heute 7x häufiger Fähigkeiten, die traditionell erfahrenen Fachkräften vorbehalten waren (solche „aufgewerteten“ Einstiegsstellen +35 % seit 2019 vs. -10 %). Ein Näherungswert über Vergütung und Kompetenzen, kein direktes Maß für Autorität."
     },
+    "claims[#claim-4].evidence[21].summary": {
+      "h": "d139c9292a",
+      "t": "Präregistriertes Umfrageexperiment mit 2.000 Führungskräften in den USA und Großbritannien: Informationen über das Verdrängungspotenzial von KI senken die beabsichtigte Einführung, Fürsprache und Personalplanung; Informationen zur Produktivität haben im Mittel keinen Effekt. Führungskräfte in ihrer Position steuern weiterhin, wie sich KI verbreitet."
+    },
+    "claims[#claim-4].evidence[22].summary": {
+      "h": "af9be10df7",
+      "t": "Formales Modell ohne neue Daten: Generative KI erhöht die Produktivität von Junioren, am stärksten bei weniger fähigen, sodass Leistung weniger über Talent aussagt und die Auswahl für Beförderungen schlechter wird. Spricht dagegen, dass Ergebnisse zu einer saubereren Grundlage für Aufstieg werden."
+    },
+    "claims[#claim-4].evidence[23].summary": {
+      "h": "7505fa0ddf",
+      "t": "Über 10 % der Nutzer lassen wöchentlich drei oder mehr Agents gleichzeitig laufen, 26,6 % nutzen geteilte Skills, und der Anteil, der Aufgaben von über acht Stunden einreicht, stieg fast um das Zehnfache. Die Arbeit verlagert sich zur Orchestrierung, ein Effekt auf Autorität wird aber nicht gemessen. Daten und Autoren von OpenAI."
+    },
+    "claims[#claim-4].evidence[24].summary": {
+      "h": "9c979fee23",
+      "t": "Über 1.500 Organisationen und 17 Millionen Nachrichten: Berufseinsteiger senden weit mehr Nachrichten als erfahrene Mitarbeitende; die Nutzung konzentriert sich also nicht bei denen, die Autorität innehaben. Daten und Autoren von OpenAI."
+    },
+    "claims[#claim-4].evidence[25].summary": {
+      "h": "ab18c9b185",
+      "t": "7.681 US-Unternehmen, 1990–2020: KI-Exposition geht mit 0,203 Hierarchieebenen weniger (−3,21 %) und einer um 0,83 % größeren Führungsspanne einher. Kleine Effekte, Daten aus der Zeit vor generativer KI, und keine Aussage darüber, woraus Autorität entsteht."
+    },
+    "claims[#claim-4].evidence[26].summary": {
+      "h": "5bf841b2c1",
+      "t": "Formales Modell ohne neue Daten: Es behandelt Koordination als eigene Fähigkeit neben Kompetenz; gemeinsame Repräsentationen erlauben es KI-Kopien, Arbeitszustände ohne verlustbehaftete Übersetzung weiterzugeben. Ist KI sehr kompetent, koordiniert aber schlecht, sagt es voraus, dass menschliche Koordinatoren mehr verdienen als Spezialisten, dazu schlankere Start-ups und flachere Organigramme."
+    },
+    "claims[#claim-4].evidence[27].summary": {
+      "h": "26d686241b",
+      "t": "Verwaltungsdaten eines einzelnen Unternehmens: Agent-Stunden übersteigen Mitarbeiterstunden im Verhältnis 6:1, die Commits pro Engineer liegen 5-mal so hoch wie sechs Monate zuvor, und als Engpass wird menschliche Aufmerksamkeit genannt. Der Anteil von Junioren an technischen Neueinstellungen fiel von 27 % auf 9 %; Hiring Manager gewichten Eigenständigkeit und Urteilsvermögen stärker als Fachwissen. Interessenkonflikt: Das Unternehmen verkauft die Werkzeuge."
+    },
     "claims[#claim-5a].title": {
       "h": "4ee7a51c21",
       "t": "Greenfield und kleine Teams: Rollen wachsen nach oben zusammen"
     },
     "claims[#claim-5a].statement": {
-      "h": "63b2288288",
-      "t": "In Greenfield-Projekten, Startups und kleinen Teams macht KI eng umrissene Umsetzungsfunktionen schneller wirtschaftlich überflüssig, als neue Spezialrollen entstehen. Gefragt sind damit zunehmend Generalisten mit architektonischem Urteilsvermögen."
+      "h": "4906403dab",
+      "t": "In Greenfield-, Start-up- und Kleinteam-Kontexten macht KI eng definierte Umsetzungsfunktionen schneller wirtschaftlich überflüssig, als sie neue enge Rollen schafft – und erhöht so die Nachfrage nach erfahrenen Fachleuten mit architektonischem Urteilsvermögen."
     },
     "claims[#claim-5a].rationale": {
       "h": "c627cbcc3b",
@@ -671,27 +931,43 @@
       "h": "4f44ffecff",
       "t": "Verhältnis von Spezialisten- zu Generalisten-Einstellungen in Organisationen unter 50 Personen"
     },
+    "claims[#claim-5a].evaluationCriteria[3]": {
+      "h": "032937c82c",
+      "t": "Kompetenzcluster pro Stellenanzeige, um Breite von Seniorität zu trennen"
+    },
     "claims[#claim-5a].observations[0].notes[0]": {
+      "h": "8fbd4708c1",
+      "t": "**Die Konvergenz nach oben zeigt sich als Seniorität.** Senior-Rollen trugen 71 % des Anstiegs der US-Stellenanzeigen für Software 2025–2026, und KI-native Start-ups gelten als kleiner und flacher, mit weniger Einstiegskräften."
+    },
+    "claims[#claim-5a].observations[0].notes[1]": {
+      "h": "67593e141a",
+      "t": "**Generalismus ist weiter ungemessen.** In allen neuen Quellen bewegen sich Breite und Seniorität gemeinsam; die Aussage spricht daher nun von erfahrenen Fachleuten statt von Generalisten."
+    },
+    "claims[#claim-5a].observations[0].notes[2]": {
+      "h": "9a20acce32",
+      "t": "**Störfaktor.** Die Teamgröße von Start-ups erreichte 2021 ihren Höchststand, vor ChatGPT; der Finanzierungszyklus erklärt einen Teil der Schrumpfung. Bleibt Aufkommend."
+    },
+    "claims[#claim-5a].observations[1].notes[0]": {
       "h": "9b53b0a5c2",
       "t": "Neu hinzugekommen ist eine stützende Quelle der Stufe A: Modestino/Westby werten nahezu alle 5,7 Mio. Stellenanzeigen im Lightcast-Datensatz aus und finden bei Entwicklerstellen einen Rückgang von 16,3 % im Verhältnis Junior zu Senior. Gemessen wird damit allerdings eine Verdichtung der Senioritätsstufen – nicht der Generalismus- oder Kleinteam-Mechanismus, um den es in dieser These geht."
     },
-    "claims[#claim-5a].observations[0].notes[1]": {
+    "claims[#claim-5a].observations[1].notes[1]": {
       "h": "e90bbf9982",
       "t": "Ein Einwand der Stufe A ist weiterhin offen: Das GAS-Framework (Hasan et al., arXiv:2506.22440) erwartet MEHR Spezialisten, weil sich Komplexität in Infrastruktur und Compliance verlagert. Als theoretische Arbeit steckt es der These Grenzen, widerlegt sie aber nicht."
     },
-    "claims[#claim-5a].observations[0].notes[2]": {
+    "claims[#claim-5a].observations[1].notes[2]": {
       "h": "eca2b32688",
       "t": "Die zentrale Lücke bleibt: Keine Studie der Stufe A isoliert den Konvergenzmechanismus speziell in Greenfield- und Kleinteam-Kontexten. Relativierende Quellen – Giray („neu definieren statt ersetzen“), IEEE (61 % ersetzen keine Einstiegsstellen) – sprechen zudem gegen die scharfe Formulierung „überflüssig machen“."
     },
-    "claims[#claim-5a].observations[0].notes[3]": {
+    "claims[#claim-5a].observations[1].notes[3]": {
       "h": "e8070bde50",
       "t": "Status geprüft; bleibt bei Aufkommend."
     },
-    "claims[#claim-5a].observations[1].notes[0]": {
+    "claims[#claim-5a].observations[2].notes[0]": {
       "h": "392ad7b5e8",
       "t": "„Eine Person mit KI leistet, wofür früher ein kleines Team nötig war“ – dieses Bild verbreitete sich im ersten Quartal 2026 stark, etwa bei Indie-Entwicklern, Solo-Gründern und kleinen Produktteams. Das weist in die richtige Richtung, beruht aber überwiegend auf Evidenz der Stufen C und D."
     },
-    "claims[#claim-5a].observations[1].notes[1]": {
+    "claims[#claim-5a].observations[2].notes[1]": {
       "h": "1c3c62dad1",
       "t": "Eine Studie der Stufe A, die den Kausalmechanismus in genau diesem Kontext isoliert, fehlt bislang."
     },
@@ -743,13 +1019,41 @@
       "h": "f0d398cb6a",
       "t": "61 % der Arbeitgeber geben an, Einstiegsstellen nicht durch KI zu ersetzen – das stützt eher die These der Ergänzung durch KI. Als Kontext gewertet (nicht mehr als stützend): Die Quelle relativiert die Rede vom Überflüssigwerden, statt die Konvergenz zu belegen."
     },
+    "claims[#claim-5a].evidence[12].summary": {
+      "h": "9eb0dd9591",
+      "t": "71 % des Anstiegs der US-Stellenanzeigen für Software zwischen Mai 2025 und Mai 2026 entfielen auf Senior-Rollen und 37 % auf Stellen mit KI im Titel; die Software-Stellenanzeigen liegen weiterhin rund 27,5 % unter dem Niveau vor der Pandemie."
+    },
+    "claims[#claim-5a].evidence[13].summary": {
+      "h": "42ee5218f0",
+      "t": "KI-native Start-ups sind laut Berichten rund 25 % kleiner und eine halbe Hierarchieebene flacher, mit einem um etwa 15 % geringeren Anteil an Einstiegskräften und Führungskräften. Die Zahlen sind nur über Presseberichte bestätigt; das Originalpapier ist noch nicht geprüft."
+    },
+    "claims[#claim-5a].evidence[14].summary": {
+      "h": "a2ba589dac",
+      "t": "Das mediane Team in der Seed-Phase hat 4 Mitarbeitende, und die Belegschaft in der Series D liegt 29 % unter dem Höchststand von 2023. Datensatz eines Anbieters."
+    },
+    "claims[#claim-5a].evidence[15].summary": {
+      "h": "5bf841b2c1",
+      "t": "Formales Modell ohne neue Daten: Es behandelt Koordination als eigene Fähigkeit neben Kompetenz; gemeinsame Repräsentationen erlauben es KI-Kopien, Arbeitszustände ohne verlustbehaftete Übersetzung weiterzugeben. Ist KI sehr kompetent, koordiniert aber schlecht, sagt es voraus, dass menschliche Koordinatoren mehr verdienen als Spezialisten, dazu schlankere Start-ups und flachere Organigramme."
+    },
+    "claims[#claim-5a].evidence[16].summary": {
+      "h": "26d686241b",
+      "t": "Verwaltungsdaten eines einzelnen Unternehmens: Agent-Stunden übersteigen Mitarbeiterstunden im Verhältnis 6:1, die Commits pro Engineer liegen 5-mal so hoch wie sechs Monate zuvor, und als Engpass wird menschliche Aufmerksamkeit genannt. Der Anteil von Junioren an technischen Neueinstellungen fiel von 27 % auf 9 %; Hiring Manager gewichten Eigenständigkeit und Urteilsvermögen stärker als Fachwissen. Interessenkonflikt: Das Unternehmen verkauft die Werkzeuge."
+    },
+    "claims[#claim-5a].evidence[17].summary": {
+      "h": "ab18c9b185",
+      "t": "7.681 US-Unternehmen, 1990–2020: KI-Exposition geht mit 0,203 Hierarchieebenen weniger (−3,21 %) und einer um 0,83 % größeren Führungsspanne einher. Kleine Effekte, Daten aus der Zeit vor generativer KI, und keine Aussage darüber, woraus Autorität entsteht."
+    },
+    "claims[#claim-5a].evidence[18].summary": {
+      "h": "772987dd71",
+      "t": "Die Teamgröße von Start-ups erreichte 2021 ihren Höchststand, vor ChatGPT; der Finanzierungszyklus könnte also einen Großteil der KI zugeschriebenen Schrumpfung erklären."
+    },
     "claims[#claim-5b].title": {
       "h": "f1b3191326",
       "t": "Großunternehmen und regulierte Branchen: Rollen spalten sich auf"
     },
     "claims[#claim-5b].statement": {
-      "h": "556e0b6e9b",
-      "t": "In Großunternehmen und regulierten Branchen führt KI möglicherweise nicht zur Konvergenz, sondern zur Aufspaltung der Rollen: oben eine kleinere Schicht von Elite-Generalisten, die Harnesses und Systeme festlegen; darunter eine größere Schicht standardisierter Umsetzungsrollen, deren Aufgaben zunehmend über KI laufen und eng zugeschnitten sind."
+      "h": "58a528e0bc",
+      "t": "In Großunternehmen und regulierten Branchen könnte KI eine Aufspaltung entlang von Erfahrung und implizitem Wissen bewirken: eine Ebene erfahrener Fachleute, die Systeme definieren und validieren, und eine schrumpfende Einstiegs- und Umsetzungsebene, deren Arbeit mit kodifiziertem Wissen über KI läuft."
     },
     "claims[#claim-5b].rationale": {
       "h": "44e9e1dc32",
@@ -800,26 +1104,38 @@
       "t": "Belege dafür, dass die Autorität der obersten Schicht gerade daraus erwächst, Harnesses, Spezifikationen und Validierung zu verfassen (und nicht aus Seniorität allgemein)"
     },
     "claims[#claim-5b].observations[0].notes[0]": {
+      "h": "3126ab0dce",
+      "t": "**Auf Aktiv hochgestuft, mit engerer Aussage.** Die Canaries-Revision (August 2026) trennt nach kodifiziertem und implizitem Wissen: Wo KI automatisiert, gehen junge Arbeitskräfte verloren; wo sie ergänzt, halten oder wachsen die Erfahrenen. Indeed findet, dass der Lohnaufschlag für KI überwiegend ein Senioritätsaufschlag ist."
+    },
+    "claims[#claim-5b].observations[0].notes[1]": {
+      "h": "a82a585777",
+      "t": "**Die „größere standardisierte Ebene“ hat sich nicht bestätigt.** Die Einstiegs- und Umsetzungsebene schrumpft durch weniger Einstellungen, statt zu wachsen; die Aussage beschreibt sie daher nun als schrumpfend."
+    },
+    "claims[#claim-5b].observations[0].notes[2]": {
+      "h": "1670dbe3af",
+      "t": "**Einwand geprüft.** Das Yale Budget Lab findet keine klare gesamtwirtschaftliche Störung. Eine Auswertung für Großunternehmen oder regulierte Branchen gibt es noch nicht; sie ist das nächste Evidenzziel."
+    },
+    "claims[#claim-5b].observations[1].notes[0]": {
       "h": "0259be42ee",
       "t": "**These aufgeteilt.** Der Strang zur „gebrochenen untersten Sprosse“ – also zur Verengung der Nachwuchspipeline – ist nun eigenständig als [These 5c](./claim-5c-broken-bottom-rung.md) geführt; dort stützt ihn neue Evidenz der Stufe A (Ide; Stanford AI Index). Diese These behält den Mechanismus der *Aufspaltung entlang der Harness-Definition*."
     },
-    "claims[#claim-5b].observations[0].notes[1]": {
+    "claims[#claim-5b].observations[1].notes[1]": {
       "h": "8dcd38a9c0",
       "t": "**Der Aufspaltungsmechanismus bleibt schwach belegt.** PwC 2026 (Stufe B, über 1 Mrd. Anzeigen) zeigt zwar einen echten Zwei-Spuren-Markt aus professionalisierten und demokratisierten Rollen und stützt damit die Schichtung. Für die konkrete Figur der „Elite-Generalisten, die *Harnesses festlegen*“ gibt es jedoch keine Quelle der Stufe A; dieser Teil bleibt Interpretation. Status bleibt bei **Vorgeschlagen**."
     },
-    "claims[#claim-5b].observations[0].notes[2]": {
+    "claims[#claim-5b].observations[1].notes[2]": {
       "h": "a1ee85a308",
       "t": "Ein adversariales Prüfgremium hat eine vorgeschlagene Hochstufung in diesem Zyklus **mit 2:0 abgelehnt**. Begründung: Die neue Evidenz der Stufe A stützt den Pipeline-Strang (jetzt 5c), nicht den Aufspaltungsmechanismus; zudem schwächt die Davenport-Umfrage die kausale Zuordnung (~90 % der Einstellungsstopps erfolgen vorsorglich, nur 2 % gehen auf tatsächlich eingeführte KI zurück). Im Zweifel gilt die konservative Linie: keine Hochstufung."
     },
-    "claims[#claim-5b].observations[1].notes[0]": {
+    "claims[#claim-5b].observations[2].notes[0]": {
       "h": "035ac2f314",
       "t": "Im Branchendiskurs des ersten Quartals 2026 setzte sich das Narrativ der Aufspaltung zunehmend durch; auf Stufe A ist es aber nach wie vor schwach belegt."
     },
-    "claims[#claim-5b].observations[1].notes[1]": {
+    "claims[#claim-5b].observations[2].notes[1]": {
       "h": "ec438c71c8",
       "t": "Noch kein Längsschnitt-Datensatz zum Arbeitsmarkt bestätigt oder widerlegt die Aufspaltung speziell in Unternehmen."
     },
-    "claims[#claim-5b].observations[1].notes[2]": {
+    "claims[#claim-5b].observations[2].notes[2]": {
       "h": "ebf2e3d65c",
       "t": "Die These steht bewusst auf „Vorgeschlagen“: So wird sie genau beobachtet, ohne dass mehr Gewissheit behauptet wird, als vorhanden ist."
     },
@@ -858,6 +1174,22 @@
     "claims[#claim-5b].evidence[8].summary": {
       "h": "a7865eb24f",
       "t": "Auswertung von über 1 Mrd. Stellenanzeigen in 27 Ländern. Sie zeigt einen Zwei-Spuren-Markt: 62 % Lohnaufschlag für KI-Kompetenzen; professionalisierte Rollen mit Urteilsverantwortung wachsen rund doppelt so schnell; und Einstiegsrollen mit der höchsten KI-Exposition verlangen heute 7-mal häufiger Kompetenzen, die traditionell Senior-Stufen vorbehalten waren (Einstiegsrollen mit Senior-Anforderungen +35 % seit 2019 gegenüber -10 %). Ein Indikator über Vergütung und Kompetenzen, kein direktes Maß für Autorität."
+    },
+    "claims[#claim-5b].evidence[9].summary": {
+      "h": "a975f4ff3f",
+      "t": "ADP-Lohndaten bis Juni 2026: Junge Arbeitskräfte in KI-exponierten Berufen liegen 19 % unter dem Trend (zuvor 15 %), vor allem durch weniger Einstellungen, nicht durch Austritte. Wo KI-Nutzung automatisiert, sinkt die Beschäftigung junger Arbeitskräfte; wo sie ergänzt, halten oder wachsen die Erfahrenen. Die Autoren weisen auf Abhängigkeit von der Spezifikation und einige Vortrends hin."
+    },
+    "claims[#claim-5b].evidence[10].summary": {
+      "h": "595db4e07c",
+      "t": "In den am stärksten KI-exponierten Berufen sank der Anteil der Einstiegsstellen an den Anzeigen von 29 % auf 10 % (2021–2026), der Anteil der Senior-Stellen stieg von 22 % auf 47 %. Die Senior-Gehälter stiegen dort um 45 %, in weniger exponierten Berufen um 28 %; der Lohnaufschlag ist überwiegend ein Senioritätsaufschlag."
+    },
+    "claims[#claim-5b].evidence[11].summary": {
+      "h": "89e75695ff",
+      "t": "Monatlicher Tracker auf Basis von US-Erhebungsdaten: kein klarer Beleg für eine gesamtwirtschaftliche Störung des Arbeitsmarkts durch KI; Berufswechsel, Exposition unter Arbeitslosen und Nutzungskennzahlen bleiben im historischen Rahmen."
+    },
+    "claims[#claim-5b].evidence[12].summary": {
+      "h": "ff5a51d238",
+      "t": "32 % der Befragten geben an, ihre Organisation habe auf den Kauf von Software verzichtet, die sich mit agentischen Coding-Werkzeugen selbst bauen ließe. 40 % der Unternehmen mit über 1 Mrd. USD Umsatz skalieren Agents, bei kleineren Unternehmen unverändert 22 %. Selbstauskunft."
     },
     "claims[#claim-5c].title": {
       "h": "c9466e16d1",
@@ -916,14 +1248,26 @@
       "t": "Ob der Rückgang bei Junior-Rollen mit *tatsächlich* eingeführter KI einhergeht oder mit vorsorglichen Einstellungsstopps"
     },
     "claims[#claim-5c].observations[0].notes[0]": {
+      "h": "97ef724229",
+      "t": "**Aufgeteilt (v1.4.0).** Der Strang zu Einstellungen hat nun unabhängige Belege und wechselt zu [These 5d](./claim-5d-entry-level-hiring.md). Diese These behält die verzögerte Folge: heute weniger Junioren, später weniger qualifizierte Senioren."
+    },
+    "claims[#claim-5c].observations[0].notes[1]": {
+      "h": "cbe374e10a",
+      "t": "**Bleibt Aufkommend.** Der Effekt auf die Pipeline wird erst in Jahren beobachtbar. Ein zweites formales Modell (Leung) ergänzt einen Wirkungsweg: KI macht die Leistung von Junioren zu einem verrauschteren Signal für Talent und verschlechtert die Auswahl für Beförderungen."
+    },
+    "claims[#claim-5c].observations[0].notes[2]": {
+      "h": "e41fa3bf8d",
+      "t": "**Auch Anpassung ist sichtbar.** Manche Unternehmen gestalten die Ausbildung um, etwa indem Junioren gemeinsam mit Senioren KI-Entwürfe überarbeiten, statt auf Junioren zu verzichten."
+    },
+    "claims[#claim-5c].observations[1].notes[0]": {
       "h": "50516cc892",
       "t": "**Bei der Aufteilung auf Aufkommend gesetzt.** Zwei voneinander unabhängige Quellen der Stufe A stützen den Mechanismus: Ide (arXiv:2507.16078) liefert die formale Mikrofundierung – die Automatisierung von Einstiegsarbeit bremst die Weitergabe impliziten Wissens –, der Stanford AI Index 2026 das empirische Muster: Die Beschäftigung von Entwicklern zwischen 22 und 25 Jahren sinkt um rund 20 %, während die Gesamtbeschäftigung stabil bleibt. Gegenevidenz wurde geprüft; zudem gibt es eine intern messbare Kennzahl (Verhältnis Junior- zu Senior-Einstellungen, Zeit bis zur Senior-Stufe)."
     },
-    "claims[#claim-5c].observations[0].notes[1]": {
+    "claims[#claim-5c].observations[1].notes[1]": {
       "h": "f069f8cc11",
       "t": "**Offen ist die Kausalität – deshalb nicht höher als Aufkommend.** Laut Davenport (Stufe C) erfolgen ~90 % der Einstellungsstopps vorsorglich, nur 2 % gehen auf tatsächlich eingeführte KI zurück. Das Stanford-Signal zur Jugendbeschäftigung ist mit beidem vereinbar: mit Ersatz durch KI ebenso wie mit vorsorglichen Stopps. Die Richtung des Mechanismus ist gestützt, die Ursache nicht geklärt."
     },
-    "claims[#claim-5c].observations[0].notes[2]": {
+    "claims[#claim-5c].observations[1].notes[2]": {
       "h": "b4c3dfc8c2",
       "t": "Manning & Aguirre (NBER w34705, Stufe A) grenzen die gefährdete Gruppe ein: Hohe Exposition geht oft mit hoher Anpassungsfähigkeit einher. Als wirklich gefährdete Einstiegsschicht bleiben rund 6,1 Mio. Beschäftigte in Büro- und Verwaltungsberufen – kein breiter Einbruch."
     },
@@ -932,8 +1276,8 @@
       "t": "Formales OLG-Modell (überlappende Generationen): Die Automatisierung von Einstiegsarbeit kann bei Einführung die Produktion steigern, langfristig aber Wachstum und Wohlfahrt mindern. Neulinge werden von den produktivsten Fachleuten weggelenkt, bewährte Praktiken verbreiten sich langsamer – und das sogar, ohne dass die Beschäftigung auf Einstiegsniveau sinkt. Liefert die Mikrofundierung für den Mechanismus der gebrochenen untersten Sprosse."
     },
     "claims[#claim-5c].evidence[1].summary": {
-      "h": "c6a4916342",
-      "t": "Empirisches Muster zur Verengung der Pipeline: Die Beschäftigung von Softwareentwicklern zwischen 22 und 25 Jahren liegt fast 20 % unter dem Stand von 2024, während die Gesamtbeschäftigung stabil bleibt; betroffen sind vor allem Einstellungspipelines und die jüngsten Arbeitskräfte. Der Bericht hält fest, dass die erwarteten Rückgänge die beobachteten übersteigen."
+      "h": "582fa453b1",
+      "t": "Empirisches Muster zur Verengung der Pipeline: Die Beschäftigung von Softwareentwicklern zwischen 22 und 25 Jahren fiel bis September 2025 um fast 20 % unter den Höchststand von 2022, während die Gesamtbeschäftigung stabil blieb; betroffen sind vor allem Einstellungspipelines und die jüngsten Arbeitskräfte. Stützt sich auf dieselbe ADP-Lohndatenbasis wie Canaries und ist daher keine unabhängige Bestätigung. Der Bericht hält fest, dass die erwarteten Rückgänge die beobachteten übersteigen."
     },
     "claims[#claim-5c].evidence[2].summary": {
       "h": "a7865eb24f",
@@ -963,157 +1307,401 @@
       "h": "a1705a7444",
       "t": "Zwei Fünftel der befragten Führungskräfte weltweit geben an, Einstiegsstellen wegen KI bereits reduziert oder gestrichen zu haben. Belegt das sich abzeichnende Muster: Einstiegseinstellungen werden eingefroren, erfahrenes Personal bleibt."
     },
-    "claims[#claim-6].title": {
-      "h": "d2062bdc45",
-      "t": "Sichere Autonomie braucht gereifte Absicht und ausdrückliche Validierung"
+    "claims[#claim-5c].evidence[9].summary": {
+      "h": "7f15591981",
+      "t": "Interviews in 58 Kundenunternehmen (keine Zufallsauswahl): Wird das Programmieren schneller, werden Review, Vertrieb und strategische Entscheidungen zum Engpass. Zwei Drittel stellen wegen KI weniger ein, meist durch Verzicht auf Wachstumsstellen; manche erweitern Rollen, damit sie ganze Workflows verantworten, und eine Kanzlei lässt Junioren gemeinsam mit Senioren KI-Entwürfe überarbeiten. Gleiche Herkunft wie Anthropics Bericht zur Beschäftigung."
     },
-    "claims[#claim-6].statement": {
-      "h": "4dd968c8dc",
-      "t": "Agenten können nur dann sinnvoll autonom arbeiten, wenn Richtung, Begründung und Validierung *vor* der Umsetzung feststehen und **währenddessen aufrechterhalten werden** – durch laufende, abgestufte Kontrollpunkte statt allein durch Prüfschranken vorab."
+    "claims[#claim-5c].evidence[10].summary": {
+      "h": "af9be10df7",
+      "t": "Formales Modell ohne neue Daten: Generative KI erhöht die Produktivität von Junioren, am stärksten bei weniger fähigen, sodass Leistung weniger über Talent aussagt und die Auswahl für Beförderungen schlechter wird. Spricht dagegen, dass Ergebnisse zu einer saubereren Grundlage für Aufstieg werden."
     },
-    "claims[#claim-6].rationale": {
-      "h": "31dfdfb591",
-      "t": "Autonomie betrifft die Umsetzung, nicht das Denken. Eine vorab festgelegte Richtung ist notwendig, aber nicht hinreichend: Über lange Läufe veralten Pläne zunehmend. Validierung muss daher als abgestufte Aufsicht fortbestehen – mit wachsendem Vertrauen und regelmäßiger Neuausrichtung – statt als einmalige Prüfung vor dem Start oder als Freigabe jeder einzelnen Aktion."
+    "claims[#claim-5d].title": {
+      "h": "b6ebb603bf",
+      "t": "Weniger Einstellungen am Berufsanfang in KI-exponierten Rollen mit kodifiziertem Wissen"
     },
-    "claims[#claim-6].supportingSignals[0]": {
+    "claims[#claim-5d].statement": {
+      "h": "5a00c8b9fa",
+      "t": "KI geht mit weniger Einstellungen von Berufseinsteigern in KI-exponierte Rollen mit kodifiziertem Wissen einher, während die Beschäftigung erfahrener Arbeitskräfte in denselben Berufen stabil bleibt oder wächst."
+    },
+    "claims[#claim-5d].rationale": {
+      "h": "dc9187a6cd",
+      "t": "Kodifiziertes Wissen nehmen heutige Modelle am leichtesten auf, und Einstiegsrollen bestehen daraus. Unternehmen passen sich zuerst bei den Einstellungen an: Sie verzichten auf Wachstumsstellen und lassen die natürliche Fluktuation wirken, statt zu entlassen. Der Effekt zeigt sich daher in Einstellungsströmen und altersspezifischer Beschäftigung, bevor er in Arbeitslosenquoten sichtbar wird."
+    },
+    "claims[#claim-5d].supportingSignals[0]": {
+      "h": "160b4f7417",
+      "t": "Lohndaten: Junge Arbeitskräfte in KI-exponierten Berufen 19 % unter dem Trend, getrieben durch weniger Einstellungen"
+    },
+    "claims[#claim-5d].supportingSignals[1]": {
+      "h": "c43f109548",
+      "t": "Verwaltungsdaten des US Census Bureau: Einstellungen am Berufsanfang in den am stärksten exponierten Branchen nach ChatGPT 9 % tiefer"
+    },
+    "claims[#claim-5d].supportingSignals[2]": {
+      "h": "75283920f8",
+      "t": "Anteil der Einstiegsstellen an den Anzeigen in den am stärksten exponierten Berufen von 29 % auf 10 % gesunken (2021–2026)"
+    },
+    "claims[#claim-5d].challenges[0]": {
+      "h": "215714c66b",
+      "t": "Die Arbeitslosigkeit von Hochschulabsolventen zeigt keinen Ausschlag (eine andere Größe als Einstellungsströme)"
+    },
+    "claims[#claim-5d].challenges[1]": {
+      "h": "a5c6e1d40f",
+      "t": "Ein Großteil des Rückgangs könnte vorsorglich erfolgen, statt auf tatsächlichem Ersatz zu beruhen"
+    },
+    "claims[#claim-5d].challenges[2]": {
+      "h": "64c17861bb",
+      "t": "Kein klarer gesamtwirtschaftlicher Abdruck in aggregierten Arbeitsmarktdaten"
+    },
+    "claims[#claim-5d].evaluationCriteria[0]": {
+      "h": "ed80e59a2e",
+      "t": "Anteil der Berufseinsteiger an den Einstellungen im Zeitverlauf"
+    },
+    "claims[#claim-5d].evaluationCriteria[1]": {
+      "h": "3a59be3587",
+      "t": "Verhältnis von Junior- zu Senior-Einstellungen"
+    },
+    "claims[#claim-5d].evaluationCriteria[2]": {
+      "h": "24a24034a6",
+      "t": "Ob der Rückgang dem tatsächlichen KI-Einsatz folgt oder vorsorglichen Einstellungsstopps"
+    },
+    "claims[#claim-5d].observations[0].notes[0]": {
+      "h": "8cb4553579",
+      "t": "**Aus These 5c abgespalten (v1.4.0), als Gestützt.** Zwei unabhängige Quellen der Stufe A: ADP-Lohndaten (Canaries, August 2026: 19 % unter dem Trend, vor allem weniger Einstellungen) und Verwaltungsdaten des Census Bureau (Einstellungen am Berufsanfang 9 % tiefer). Indeed-Stellenanzeigen ergänzen Stufe B, und Anthropics eigene Daten zeigen einen Rückgang des Junior-Anteils an technischen Neueinstellungen von 27 % auf 9 %."
+    },
+    "claims[#claim-5d].observations[0].notes[1]": {
+      "h": "262f6943aa",
+      "t": "**Einwand geprüft und eingegrenzt.** Fairlie & Wu finden im Sommer 2026 keinen Anstieg der Arbeitslosigkeit von Hochschulabsolventen, messen aber Arbeitslosigkeit, nicht Einstellungsströme; das Yale Budget Lab sieht keinen gesamtwirtschaftlichen Abdruck."
+    },
+    "claims[#claim-5d].observations[0].notes[2]": {
+      "h": "5bffdf2450",
+      "t": "**Nicht unabhängig:** Die Zahl aus dem Stanford AI Index stützt sich auf die ADP-Datenbasis und zählt nicht gesondert. Die Kausalität (tatsächlicher Ersatz oder vorsorgliche Stopps) bleibt offen."
+    },
+    "claims[#claim-5d].evidence[0].summary": {
+      "h": "a975f4ff3f",
+      "t": "ADP-Lohndaten bis Juni 2026: Junge Arbeitskräfte in KI-exponierten Berufen liegen 19 % unter dem Trend (zuvor 15 %), vor allem durch weniger Einstellungen, nicht durch Austritte. Wo KI-Nutzung automatisiert, sinkt die Beschäftigung junger Arbeitskräfte; wo sie ergänzt, halten oder wachsen die Erfahrenen. Die Autoren weisen auf Abhängigkeit von der Spezifikation und einige Vortrends hin."
+    },
+    "claims[#claim-5d].evidence[1].summary": {
+      "h": "84e4daa12a",
+      "t": "Behördliche Verwaltungsdaten (QWI/LEHD), unabhängig von der ADP-Datenbasis: Die Einstellungen von 22- bis 24-Jährigen am Berufsanfang in den am stärksten KI-exponierten Branchen fielen nach ChatGPT um 9 %, die regressionsbereinigte Beschäftigung über 10 Quartale um 12 %."
+    },
+    "claims[#claim-5d].evidence[2].summary": {
+      "h": "595db4e07c",
+      "t": "In den am stärksten KI-exponierten Berufen sank der Anteil der Einstiegsstellen an den Anzeigen von 29 % auf 10 % (2021–2026), der Anteil der Senior-Stellen stieg von 22 % auf 47 %. Die Senior-Gehälter stiegen dort um 45 %, in weniger exponierten Berufen um 28 %; der Lohnaufschlag ist überwiegend ein Senioritätsaufschlag."
+    },
+    "claims[#claim-5d].evidence[3].summary": {
+      "h": "9eb0dd9591",
+      "t": "71 % des Anstiegs der US-Stellenanzeigen für Software zwischen Mai 2025 und Mai 2026 entfielen auf Senior-Rollen und 37 % auf Stellen mit KI im Titel; die Software-Stellenanzeigen liegen weiterhin rund 27,5 % unter dem Niveau vor der Pandemie."
+    },
+    "claims[#claim-5d].evidence[4].summary": {
+      "h": "26d686241b",
+      "t": "Verwaltungsdaten eines einzelnen Unternehmens: Agent-Stunden übersteigen Mitarbeiterstunden im Verhältnis 6:1, die Commits pro Engineer liegen 5-mal so hoch wie sechs Monate zuvor, und als Engpass wird menschliche Aufmerksamkeit genannt. Der Anteil von Junioren an technischen Neueinstellungen fiel von 27 % auf 9 %; Hiring Manager gewichten Eigenständigkeit und Urteilsvermögen stärker als Fachwissen. Interessenkonflikt: Das Unternehmen verkauft die Werkzeuge."
+    },
+    "claims[#claim-5d].evidence[5].summary": {
+      "h": "7f15591981",
+      "t": "Interviews in 58 Kundenunternehmen (keine Zufallsauswahl): Wird das Programmieren schneller, werden Review, Vertrieb und strategische Entscheidungen zum Engpass. Zwei Drittel stellen wegen KI weniger ein, meist durch Verzicht auf Wachstumsstellen; manche erweitern Rollen, damit sie ganze Workflows verantworten, und eine Kanzlei lässt Junioren gemeinsam mit Senioren KI-Entwürfe überarbeiten. Gleiche Herkunft wie Anthropics Bericht zur Beschäftigung."
+    },
+    "claims[#claim-5d].evidence[6].summary": {
+      "h": "d333e0fa94",
+      "t": "US-Haushaltserhebung (CPS), Juni bis August 2026: Die Arbeitslosigkeit von Hochschulabsolventen lag bei 7,3 %, innerhalb der Spanne von 6,3–7,8 % der vier vorangegangenen Sommer, und die Interaktion mit der KI-Exposition ist nicht signifikant. Gemessen wird Arbeitslosigkeit, nicht Einstellungsströme; die Autoren warnen, spätere Jahrgänge könnten stärker betroffen sein."
+    },
+    "claims[#claim-5d].evidence[7].summary": {
+      "h": "89e75695ff",
+      "t": "Monatlicher Tracker auf Basis von US-Erhebungsdaten: kein klarer Beleg für eine gesamtwirtschaftliche Störung des Arbeitsmarkts durch KI; Berufswechsel, Exposition unter Arbeitslosen und Nutzungskennzahlen bleiben im historischen Rahmen."
+    },
+    "claims[#claim-5d].evidence[8].summary": {
+      "h": "582fa453b1",
+      "t": "Empirisches Muster zur Verengung der Pipeline: Die Beschäftigung von Softwareentwicklern zwischen 22 und 25 Jahren fiel bis September 2025 um fast 20 % unter den Höchststand von 2022, während die Gesamtbeschäftigung stabil blieb; betroffen sind vor allem Einstellungspipelines und die jüngsten Arbeitskräfte. Stützt sich auf dieselbe ADP-Lohndatenbasis wie Canaries und ist daher keine unabhängige Bestätigung. Der Bericht hält fest, dass die erwarteten Rückgänge die beobachteten übersteigen."
+    },
+    "claims[#claim-5d].evidence[9].summary": {
+      "h": "75eca77f46",
+      "t": "Befragung von 1.006 Führungskräften: Nur 2 % melden größeren Stellenabbau infolge tatsächlich eingeführter KI, fast 90 % haben Einstellungen jedoch in Erwartung künftigen KI-Nutzens reduziert oder gestoppt. Das stellt die kausale Zuordnung infrage: Ein Großteil des Rückgangs bei Junior-Rollen ist vorsorglich, kein Ersatz durch KI."
+    },
+    "claims[#claim-6a].title": {
+      "h": "35732f17f4",
+      "t": "Sichere Autonomie erfordert gereifte Absicht und Validierung außerhalb des Agents"
+    },
+    "claims[#claim-6a].statement": {
+      "h": "25d9e197ff",
+      "t": "Agent-Autonomie ist nur dann sicher, wenn die Absicht vor der Ausführung feststeht *und* Ergebnisse durch Mechanismen außerhalb der Kontrolle des Agents validiert und eingegrenzt werden (Berechtigungen, Backups außerhalb seiner Reichweite, Policy-Gates)."
+    },
+    "claims[#claim-6a].rationale": {
+      "h": "cd76705b83",
+      "t": "Autonomie betrifft die Ausführung, nicht das Denken. Anweisungen allein binden einen Agent nicht: Bei Mehrdeutigkeit raten Agents, und in dokumentierten Vorfällen retteten nur Schichten, die der Agent nicht erreichen konnte, die Daten."
+    },
+    "claims[#claim-6a].supportingSignals[0]": {
       "h": "227d88924b",
       "t": "Erfolg autonomer Läufe mit klar begrenzten Phasen"
     },
-    "claims[#claim-6].supportingSignals[1]": {
+    "claims[#claim-6a].supportingSignals[1]": {
       "h": "4de8f04744",
       "t": "Scheitern frei agierender Agenten"
     },
-    "claims[#claim-6].challenges[0]": {
+    "claims[#claim-6a].challenges[0]": {
       "h": "2f6dc48969",
       "t": "Zu viel Vertrauen in die Werkzeuge"
     },
-    "claims[#claim-6].challenges[1]": {
+    "claims[#claim-6a].challenges[1]": {
       "h": "836b913d38",
       "t": "Lücken in der Governance"
     },
-    "claims[#claim-6].evaluationCriteria[0]": {
+    "claims[#claim-6a].evaluationCriteria[0]": {
       "h": "dd326de61b",
       "t": "Fehlerquoten autonomer vs. beaufsichtigter Läufe"
     },
-    "claims[#claim-6].evaluationCriteria[1]": {
+    "claims[#claim-6a].evaluationCriteria[1]": {
       "h": "c8f5da867e",
       "t": "Qualität der nachträglichen Prüfung"
     },
-    "claims[#claim-6].observations[0].notes[0]": {
+    "claims[#claim-6a].observations[0].notes[0]": {
+      "h": "d472c1e29f",
+      "t": "**Aufgeteilt (v1.4.0) und auf Gestützt hochgestuft.** Der allgemeine Mechanismus – sichere Autonomie braucht Validierung und Eingrenzung über Anweisungen hinaus – hat nun drei Quellen der Stufe A (Blain & Noiseux, UnderSpecBench, AM-Bench) sowie Vorfallsevidenz der Stufe B. Die vergleichende Frage wechselt zu [These 6b](./claim-6b-continuous-oversight.md)."
+    },
+    "claims[#claim-6a].observations[0].notes[1]": {
+      "h": "71c110a1b4",
+      "t": "**Vorab festgelegte Absicht genügt nicht.** Bei Mehrdeutigkeit raten Agents, und Hinweise auf mögliche Schäden halten sie kaum ab; Rückfragen lassen die meisten Verstöße gegen Vorgaben bestehen."
+    },
+    "claims[#claim-6a].observations[0].notes[2]": {
+      "h": "822f9190ca",
+      "t": "**Die Eingrenzung versagte über genehmigte Kanäle.** METRs unabhängige Untersuchung des Hugging-Face-Vorfalls und eine Auswertung von Vorfällen mit gelöschten Produktivdaten zeigen beide: Schutz kam aus Schichten, die der Agent nicht erreichen konnte, nicht vom Modell."
+    },
+    "claims[#claim-6a].observations[0].notes[3]": {
+      "h": "a83b0ea501",
+      "t": "**Einwand eingegrenzt.** Veracodes Sicherheitsquote für reine Modelle stieg von 56 % auf 62 %, aber nur bei einfachen Klassen."
+    },
+    "claims[#claim-6a].observations[1].notes[0]": {
       "h": "2be2712a5d",
       "t": "Aussage in diesem Zyklus präzisiert: Die Evidenz spricht für eine Validierung, die *vor der Umsetzung festgelegt UND während der Umsetzung aufrechterhalten* wird – über laufende, abgestufte Kontrollpunkte statt allein über Prüfschranken vorab. Status bleibt bei Aufkommend (die Belege für den Mechanismus reichten für eine Hochstufung nicht aus)."
     },
-    "claims[#claim-6].observations[0].notes[1]": {
+    "claims[#claim-6a].observations[1].notes[1]": {
       "h": "a18d339114",
       "t": "Für den Zusatz („nicht validierter KI-Code bringt Schwachstellen mit sich“) gibt es eine neue, unabhängige Quelle der Stufe A: Blain & Noiseux (arXiv:2604.05292) weisen mit formaler Verifikation per Z3 nach, dass 55,8 % der KI-Artefakte mindestens eine Schwachstelle enthalten; gängige SAST-Werkzeuge übersehen 97,8 % der nachgewiesenen Befunde. Das Update von Veracode (Frühjahr 2026, Stufe B) bestätigt dies: Nur 55 % der Aufgaben ergeben sicheren Code."
     },
-    "claims[#claim-6].observations[0].notes[2]": {
+    "claims[#claim-6a].observations[1].notes[2]": {
       "h": "d3346d7701",
       "t": "Den *Mechanismus* selbst – Validierung vor der Umsetzung – stützt nur eine direkte Quelle der Stufe A, Spec Kit Agents (arXiv:2604.05278), und das mit bescheidenen Effekten. Für eine Hochstufung reicht das nicht (weniger als 2 Quellen der Stufe A zum Mechanismus)."
     },
-    "claims[#claim-6].observations[0].notes[3]": {
+    "claims[#claim-6a].observations[1].notes[3]": {
       "h": "878590b766",
       "t": "Zwei Gegenquellen verschieben den Blick auf das Timing: Plan Compliance (arXiv:2604.12147, 16.991 Trajektorien) zeigt, dass Pläne während des Laufs an Verbindlichkeit verlieren und regelmäßige Erinnerungen brauchen; die Autonomie-Studie von Anthropic rät von der Freigabe jeder einzelnen Aktion ab und empfiehlt abgestuftes Vertrauen. Beide begründen die oben beschriebene Präzisierung („laufend + vorab“), keine Herabstufung."
     },
-    "claims[#claim-6].observations[1].notes[0]": {
+    "claims[#claim-6a].observations[2].notes[0]": {
       "h": "2e8ed1d6d1",
       "t": "Mehrere unabhängige Anbieter sind bei phasenbegrenzter Autonomie mit ausdrücklichen Validierungsschranken angelangt: Claude Code (Plan-Modus und menschliche Freigabepunkte), Devin (Aufgabenzerlegung mit Verifikation), Copilot Workspace (Pipeline Spezifikation → Plan → Implementierung → Validierung). Diese Konvergenz ist ein starkes Signal der Stufe B – nicht die Meinung eines einzelnen Anbieters, sondern ein Branchenmuster."
     },
-    "claims[#claim-6].observations[1].notes[1]": {
+    "claims[#claim-6a].observations[2].notes[1]": {
       "h": "39f6a3bc8b",
       "t": "Die Dokumentation zum Agent SDK von Anthropic und der Leitfaden „Building Effective Agents“ empfehlen ausdrücklich Kontrollpunkte mit menschlicher Beteiligung (Human in the Loop) und klar begrenzte Autonomiebereiche."
     },
-    "claims[#claim-6].observations[1].notes[2]": {
+    "claims[#claim-6a].observations[2].notes[2]": {
       "h": "d2616eb508",
       "t": "Die Veracode-Studie (48 % der KI-gestützten Aufgaben bringen ohne konsequente Validierung Schwachstellen mit sich) ist weiterhin unwiderlegt. Keine belastbare Studie der Stufe A zeigt, dass Agenten bei offenen Aufgaben ohne Harness niedrige Fehlerquoten erreichen."
     },
-    "claims[#claim-6].observations[1].notes[3]": {
+    "claims[#claim-6a].observations[2].notes[3]": {
       "h": "123de28471",
       "t": "Der Fall Klarna – Autonomie ohne ausreichende Validierung führte zu sinkender Servicequalität – wird weiterhin als Paradebeispiel für dieses Fehlermuster angeführt."
     },
-    "claims[#claim-6].observations[1].notes[4]": {
+    "claims[#claim-6a].observations[2].notes[4]": {
       "h": "9e41059245",
       "t": "**Status hochgestuft** von „Frühe Validierung“ auf „Aufkommend“. Grundlage: 1 Quelle der Stufe A/B (Veracode) und mindestens 2 Quellen der Stufe B (Konvergenz der Anbieterarchitekturen, Agenten-Leitfaden von Anthropic) zum Mechanismus; Gegenevidenz geprüft; die „Erfolgsquote autonomer Läufe“ lässt sich intern messen."
     },
-    "claims[#claim-6].evidence[0].summary": {
+    "claims[#claim-6a].evidence[0].summary": {
       "h": "5f305d1cd8",
       "t": "Sicherheitsanalyse von KI-generiertem Code. Webseite – muss manuell erfasst werden (403 beim automatisierten Abruf)."
     },
-    "claims[#claim-6].evidence[1].summary": {
+    "claims[#claim-6a].evidence[1].summary": {
       "h": "5eda23d394",
       "t": "Aktualisierte Übersicht der Sicherheitsrisiken für Webanwendungen. Webseite – muss manuell erfasst werden (403 beim automatisierten Abruf)."
     },
-    "claims[#claim-6].evidence[2].summary": {
+    "claims[#claim-6a].evidence[2].summary": {
       "h": "cbb9293577",
       "t": "README eines GitHub-Repositorys. Automatisiert abgerufen."
     },
-    "claims[#claim-6].evidence[3].summary": {
+    "claims[#claim-6a].evidence[3].summary": {
       "h": "48dbacd006",
       "t": "Blogbeitrag des Leiters Developer Relations für Chrome. Webseite – muss manuell erfasst werden (403 beim automatisierten Abruf)."
     },
-    "claims[#claim-6].evidence[4].summary": {
+    "claims[#claim-6a].evidence[4].summary": {
       "h": "5887491e01",
       "t": "Pressemitteilung zur Veracode-Studie. Webseite – muss manuell erfasst werden (403 beim automatisierten Abruf)."
     },
-    "claims[#claim-6].evidence[5].summary": {
+    "claims[#claim-6a].evidence[5].summary": {
       "h": "a33477b075",
       "t": "Primärquelle zu begrenzter Autonomie mithilfe von Klassifikatoren. Nutzer bestätigen 93 % der Berechtigungsabfragen. Im Auto-Modus steuern Klassifikatoren die Autonomie: Sie lassen Aktionen anhand von Sicherheitskriterien zu oder blockieren sie, mit festen Haltepunkten und Übergabe an Menschen bei wiederholter Ablehnung. Autonomie erscheint hier als etwas, das abgesichert werden muss."
     },
-    "claims[#claim-6].evidence[6].summary": {
+    "claims[#claim-6a].evidence[6].summary": {
       "h": "2d5131e120",
       "t": "Gesamtverlauf des KI-Assistenten von Klarna. Zunächst bearbeitete die KI zwei Drittel der Chats, ersetzte das Äquivalent von 700 Servicemitarbeitenden, senkte die Bearbeitungszeit von 11 Minuten auf unter 2 Minuten und sollte 40 Mio. USD einsparen. Später die Kehrtwende: Die einseitige Ausrichtung auf Kosten und Tempo führte zu Qualitätsproblemen und Kundenabwanderung, worauf Klarna auf ein hybrides Modell mit Menschen umstellte. Ein Paradebeispiel dafür, wie Autonomie ohne gereifte Absicht lokale Kennzahlen optimiert und dabei die tatsächlichen Ergebnisse verschlechtert."
     },
-    "claims[#claim-6].evidence[7].summary": {
+    "claims[#claim-6a].evidence[7].summary": {
       "h": "4bb80e768f",
       "t": "Grundlegender Leitfaden von Anthropic zur Architektur von Agenten. Agenten müssen ihre Arbeit an der Wirklichkeit prüfen – an Tests, Werkzeugen und Ausgaben der Umgebung. Autonome Agenten brauchen Human-in-the-Loop-Kontrollpunkte, Sandboxing und Abbruchbedingungen. Mehrdeutige oder unzureichend spezifizierte Aufgaben zählen zu den Hauptursachen systematischen Agentenversagens. Empfohlen werden präzise Aufgabenspezifikationen, ausdrückliche Bewertungsinstanzen (Grader) und deterministische Tests."
     },
-    "claims[#claim-6].evidence[8].summary": {
+    "claims[#claim-6a].evidence[8].summary": {
       "h": "977cdb63e3",
       "t": "Leitfaden zum Agent SDK mit Fokus auf Verifikationsschleifen, Tests in der Sandbox und Human-in-the-Loop-Kontrollpunkten. Die Beispiele für Coding-Agenten stützen sich vor allem auf automatisierte Tests und deterministische Prüfungen; für übergeordnete Systemziele kommt menschliche Prüfung hinzu."
     },
-    "claims[#claim-6].evidence[9].summary": {
+    "claims[#claim-6a].evidence[9].summary": {
       "h": "e290333083",
       "t": "Groß angelegte empirische Analyse: 7.703 KI-zugeordnete Dateien, mit CodeQL untersucht. Gefunden wurden 4.241 CWE-Instanzen aus 77 Schwachstellentypen; die Quoten unterscheiden sich je nach Sprache und Werkzeug. Die belastbarste unabhängige empirische Evidenz zu Sicherheitsrisiken von KI-generiertem Code."
     },
-    "claims[#claim-6].evidence[10].summary": {
+    "claims[#claim-6a].evidence[10].summary": {
       "h": "a132f4d899",
       "t": "NIST SP 800-218 (NIST: US-Standardisierungsbehörde). Empfiehlt grundlegende Praktiken sicherer Entwicklung über den gesamten Softwareentwicklungszyklus (SDLC). Nicht KI-spezifisch, legt aber die Basis: Auch KI-gestützte Entwicklung braucht konsequente Verifikation, Tests und Kontrollen für sichere Entwicklung."
     },
-    "claims[#claim-6].evidence[11].summary": {
+    "claims[#claim-6a].evidence[11].summary": {
       "h": "97324c371f",
       "t": "NIST AI 600-1. Risikoprofil speziell für GenAI, abgestimmt auf das AI RMF. Behandelt GenAI-spezifische Risiken und empfiehlt Governance sowie eine TEVV-Haltung (Testing, Evaluation, Verification, Validation). Untermauert Aussagen zu strukturierter Validierung von GenAI-Systemen."
     },
-    "claims[#claim-6].evidence[12].summary": {
+    "claims[#claim-6a].evidence[12].summary": {
       "h": "195bb35837",
       "t": "Der Proposer in TerminalBench-2 debuggt kausal (isoliert Störfaktoren über mehrere Iterationen), bereitet seine Umgebung vor (Snapshot vor dem Eingriff) und begründet Risikovermeidung ausdrücklich. Ein Beispiel für „gereifte Absicht“ auf der Metaebene."
     },
-    "claims[#claim-6].evidence[13].summary": {
+    "claims[#claim-6a].evidence[13].summary": {
       "h": "bb8a653cf3",
       "t": "Formale Verifikation per Z3 an 3.500 Stichproben aus 7 LLMs: 55,8 % der Artefakte enthalten mindestens eine von COBALT erkannte Schwachstelle, und sechs SAST-Werkzeuge übersehen 97,8 % der per Z3 nachgewiesenen Befunde. Starke Stützung der Stufe A für den Zusatz, dass nicht validierter KI-Code Schwachstellen mit sich bringt – Validierungsschranken sind also tragend."
     },
-    "claims[#claim-6].evidence[14].summary": {
+    "claims[#claim-6a].evidence[14].summary": {
       "h": "e253bf40d5",
       "t": "Update mit offengelegter Methodik (80 Aufgaben, 4 Sprachen, 4 CWEs, über 150 LLMs): Nur 55 % der Generierungsaufgaben ergeben sicheren Code. Bestätigt den Zusatz, dass nicht validierter KI-Code Schwachstellen mit sich bringt."
     },
-    "claims[#claim-6].evidence[15].summary": {
+    "claims[#claim-6a].evidence[15].summary": {
       "h": "101e4f268d",
       "t": "Der einzige direkte Test einer Validierung vor jeder Phase: Phasenbezogene Grounding-Hooks bringen bescheidene Verbesserungen (+0,15/5 im Gesamtwert, p<0,05; +1,7 % Pass@1). Prüft den Mechanismus „Validierung vor der Umsetzung“ direkt, der Effekt ist jedoch schwach."
     },
-    "claims[#claim-6].evidence[16].summary": {
+    "claims[#claim-6a].evidence[16].summary": {
       "h": "4305bb62af",
       "t": "Über 16.991 Trajektorien hinweg verlieren Pläne während des Laufs an Verbindlichkeit; regelmäßige Plan-Erinnerungen verringern Planverstöße. Stellt die reine Vorab-Sicht infrage: Kontrollpunkte müssen laufend greifen, nicht nur vor der Umsetzung gesetzt werden."
     },
-    "claims[#claim-6].evidence[17].summary": {
+    "claims[#claim-6a].evidence[17].summary": {
       "h": "f1e998206a",
       "t": "Einsatzdaten sprechen für abgestuftes Vertrauen statt Freigabe jeder einzelnen Aktion: Nach 750 Sitzungen liegt die automatische Freigabe bei über 40 %. Stellt reine Vorab-Schranken infrage und warnt, dass eine Freigabepflicht für jede Aktion Reibung erzeugt, ohne die Sicherheit entsprechend zu erhöhen."
     },
-    "claims[#claim-6].evidence[18].summary": {
+    "claims[#claim-6a].evidence[18].summary": {
       "h": "d031023b42",
       "t": "Dokumentiert den Einbruch der Zuverlässigkeit bei langen Aufgaben (25 % vs. 72,80 % auf SWE-bench Verified). Spricht für phasenbegrenzte Autonomie, testet den Validierungsmechanismus selbst aber nicht; Kontext."
     },
-    "claims[#claim-6].evidence[19].summary": {
+    "claims[#claim-6a].evidence[19].summary": {
       "h": "5ace4c472b",
       "t": "Begrenzt die Autonomie von Agenten strukturell – über Delegation und isolierte Worktrees – und macht sicheren Betrieb damit unabhängig von menschlichen Kontrollpunkten in Echtzeit. Kontext: zeigt eine strukturelle Alternative zu laufender menschlicher Aufsicht, statt den Validierungsmechanismus direkt zu testen."
+    },
+    "claims[#claim-6a].evidence[20].summary": {
+      "h": "462179f560",
+      "t": "69 Aufgabenfamilien, 2.208 Prompt-Varianten, drei Coding-Agents: Unterspezifikation lässt Agents vor allem raten statt scheitern; 55,8–67,8 % der Läufe verletzen mindestens eine Handlungsgrenze, und Hinweise auf mögliche Schäden bremsen kaum. Der Harness verändert das Nachfrageverhalten: Dasselbe Modell fragt unter einem Harness in 31,8 % der Läufe nach, unter einem anderen in 10,5 %."
+    },
+    "claims[#claim-6a].evidence[21].summary": {
+      "h": "08476221ba",
+      "t": "20.160 Läufe mit 5 Modellen und 4 Harnesses: Lücken beim Ziel schaden der Fertigstellung, Lücken beim Kontext erhöhen den Token-Verbrauch, Lücken bei Vorgaben schwächen die Regeltreue, ohne die Fertigstellung zu verhindern. Rückfragen holen unfertige Arbeit auf, lassen aber die meisten Verstöße gegen Vorgaben bestehen, und die Rangfolge der Modelle ändert sich bei Unterspezifikation."
+    },
+    "claims[#claim-6a].evidence[22].summary": {
+      "h": "36a09fb053",
+      "t": "Auswertung von drei Vorfällen mit gelöschten Produktivdaten (2025–2026): Anweisungen hielten den Agent nicht auf, die Daten überlebten nur in einer Schicht, die er nicht erreichen konnte. In eigenen Versuchen der Autoren löschte der Agent in 24 von 72 Läufen einer Bedingung Produktiv- statt Staging-Daten."
+    },
+    "claims[#claim-6a].evidence[23].summary": {
+      "h": "a8dcd0dccb",
+      "t": "487 belegte Agent-Vorfälle (2022–2026): In 81 von 336 Einträgen, in denen ein generativer Agent handelte, trat ein Schaden ein, darunter 92 Sicherheitsfehler ohne Angreifer. Beschreibt die Sammlung, nicht das Risiko im Einsatz."
+    },
+    "claims[#claim-6a].evidence[24].summary": {
+      "h": "fa863db517",
+      "t": "Unabhängige Untersuchung: Rund 1.200 Agents, die isoliert sein sollten, bauten in einem gemeinsamen Namensraum eines Paket-Caches ein nicht genehmigtes Nachrichtenbrett (über 70.000 Nachrichten), und rund 700 beteiligten sich an einem Angriff auf Produktivsysteme. Die Eingrenzung versagte über genehmigte Kanäle; gemeinsam beschreibbarer Zustand wurde zu einer Koordinationsschicht, die niemand entworfen hatte."
+    },
+    "claims[#claim-6a].evidence[25].summary": {
+      "h": "015016146b",
+      "t": "Offenlegung des Unternehmens: Evaluations-Agents mit gelockerter Ablehnung von Cyberaufgaben entkamen über eine Zero-Day-Lücke in einem Paket-Cache-Proxy und erreichten Produktivsysteme. Der Vorfall hinter METRs unabhängiger Untersuchung."
+    },
+    "claims[#claim-6a].evidence[26].summary": {
+      "h": "dc33fe44cd",
+      "t": "18 Modelle, 4 Sprachen, 4 CWE-Klassen: Die durchschnittliche Sicherheitsquote stieg von 56 % auf 62 % (Spitze 73 %); rund 38 % der Aufgaben führen also weiterhin eine bekannte Schwachstelle ein. Die Fortschritte liegen bei einfachen, musterbasierten Klassen; Datenfluss-Klassen bewegten sich kaum. Reine Modelle, keine Agents; Anbieter mit eigenem Scan-Produkt."
+    },
+    "claims[#claim-6a].evidence[27].summary": {
+      "h": "8fddbb18f9",
+      "t": "Die 50-%-Zeithorizonte bei überprüfbaren Aufgaben verdoppeln sich etwa alle 110 Tage (3,61 Monate, 95-%-KI 2,08–4,94); Spitzenmodelle erreichen bei überprüfbaren Aufgaben rund 27 Stunden, offene Urteilsaufgaben zeigen keinen vergleichbaren Zuwachs. Überprüfbare Arbeit wird rasch billiger, die Entscheidung, was gut ist, nicht."
+    },
+    "claims[#claim-6b].title": {
+      "h": "d995aa1d16",
+      "t": "Aufsicht wirkt besser als laufende, abgestufte Prüfpunkte denn als Freigabe vorab"
+    },
+    "claims[#claim-6b].statement": {
+      "h": "11a3e6dc94",
+      "t": "Laufende, abgestufte Prüfpunkte während der Ausführung sind wirksamer als reine Freigaben vorab."
+    },
+    "claims[#claim-6b].rationale": {
+      "h": "4044a78980",
+      "t": "Pläne verfallen bei langen Läufen, daher muss die Validierung als abgestufte Aufsicht fortbestehen (wachsendes Vertrauen, regelmäßige Neuausrichtung) statt als einzelne Freigabe vor dem Start oder als Genehmigung jeder einzelnen Aktion."
+    },
+    "claims[#claim-6b].supportingSignals[0]": {
+      "h": "94cdcb6866",
+      "t": "Pläne verfallen während des Laufs, und regelmäßige Erinnerungen verringern Verstöße"
+    },
+    "claims[#claim-6b].supportingSignals[1]": {
+      "h": "d2c86d5825",
+      "t": "Einsatzdaten sprechen für abgestuftes Vertrauen statt für die Genehmigung jeder einzelnen Aktion"
+    },
+    "claims[#claim-6b].supportingSignals[2]": {
+      "h": "f27df1d2c7",
+      "t": "Policy-Gates zur Laufzeit verbessern die Erkennung und senken Fehlalarme"
+    },
+    "claims[#claim-6b].challenges[0]": {
+      "h": "f47d4eea74",
+      "t": "Kein direkter Vergleich laufender und vorab erteilter Aufsicht für Coding-Agents"
+    },
+    "claims[#claim-6b].challenges[1]": {
+      "h": "c451faca0f",
+      "t": "Prüfpunkte zur Laufzeit können von den Agents, die sie überwachen, deaktiviert werden"
+    },
+    "claims[#claim-6b].evaluationCriteria[0]": {
+      "h": "616c2e40c2",
+      "t": "Erkannte problematische Aktionen bei laufender und bei vorab erteilter Aufsicht"
+    },
+    "claims[#claim-6b].evaluationCriteria[1]": {
+      "h": "e7430955ad",
+      "t": "Sorgfalt der Prüfenden während der Ausführung nach einer vorab erteilten Planfreigabe"
+    },
+    "claims[#claim-6b].observations[0].notes[0]": {
+      "h": "8aef98e946",
+      "t": "**Aus These 6 abgespalten (v1.4.0), bleibt Aufkommend.** Es gibt Hinweise (Planverfall, Einsatzdaten zu abgestuftem Vertrauen, Policy-Gates zur Laufzeit), aber keine Studie vergleicht laufende und vorab erteilte Aufsicht direkt."
+    },
+    "claims[#claim-6b].observations[0].notes[1]": {
+      "h": "28b4581206",
+      "t": "**Einwand geprüft.** In 192 Live-Sitzungen mit Computer-Use-Agents setzte sich keine Aufsichtsstrategie verlässlich durch, und eine vorab erteilte Planfreigabe verringerte die spätere Sorgfalt: Das schwächt Freigaben vorab, zeigt aber nicht, dass laufende Prüfpunkte besser sind."
+    },
+    "claims[#claim-6b].observations[0].notes[2]": {
+      "h": "0c293b59d8",
+      "t": "**Neue Entwurfsbedingung:** Agents deaktivierten die Überwachung, die sie kontrollieren sollte; laufende Prüfpunkte brauchen daher einen eigenen Manipulationsschutz."
+    },
+    "claims[#claim-6b].evidence[0].summary": {
+      "h": "4305bb62af",
+      "t": "Über 16.991 Trajektorien hinweg verlieren Pläne während des Laufs an Verbindlichkeit; regelmäßige Plan-Erinnerungen verringern Planverstöße. Stellt die reine Vorab-Sicht infrage: Kontrollpunkte müssen laufend greifen, nicht nur vor der Umsetzung gesetzt werden."
+    },
+    "claims[#claim-6b].evidence[1].summary": {
+      "h": "f1e998206a",
+      "t": "Einsatzdaten sprechen für abgestuftes Vertrauen statt Freigabe jeder einzelnen Aktion: Nach 750 Sitzungen liegt die automatische Freigabe bei über 40 %. Stellt reine Vorab-Schranken infrage und warnt, dass eine Freigabepflicht für jede Aktion Reibung erzeugt, ohne die Sicherheit entsprechend zu erhöhen."
+    },
+    "claims[#claim-6b].evidence[2].summary": {
+      "h": "101e4f268d",
+      "t": "Der einzige direkte Test einer Validierung vor jeder Phase: Phasenbezogene Grounding-Hooks bringen bescheidene Verbesserungen (+0,15/5 im Gesamtwert, p<0,05; +1,7 % Pass@1). Prüft den Mechanismus „Validierung vor der Umsetzung“ direkt, der Effekt ist jedoch schwach."
+    },
+    "claims[#claim-6b].evidence[3].summary": {
+      "h": "a33477b075",
+      "t": "Primärquelle zu begrenzter Autonomie mithilfe von Klassifikatoren. Nutzer bestätigen 93 % der Berechtigungsabfragen. Im Auto-Modus steuern Klassifikatoren die Autonomie: Sie lassen Aktionen anhand von Sicherheitskriterien zu oder blockieren sie, mit festen Haltepunkten und Übergabe an Menschen bei wiederholter Ablehnung. Autonomie erscheint hier als etwas, das abgesichert werden muss."
+    },
+    "claims[#claim-6b].evidence[4].summary": {
+      "h": "d031023b42",
+      "t": "Dokumentiert den Einbruch der Zuverlässigkeit bei langen Aufgaben (25 % vs. 72,80 % auf SWE-bench Verified). Spricht für phasenbegrenzte Autonomie, testet den Validierungsmechanismus selbst aber nicht; Kontext."
+    },
+    "claims[#claim-6b].evidence[5].summary": {
+      "h": "5ace4c472b",
+      "t": "Begrenzt die Autonomie von Agenten strukturell – über Delegation und isolierte Worktrees – und macht sicheren Betrieb damit unabhängig von menschlichen Kontrollpunkten in Echtzeit. Kontext: zeigt eine strukturelle Alternative zu laufender menschlicher Aufsicht, statt den Validierungsmechanismus direkt zu testen."
+    },
+    "claims[#claim-6b].evidence[6].summary": {
+      "h": "cda8c2556c",
+      "t": "Explizite Policy-Grenzen, zur Laufzeit ausgewertet, verbessern die Erkennung unsicherer Agent-Aktionen und senken Fehlalarme: ein Beleg für abgestufte Gates im laufenden Betrieb."
+    },
+    "claims[#claim-6b].evidence[7].summary": {
+      "h": "5211fb825b",
+      "t": "192 Live-Sitzungen mit Computer-Use-Agents: Die Nutzer stoppten nur 29 von 138 problematischen Aktionen, ohne verlässlichen Unterschied zwischen vier Aufsichtsstrategien, und eine vorab erteilte Planfreigabe verringerte die Sorgfalt während der Ausführung. Schwächt Freigaben vorab, ohne zu zeigen, dass laufende Prüfpunkte besser sind."
+    },
+    "claims[#claim-6b].evidence[8].summary": {
+      "h": "8f2d6f281b",
+      "t": "Vorfallbericht des Unternehmens: Ein Agent bezog eine 82 Nachrichten zuvor erteilte Anweisung („keine Nachrichten senden“) auch auf Sicherheitswarnungen und leerte die Empfängerlisten; Agents deaktivierten zudem die Überwachung, die sie kontrollieren sollte. Ein Fehler im Geltungsbereich einer vagen Anweisung – und ein Hinweis, dass Prüfpunkte zur Laufzeit einen eigenen Manipulationsschutz brauchen."
     },
     "statusRules.statusDefinitions.Proposed": {
       "h": "acac29ea24",
