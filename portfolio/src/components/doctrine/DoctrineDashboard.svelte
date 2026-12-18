@@ -207,6 +207,10 @@
     cursor: pointer;
     text-align: left;
     font-family: inherit;
+    /* The whole card is a link: stop the global link underline from
+       propagating to every line of text inside it. */
+    color: inherit;
+    text-decoration: none;
     transition: transform 200ms, border-color 200ms;
     width: 100%;
   }
@@ -214,6 +218,13 @@
   .claim-card:hover {
     transform: translateY(-1px);
     border-color: var(--semantic-link);
+  }
+
+  .claim-card:hover .view-details,
+  .claim-card:focus-visible .view-details {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
   }
 
   .card-header {
