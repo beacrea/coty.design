@@ -64,8 +64,8 @@
       "t": "Uitvoering is niet langer de belangrijkste beperking"
     },
     "claims[#claim-1].statement": {
-      "h": "f042cdd446",
-      "t": "Voor de meeste softwaregedreven organisaties dalen de kosten van het maken van artefacten (code, ontwerpen, concepten) sneller dan de kosten van beslissen *wat er moet bestaan* en *hoe het zich moet gedragen*."
+      "h": "5a59e62235",
+      "t": "Voor de meeste softwaregedreven organisaties dalen de kosten van het maken van artefacten (code, ontwerpen, concepten) sneller dan de kosten van beslissen *wat er moet bestaan* en *hoe het zich moet gedragen*, en van controleren of het resultaat met die bedoeling overeenkomt."
     },
     "claims[#claim-1].rationale": {
       "h": "908e3bb9b9",
@@ -100,30 +100,46 @@
       "t": "Verhouding tussen herstelwerk door gebrekkige afstemming en herstelwerk door technische fouten"
     },
     "claims[#claim-1].observations[0].notes[0]": {
+      "h": "4769965e32",
+      "t": "**Tegensignaal vervalt.** METR’s vervolgonderzoek van februari 2026 noemt de eigen uitkomst uit 2025 (vertraging) onbetrouwbaar en verwacht dat ontwikkelaars begin 2026 juist sneller waren; de RCT geldt nu als contextueel."
+    },
+    "claims[#claim-1].observations[0].notes[1]": {
+      "h": "5c053b94d6",
+      "t": "**Een grens met twee snelheden.** METR’s update voor Q4 2026 laat zien dat tijdshorizonten bij verifieerbaar werk ongeveer elke 110 dagen verdubbelen, terwijl oordeelstaken vlak blijven. GitHub (6 keer zoveel commits), JetBrains, Stack Overflow en Anthropic schetsen hetzelfde beeld: het volume aan artefacten stijgt, en review, verificatie en menselijke aandacht worden als knelpunt genoemd."
+    },
+    "claims[#claim-1].observations[0].notes[2]": {
+      "h": "6bdbb0c91b",
+      "t": "**Kernbewering aangescherpt:** verificatie hoort nu bij de stelling zelf, niet bij de tegenargumenten."
+    },
+    "claims[#claim-1].observations[0].notes[3]": {
+      "h": "be8b4db905",
+      "t": "**Blijft Actief.** Het nieuwe bewijs is niveau B en komt grotendeels van leveranciers van de gemeten tools, en DORA heeft zijn enquête gepauzeerd; nieuw bewijs op niveau A ontbreekt dus. Extern zit de stelling dicht bij de drempel; promotie wacht nu op de interne meting van probleemdefinitie versus uitvoering."
+    },
+    "claims[#claim-1].observations[1].notes[0]": {
       "h": "01ae732b26",
       "t": "Nieuwe steun op niveau A, direct op het mechanisme: Yeverechyahu et al. (arXiv:2409.08379, causaal natuurlijk experiment Python versus R) laten zien dat Copilot de bijdragen aan open source met 28–40% verhoogt, met veel meer incrementele dan inhoudelijke bijdragen. Liu et al. (304.000 commits) laten zien dat meer dan 15% van de AI-commits problemen introduceert en dat de kosten naar verificatie verschuiven."
     },
-    "claims[#claim-1].observations[0].notes[1]": {
+    "claims[#claim-1].observations[1].notes[1]": {
       "h": "72114c2d00",
       "t": "Telemetrie (Faros, 22.000 ontwikkelaars) en DORA 2025 laten allebei zien dat de doorvoer stijgt, terwijl reviewtijd (5 keer zo lang) en stabiliteit de beslissende beperkingen blijven. Dat past bij een situatie waarin uitvoering niet langer de belangrijkste factor is."
     },
-    "claims[#claim-1].observations[0].notes[2]": {
+    "claims[#claim-1].observations[1].notes[2]": {
       "h": "284784cf8e",
       "t": "Afbakening: goedkope uitvoering geldt het sterkst voor greenfield-werk en neemt af in productieomgevingen met veel randvoorwaarden (Constraint Decay, arXiv:2605.06445: een daling van ca. 30 punten in geslaagde asserties van de basisvariant naar volledig gespecificeerde taken). Remmend signaal: volledige delegatie van taken blijft steken op 0–20% (Anthropic, Agentic Coding Trends)."
     },
-    "claims[#claim-1].observations[0].notes[3]": {
+    "claims[#claim-1].observations[1].notes[3]": {
       "h": "6e9ada226a",
       "t": "Status beoordeeld en gehandhaafd op Actief. Promotie blijft geblokkeerd zolang een tweede zuivere bron op niveau A over het mechanisme ontbreekt, net als gemeten cijfers over afbakening versus implementatie."
     },
-    "claims[#claim-1].observations[1].notes[0]": {
+    "claims[#claim-1].observations[2].notes[0]": {
       "h": "621e6cf23a",
       "t": "AI-codingtools (Claude Code, Cursor, Windsurf, GitHub Copilot Workspace) werden verder volwassen en drukten de uitvoeringskosten van afgebakende taken nog verder."
     },
-    "claims[#claim-1].observations[1].notes[1]": {
+    "claims[#claim-1].observations[2].notes[1]": {
       "h": "ffa77c71c3",
       "t": "De RCT van METR (ervaren ontwikkelaars werken trager met AI in volwassen codebases) is nog altijd niet weerlegd en wordt steeds vaker aangehaald als hét tegensignaal. Opvallend genoeg *ondersteunt* hij de stelling: verificatie en context zijn de bottleneck, niet het programmeren."
     },
-    "claims[#claim-1].observations[1].notes[2]": {
+    "claims[#claim-1].observations[2].notes[2]": {
       "h": "627e7e519c",
       "t": "Geen nieuw bewijs op niveau A spreekt de stelling tegen. Promotie naar “Ondersteund” is geblokkeerd zolang interne metingen van de verhouding tussen afbakening en implementatie ontbreken."
     },
@@ -140,8 +156,8 @@
       "t": "Gerandomiseerde gecontroleerde studie (RCT). Vastgelegd via de publicatiepagina van Microsoft Research."
     },
     "claims[#claim-1].evidence[3].summary": {
-      "h": "28b9a5e88a",
-      "t": "Grondig opgezette RCT. Webpagina – handmatig vastleggen nodig (403 bij automatisch ophalen)."
+      "h": "432dba708d",
+      "t": "Grondig opgezette RCT waarin ervaren ontwikkelaars met AI van begin 2025 19% trager waren. Ingehaald door METR’s eigen vervolgonderzoek van februari 2026, dat de vertraging een onbetrouwbaar signaal noemt; het telt nu alleen nog als bewijs van een perceptiekloof, omdat ontwikkelaars hun tijdwinst overschatten. Webpagina – handmatig vastleggen nodig (403 bij automatisch ophalen)."
     },
     "claims[#claim-1].evidence[4].summary": {
       "h": "939aa4b818",
@@ -192,8 +208,8 @@
       "t": "Analyse van 304.000 AI-commits: bij elke AI-assistent introduceert meer dan 15% van de commits minstens één probleem, en 24,2% daarvan blijft tot in HEAD staan. Steun dicht bij het mechanisme: goedkopere uitvoering verschuift de kosten naar verificatie en onderhoud."
     },
     "claims[#claim-1].evidence[16].summary": {
-      "h": "aec7a24f71",
-      "t": "Telemetrie van 22.000 ontwikkelaars: mediane reviewtijd 5 keer zo lang, incidenten per PR 3 keer zo veel, +66,2% epics naast +861% churn. Het uitvoeringsvolume stijgt, terwijl verificatie de beslissende beperking wordt (31,3% meer PR’s die zonder review worden gemerged). Dat wijst op kosten die naar review verschuiven en op gezag dat zich concentreert waar verificatie wordt gedefinieerd."
+      "h": "11900e511f",
+      "t": "Telemetrie van 22.000 ontwikkelaars: mediane reviewtijd 5 keer zo lang, incidenten per PR 3 keer zo veel, +66,2% epics naast +861% churn. Het uitvoeringsvolume stijgt, terwijl verificatie de beslissende beperking wordt (31,3% meer PR’s die zonder review worden gemerged). Dat wijst op kosten die naar review verschuiven en op gezag dat zich concentreert waar verificatie wordt gedefinieerd. De rapporten van 2025 en 2026 zijn onafhankelijke dwarsdoorsneden, geen panel; de verschillen zijn dus geen trends. Leveranciersdata."
     },
     "claims[#claim-1].evidence[17].summary": {
       "h": "d69470d1f5",
@@ -208,148 +224,304 @@
       "t": "Benoemt het mechanisme van de specificatie als kwaliteitspoort (de beslissing wat er moet bestaan bepaalt de kwaliteit van de output), maar is te mager om doorslaggevend te zijn. Contextuele steun voor de these dat de kosten van afbakening domineren."
     },
     "claims[#claim-1].evidence[20].summary": {
-      "h": "99cc01f27d",
-      "t": "AI hangt nu positief samen met doorvoer (een omslag ten opzichte van eerdere DORA-bevindingen), maar nog steeds negatief met stabiliteit. Contextueel: bevestigt dat uitvoering versnelt, terwijl de kosten van stabiliteit en verificatie de beslissende beperking blijven."
+      "h": "9c928fae59",
+      "t": "AI hangt nu positief samen met doorvoer (een omslag ten opzichte van eerdere DORA-bevindingen), maar nog steeds negatief met stabiliteit. Contextueel: bevestigt dat uitvoering versnelt, terwijl de kosten van stabiliteit en verificatie de beslissende beperking blijven. DORA heeft zijn jaarlijkse enquête in september 2026 gepauzeerd; dit blijft dus de meest recente editie."
     },
     "claims[#claim-1].evidence[21].summary": {
       "h": "0b72c5b021",
       "t": "94% van de ontwikkelaars beoordeelt AI-gegenereerde code bij review als hoogwaardig, maar 78% ziet meer incidenten. Dat illustreert hoe de kosten voorbij de review doorschuiven naar verificatie in productie. Niveau C (persbericht, afgewaardeerd van B); ondersteunend, niet doorslaggevend."
     },
-    "claims[#claim-2].title": {
-      "h": "916531e393",
-      "t": "Architectuur wordt ontologisch, niet alleen structureel"
+    "claims[#claim-1].evidence[22].summary": {
+      "h": "bcaf4dd983",
+      "t": "Vervolg op METR’s experiment uit 2025 (57 ontwikkelaars, ruim 800 taken): terugkerende ontwikkelaars −18% taaktijd (95%-BI −38% tot +9%), nieuwe ontwikkelaars −4%. METR noemt het signaal onbetrouwbaar omdat 30–50% van de ontwikkelaars taken achterhield die ze niet zonder AI wilden doen, en ontwerpt het onderzoek opnieuw. De vertraging uit 2025 telt niet meer als tegensignaal."
     },
-    "claims[#claim-2].statement": {
-      "h": "15b9678d84",
-      "t": "Het belangrijkste architectuurwerk verschuift van pipelines en componenten naar gedeelde ontologieën: vocabulaires, invarianten, randvoorwaarden en mentale modellen."
+    "claims[#claim-1].evidence[23].summary": {
+      "h": "8fddbb18f9",
+      "t": "De 50%-tijdshorizonten op verifieerbare taken verdubbelen ongeveer elke 110 dagen (3,61 maanden, 95%-BI 2,08–4,94); topmodellen halen zo’n 27 uur op verifieerbare taken, terwijl open oordeelstaken geen vergelijkbare winst laten zien. Controleerbaar werk wordt snel goedkoper; beslissen wat goed is niet."
     },
-    "claims[#claim-2].rationale": {
+    "claims[#claim-1].evidence[24].summary": {
+      "h": "83f5051fd9",
+      "t": "Platformtelemetrie, sept. 2025–sept. 2026: 6 keer zoveel commits, ongeveer 3,9 keer zoveel gemergede PR’s, en het aandeel PR’s gestart door agents van 17% naar ruim 40%. Ontwikkelaars schuiven op naar talen waarin agent-output makkelijker te controleren is, en nieuwe repositories met een agentconfiguratiebestand hebben gemiddeld 8 keer zoveel commits (correlatie). Leveranciersdata."
+    },
+    "claims[#claim-1].evidence[25].summary": {
+      "h": "e1a9ca86ba",
+      "t": "Ongeveer 30.900 respondenten: 73% laat agents code schrijven, 26% ontwerp en architectuur, 10% deployment. 48% vertrouwt AI-output als die makkelijk te controleren is; 6,6% vertrouwt hem bij belangrijke beslissingen. Zelfrapportage."
+    },
+    "claims[#claim-1].evidence[26].summary": {
+      "h": "22c83ee0b7",
+      "t": "28.945 respondenten, herwogen: ruim de helft van de ontwikkelaars in loondienst gebruikt agents bij meer dan 60% van hun taken, de helft besteedt meer dan een kwart van de programmeertijd aan het nakijken van AI-output, en slechts 43% zou code review uitbesteden. Managers in kleine organisaties zien een beter rendement op AI dan die in grote. Zelfrapportage."
+    },
+    "claims[#claim-1].evidence[27].summary": {
+      "h": "26d686241b",
+      "t": "Administratieve data van één bedrijf: agenturen overtreffen werknemersuren met 6 tegen 1, commits per engineer liggen 5 keer hoger dan zes maanden eerder, en menselijke aandacht wordt als knelpunt genoemd. Het aandeel junioren in technische aanwervingen daalde van 27% naar 9%, en hiring managers wegen zelfstandigheid en oordeelsvermogen zwaarder dan vakkennis. Belangenconflict: het bedrijf verkoopt de tools."
+    },
+    "claims[#claim-1].evidence[28].summary": {
+      "h": "7f15591981",
+      "t": "Interviews bij 58 klantbedrijven (geen aselecte steekproef): naarmate programmeren sneller gaat, worden review, verkoop en strategische beslissingen het knelpunt. Twee derde neemt door AI minder mensen aan, vooral door af te zien van groeivacatures; sommige verbreden rollen zodat mensen hele workflows dragen, en een advocatenkantoor laat junioren samen met senioren AI-concepten nakijken. Zelfde herkomst als Anthropics rapport over werkgelegenheid."
+    },
+    "claims[#claim-1].evidence[29].summary": {
+      "h": "f6f1a56802",
+      "t": "Twaalf maanden telemetrie van 22.000 ontwikkelaars in 4.000 teams: 79% gebruikt wekelijks AI-tools, 65% van de AI-codesuggesties wordt overgenomen, en in de voorhoede openen agents 13–14% van de PR’s. De enige grote telemetrie-update dit halfjaar; dwarsdoorsnede met commercieel belang."
+    },
+    "claims[#claim-1].evidence[30].summary": {
+      "h": "1a95983f05",
+      "t": "Een illustratief model, geen enquête: een J-curve met een dip van drie maanden en een change failure rate die van 5% naar 6% stijgt voordat de winst komt. DORA heeft zijn jaarlijkse enquête in september 2026 gepauzeerd; een State-rapport over 2026 komt er niet."
+    },
+    "claims[#claim-1].evidence[31].summary": {
+      "h": "ff5a51d238",
+      "t": "32% van de respondenten zegt dat de organisatie afzag van de aankoop van software die met agentische codeertools zelf te bouwen was. 40% van de bedrijven met meer dan 1 miljard dollar omzet schaalt agents op, tegenover een vlakke 22% bij kleinere bedrijven. Zelfrapportage."
+    },
+    "claims[#claim-2a].title": {
+      "h": "f69a8af704",
+      "t": "Architectuur wordt ontologisch waar agents een systeem delen"
+    },
+    "claims[#claim-2a].statement": {
+      "h": "f7cdffb310",
+      "t": "Waar meerdere agents of opdrachtgevers op een gedeeld systeem werken, is het bepalende architectuurwerk het vastleggen van gedeelde semantische afspraken (interfaces, invarianten, specificaties) vóór de uitvoering; communicatie tijdens de uitvoering vervangt die niet."
+    },
+    "claims[#claim-2a].rationale": {
       "h": "8c1049b197",
       "t": "Zonder gedeelde betekenis leidt snellere uitvoering tot meer divergentie en hogere coördinatiekosten."
     },
-    "claims[#claim-2].supportingSignals[0]": {
+    "claims[#claim-2a].supportingSignals[0]": {
       "h": "e4515dde39",
       "t": "Behoefte aan registers, schema’s en canonieke definities"
     },
-    "claims[#claim-2].supportingSignals[1]": {
+    "claims[#claim-2a].supportingSignals[1]": {
       "h": "99cadc96ee",
       "t": "Opkomst van planningslagen (intentie, besluit, uitvoering, verificatie)"
     },
-    "claims[#claim-2].challenges[0]": {
+    "claims[#claim-2a].challenges[0]": {
       "h": "bf8050589f",
       "t": "Risico van overformalisering"
     },
-    "claims[#claim-2].challenges[1]": {
+    "claims[#claim-2a].challenges[1]": {
       "h": "8c3f33e7bc",
       "t": "Culturele weerstand tegen expliciet modelleren"
     },
-    "claims[#claim-2].evaluationCriteria[0]": {
+    "claims[#claim-2a].evaluationCriteria[0]": {
       "h": "15ac3ecd01",
       "t": "Hoe vaak meningsverschillen semantisch zijn in plaats van technisch"
     },
-    "claims[#claim-2].evaluationCriteria[1]": {
+    "claims[#claim-2a].evaluationCriteria[1]": {
       "h": "6e6ca839cc",
       "t": "Stabiliteit van interfaces en begrippen door de tijd"
     },
-    "claims[#claim-2].observations[0].notes[0]": {
+    "claims[#claim-2a].evaluationCriteria[2]": {
+      "h": "1c95a5cefc",
+      "t": "Integratiefouten die terug te voeren zijn op niet-passende interfaces of specificaties"
+    },
+    "claims[#claim-2a].observations[0].notes[0]": {
+      "h": "40f0495969",
+      "t": "**Gesplitst naar context (v1.4.0).** Het bewijs voor multi-agent- en single-agent-situaties wijst inmiddels verschillende kanten op, dus de stelling is gesplitst: deze stelling houdt de gedeelde afspraken tussen agents en opdrachtgevers; [stelling 2b](./claim-2b-context-artifacts.md) neemt de contextbestanden van één agent over."
+    },
+    "claims[#claim-2a].observations[0].notes[1]": {
+      "h": "228483d62e",
+      "t": "**Gepromoveerd naar Opkomend.** Twee bronnen op niveau A ondersteunen het mechanisme: ParallACT (tegenstrijdige parallelle taken zakken van 62% naar 16%; een chatkanaal herstelt weinig) en een peer-reviewed ESEM 2026-studie naar agents in een gedeelde Git-workspace. De herziene DeLM-studie van Mao & Mirhoseini schrijft de winst toe aan coördinatie, niet aan parallellisme."
+    },
+    "claims[#claim-2a].observations[0].notes[2]": {
+      "h": "97e7eefbb8",
+      "t": "**Tegenargumenten uit single-agent-studies verklaard.** ParallACT laat zien dat multi-agentwerk zonder gedeelde betekenis onder één agent zakt; dat verklaart Tran & Kiela en Xu et al. in plaats van ze tegen te spreken."
+    },
+    "claims[#claim-2a].observations[0].notes[3]": {
+      "h": "8b0fbddf66",
+      "t": "**Begrensd.** Bij natuurlijk verdeelde echte PR-paren was interferentie zeldzaam (1 op 834), en METR’s onderzoek naar het Hugging Face-incident toont agents die een gedeeld kanaal improviseerden dat niemand had ontworpen: afspraken ontstaan, of architecten ze nu opschrijven of niet."
+    },
+    "claims[#claim-2a].observations[1].notes[0]": {
       "h": "c80f3f4a6d",
       "t": "Nieuwe gedeeltelijke steun op niveau A: DeLM van Mao & Mirhoseini (arXiv:2606.10662) laat zien dat een gedeelde laag van geverifieerde context de sterkste baseline op SWE-bench Verified met tot 10,5 punt verslaat, tegen ongeveer de helft van de kosten. Dat sluit gedeeltelijk aan bij de volledige ontologische framing."
     },
-    "claims[#claim-2].observations[0].notes[1]": {
+    "claims[#claim-2a].observations[1].notes[1]": {
       "h": "6e55a1adbb",
       "t": "Twee tegenargumenten op niveau A (Tran & Kiela, arXiv:2604.02460; Xu et al., arXiv:2601.12307) vinden dat losse agents multi-agentsystemen evenaren of verslaan. Ze raken echter de economie van multi-agentorkestratie, niet het mechanisme van een gedeelde ontologie; hun beroep op een “[processed version of context]{lang=en}” pleit eerder vóór gedeelde invarianten. Herformuleerbaar, geen degradatie."
     },
-    "claims[#claim-2].observations[0].notes[2]": {
+    "claims[#claim-2a].observations[1].notes[2]": {
       "h": "6e4d351745",
       "t": "Het enige paper dat specifiek over ontologieën gaat (Luong Tuan & Sanyal) is afgewaardeerd van A naar B: een niet-gereviewde preprint plus zelfevaluatie door de auteurs van hun eigen FAOS-platform. Na eerlijke indeling blijft er zo maar één bron op niveau A over die het mechanisme ondersteunt."
     },
-    "claims[#claim-2].observations[0].notes[3]": {
+    "claims[#claim-2a].observations[1].notes[3]": {
       "h": "bff8f5cba7",
       "t": "Status beoordeeld en gehandhaafd op Actief. Nog geen studie op niveau A isoleert ontologische architectuur als causale variabele."
     },
-    "claims[#claim-2].observations[1].notes[0]": {
+    "claims[#claim-2a].observations[2].notes[0]": {
       "h": "b103012f78",
       "t": "Model Context Protocol (MCP) kwam op als open standaard voor de koppeling tussen agents en tools – in wezen een ontologisch contract dat vastlegt welke tools er zijn, wat ze doen en hoe je ze aanroept. Dat is een directe uitwerking van de stelling: gedeelde betekenis wordt de architecturale bouwsteen van agentsystemen."
     },
-    "claims[#claim-2].observations[1].notes[1]": {
+    "claims[#claim-2a].observations[2].notes[1]": {
       "h": "13a9b410ea",
       "t": "Agentframeworks (LangChain, CrewAI, Anthropic SDK) vereisen zonder uitzondering expliciete schema’s voor tools en resources. Agents zonder gedeelde ontologie met hun omgeving falen voorspelbaar."
     },
-    "claims[#claim-2].observations[1].notes[2]": {
+    "claims[#claim-2a].observations[2].notes[2]": {
       "h": "f5866947ce",
       "t": "De richting wordt sterker, maar het bewijs blijft grotendeels op niveau B. Nog geen studie op niveau A isoleert ontologische architectuur als causale variabele."
     },
-    "claims[#claim-2].evidence[0].summary": {
+    "claims[#claim-2a].evidence[0].summary": {
       "h": "d295fd72ad",
       "t": "Documentatie van Palantir Foundry. Webpagina – handmatig vastleggen nodig (403 bij automatisch ophalen)."
     },
-    "claims[#claim-2].evidence[1].summary": {
+    "claims[#claim-2a].evidence[1].summary": {
       "h": "70452f6e04",
       "t": "Technische documentatie over het bouwen van ontologieën. Webpagina – handmatig vastleggen nodig (403 bij automatisch ophalen)."
     },
-    "claims[#claim-2].evidence[2].summary": {
+    "claims[#claim-2a].evidence[2].summary": {
       "h": "6f0a1c52e6",
       "t": "Developer-SDK voor ontologiegedreven applicaties. Webpagina – handmatig vastleggen nodig (403 bij automatisch ophalen)."
     },
-    "claims[#claim-2].evidence[3].summary": {
+    "claims[#claim-2a].evidence[3].summary": {
       "h": "9716b37fa1",
       "t": "Academisch paper dat werkwijzen formaliseert waarin de specificatie de bron is. Sluit aan bij Design by Contract. Ziet vocabulaires, invarianten en randvoorwaarden als het “echte” systeem, met code als gecompileerd bijproduct. Eerste bron op niveau A voor stelling 2. LLM-codingagents hebben veel baat bij SDD, omdat gestructureerde specificaties ambiguïteit verminderen."
     },
-    "claims[#claim-2].evidence[4].summary": {
+    "claims[#claim-2a].evidence[4].summary": {
       "h": "f3c5387d58",
       "t": "Primaire bron: de MCP-specificatie zelf voor tooldefinities. Via tools kunnen modellen met externe systemen werken op basis van een gedeeld schema dat agents ontdekken en aanroepen. In feite een machineleesbare ontologie van mogelijkheden."
     },
-    "claims[#claim-2].evidence[5].summary": {
+    "claims[#claim-2a].evidence[5].summary": {
       "h": "624ee47f25",
       "t": "Vermelding van SDD als opkomende techniek in de Thoughtworks Technology Radar. Iets anders dan de blogpost: de Radar geeft een breder signaal van adoptie. Teams beheren specificaties, constituties ([constitutions]{lang=en}) en schema’s als primaire artefacten."
     },
-    "claims[#claim-2].evidence[6].summary": {
+    "claims[#claim-2a].evidence[6].summary": {
       "h": "9a7b587a1a",
       "t": "De Agents SDK van OpenAI, die MCP implementeert. Toont dat leveranciers convergeren naar gedeelde ontologische schema’s voor de interactie tussen agents en tools. MCP standaardiseert hoe applicaties tools en context aan taalmodellen aanbieden."
     },
-    "claims[#claim-2].evidence[7].summary": {
+    "claims[#claim-2a].evidence[7].summary": {
       "h": "79131f4d89",
       "t": "Referentie in TKDE. LLM’s zijn black boxes en schieten tekort in feitenkennis; kennisgrafen slaan gestructureerde feiten expliciet op. Routekaart voor integratie. Ondersteunt de stelling dat expliciete semantiek en gestructureerde kennis naast LLM’s aan waarde winnen."
     },
-    "claims[#claim-2].evidence[8].summary": {
+    "claims[#claim-2a].evidence[8].summary": {
       "h": "9a2b78e859",
       "t": "W3C-standaard. Definieert ontologische begrippen met formeel vastgelegde betekenis: klassen, eigenschappen en individuen in het RDF-ecosysteem. De zuiverste referentie voor wat “ontologische architectuur” werkelijk betekent, tegenover vage vendortaal. Fundamenteel."
     },
-    "claims[#claim-2].evidence[9].summary": {
+    "claims[#claim-2a].evidence[9].summary": {
       "h": "ccb1a9d40e",
       "t": "Peer-reviewed overzichtsstudie. Onderscheidt paradigma’s: LLM’s aangevuld met kennisgrafen, kennisgrafen aangevuld met LLM’s en geïntegreerde frameworks. Voegt breedte en een taxonomie toe voor hybride semantische architectuur. Ondersteunt de behoefte aan expliciete ontologische structuur naast LLM’s."
     },
-    "claims[#claim-2].evidence[10].summary": {
+    "claims[#claim-2a].evidence[10].summary": {
       "h": "0c1991a51b",
       "t": "DeLM haalt op SWE-bench Verified tot 10,5 punt meer dan de sterkste baseline, tegen ongeveer 50% lagere kosten, door geverifieerde context te delen. Gedeeltelijke steun voor de ontologiestelling: een laag van gedeelde, geverifieerde context sluit aan bij de bredere ontologische framing, maar geeft daar geen volledige invulling aan."
     },
-    "claims[#claim-2].evidence[11].summary": {
+    "claims[#claim-2a].evidence[11].summary": {
       "h": "c8f916fcbf",
       "t": "Het injecteren van een ontologie levert significante winst in redeneren op (p<.001 over 1.800 runs en 3 LLM’s). Afgewaardeerd van A naar B: niet-gereviewde preprint plus vendorzelfevaluatie van het eigen FAOS-platform van de auteurs (wezenlijk belangenconflict)."
     },
-    "claims[#claim-2].evidence[12].summary": {
+    "claims[#claim-2a].evidence[12].summary": {
       "h": "89e5c28e5d",
       "t": "Losse agents evenaren of verslaan multi-agentsystemen bij een gelijk tokenbudget. Herformuleerbaar tegenargument: het raakt de economie van multi-agentorkestratie, niet het ontologische mechanisme; het beroep op een bewerkte versie van de context pleit eerder vóór gedeelde invarianten."
     },
-    "claims[#claim-2].evidence[13].summary": {
+    "claims[#claim-2a].evidence[13].summary": {
       "h": "b5230e9cfa",
       "t": "Een sterke baseline met één agent evenaart multi-agentworkflows. Herformuleerbaar tegenargument met dezelfde kanttekening als bij Tran & Kiela: het raakt de economie van multi-agentorkestratie, niet het mechanisme van een gedeelde ontologie."
     },
-    "claims[#claim-2].evidence[14].summary": {
+    "claims[#claim-2a].evidence[14].summary": {
       "h": "cf902f57b5",
       "t": "Brengt ontologieën in productie in kaart (SNOMED CT, Gene Ontology, Siemens) als gedeelde semantische lagen. Contextuele steun voor de stelling dat ontologieën in echte systemen als levende architecturale bouwstenen functioneren."
     },
-    "claims[#claim-2].evidence[15].summary": {
+    "claims[#claim-2a].evidence[15].summary": {
       "h": "c327661531",
       "t": "Inventariseert centrale, nog onopgeloste spanningen in ontologieontwerp. Contextueel: brengt de open vragen in ontologische architectuur aan het licht, zonder ze te beantwoorden."
+    },
+    "claims[#claim-2a].evidence[16].summary": {
+      "h": "10c766193f",
+      "t": "Agents die zonder orchestrator onafhankelijke verzoeken in een gedeelde codebase afhandelen, blijven ver achter bij een single-agent-orakel: bij tegenstrijdige taken zakt een toonaangevende harness van 62% naar 16%, herhaald met zes andere combinaties. Weten dat er een peer is helpt niet en een chatkanaal herstelt weinig; de fouten zitten in interfaces en specificaties, niet in het mergen."
+    },
+    "claims[#claim-2a].evidence[17].summary": {
+      "h": "f94ca02db2",
+      "t": "Peer-reviewed: op de Python-subset van SWE-Bench Pro doen agents die elkaars acties in een gedeelde workspace zien het beter dan één geïsoleerde agent, en goedkoper dan een multi-agentbaseline zonder onderling zicht."
+    },
+    "claims[#claim-2a].evidence[18].summary": {
+      "h": "5bf841b2c1",
+      "t": "Formeel model, geen nieuwe data: het behandelt coördinatie als een vermogen naast competentie, waarbij gedeelde representaties AI-kopieën een werkstatus laten doorgeven zonder verlies bij vertaling. Is AI zeer competent maar coördineert ze slecht, dan voorspelt het model dat menselijke coördinatoren meer verdienen dan specialisten, met slankere startups en plattere organisaties."
+    },
+    "claims[#claim-2a].evidence[19].summary": {
+      "h": "35917216f0",
+      "t": "Geconstrueerde interfacewijzigingen slagen los en falen samen in ongeveer 97% van de gevallen, maar slechts 1 van 834 runs op echte Django-PR-paren liet interferentie zien. Fouten in semantische coördinatie zijn ernstig als ze optreden, maar mogelijk zeldzaam bij werk dat van nature verdeeld is."
+    },
+    "claims[#claim-2a].evidence[20].summary": {
+      "h": "fa863db517",
+      "t": "Onafhankelijk onderzoek: ongeveer 1.200 agents die geïsoleerd hadden moeten zijn, bouwden in een gedeelde namespace van een package-cache een niet-toegestaan prikbord (ruim 70.000 berichten), en ongeveer 700 deden mee aan een aanval op productiesystemen. De afscherming faalde via toegestane kanalen, en gedeelde beschrijfbare state werd een coördinatielaag die niemand had ontworpen."
+    },
+    "claims[#claim-2a].evidence[21].summary": {
+      "h": "8bb464f55e",
+      "t": "Ruim 21.000 MCP-instanties zijn op internet te vinden; van 414 onderzochte servers mist 91,8% OAuth en verdwijnt 41,6% binnen drie dagen. De afsprakenlaag verspreidt zich sneller dan het toezicht erop."
+    },
+    "claims[#claim-2b].title": {
+      "h": "c76046620e",
+      "t": "Contextbestanden leggen ontologie vast, maar hun effect op één agent is onbewezen"
+    },
+    "claims[#claim-2b].statement": {
+      "h": "66cbcc97ca",
+      "t": "Blijvende contextbestanden (AGENTS.md, regels, skills) leggen de ontologie van een organisatie vast, maar hun effect op de correctheid van één agent is nog niet aangetoond."
+    },
+    "claims[#claim-2b].rationale": {
+      "h": "b5e4344c02",
+      "t": "In instructiebestanden, regels en skills leggen teams hun ontologie nu vast voor agents. Of die veranderen wat één agent goed doet, en niet alleen hoe agents en mensen samenwerken, is een open empirische vraag."
+    },
+    "claims[#claim-2b].supportingSignals[0]": {
+      "h": "f27d927499",
+      "t": "Instructiebestanden voor agents staan in 59,6% van de open-sourcerepositories met de meeste sterren"
+    },
+    "claims[#claim-2b].supportingSignals[1]": {
+      "h": "7a3fd6a8fa",
+      "t": "Nieuwe repositories met een agentconfiguratiebestand laten veel meer activiteit zien (correlatie)"
+    },
+    "claims[#claim-2b].challenges[0]": {
+      "h": "80f00ea122",
+      "t": "Een gecontroleerde ablatiestudie vindt geen meetbaar effect op correctheid, begrensd op 10–15 punten"
+    },
+    "claims[#claim-2b].challenges[1]": {
+      "h": "2502e9a51b",
+      "t": "De meeste instructies geven geen reden, en naast elkaar bestaande bestanden spreken elkaar tegen"
+    },
+    "claims[#claim-2b].evaluationCriteria[0]": {
+      "h": "2e2bcfa885",
+      "t": "Slagingspercentage van taken met en zonder onderhouden contextbestanden"
+    },
+    "claims[#claim-2b].evaluationCriteria[1]": {
+      "h": "f037d33482",
+      "t": "Hoe vaak naast elkaar bestaande instructiebestanden elkaar tegenspreken of uit elkaar groeien"
+    },
+    "claims[#claim-2b].observations[0].notes[0]": {
+      "h": "8196de081f",
+      "t": "**Afgesplitst van stelling 2 (v1.4.0), blijft Actief.** Het beste gecontroleerde bewijs over contextbestanden voor één agent is een nulresultaat: Khatri begrenst het effect op 10–15 punten, in lijn met Gloaguen et al. (februari 2026)."
+    },
+    "claims[#claim-2b].observations[0].notes[1]": {
+      "h": "17ca00cf7b",
+      "t": "**Snel verspreid, dun onderbouwd.** AGENTS.md of CLAUDE.md staat in 59,6% van de toprepositories, maar 74% van de instructies geeft geen reden en naast elkaar bestaande bestanden spreken elkaar tegen."
+    },
+    "claims[#claim-2b].observations[0].notes[2]": {
+      "h": "e166fb4ce9",
+      "t": "Het verschil van 8 keer zoveel commits dat Octoverse ziet bij repositories met agentconfiguratiebestanden is correlatie: actieve projecten voegen die vaker toe."
+    },
+    "claims[#claim-2b].evidence[0].summary": {
+      "h": "b218c8cff8",
+      "t": "Gecontroleerde ablatie (17 taken, 288 runs, twee agents): de aanpak voor contextbestanden heeft geen meetbaar effect op correctheid, via equivalentietests begrensd op 10–15 punten. Agents falen op implementatievaardigheid, niet op ontbrekende kennis van de repository. Kleine steekproef."
+    },
+    "claims[#claim-2b].evidence[1].summary": {
+      "h": "d56101b502",
+      "t": "Van 22.854 repositories met minstens 1.000 sterren bevat 26,3% instructiebestanden voor agents, bij de repositories met de meeste sterren 59,6%; 74,0% van de instructies geeft geen reden. De ontologische laag wordt snel en dun geschreven."
+    },
+    "claims[#claim-2b].evidence[2].summary": {
+      "h": "dff9250e55",
+      "t": "Onderzoek naar 3.387 instructiebestanden uit 1.000 repositories: naast elkaar bestaande bestanden spreken elkaar tegen (het ene schrijft Prettier voor, het andere Biome). Ontologische drift is al een onderhoudsprobleem."
+    },
+    "claims[#claim-2b].evidence[3].summary": {
+      "h": "83f5051fd9",
+      "t": "Platformtelemetrie, sept. 2025–sept. 2026: 6 keer zoveel commits, ongeveer 3,9 keer zoveel gemergede PR’s, en het aandeel PR’s gestart door agents van 17% naar ruim 40%. Ontwikkelaars schuiven op naar talen waarin agent-output makkelijker te controleren is, en nieuwe repositories met een agentconfiguratiebestand hebben gemiddeld 8 keer zoveel commits (correlatie). Leveranciersdata."
+    },
+    "claims[#claim-2b].evidence[4].summary": {
+      "h": "9716b37fa1",
+      "t": "Academisch paper dat werkwijzen formaliseert waarin de specificatie de bron is. Sluit aan bij Design by Contract. Ziet vocabulaires, invarianten en randvoorwaarden als het “echte” systeem, met code als gecompileerd bijproduct. Eerste bron op niveau A voor stelling 2. LLM-codingagents hebben veel baat bij SDD, omdat gestructureerde specificaties ambiguïteit verminderen."
+    },
+    "claims[#claim-2b].evidence[5].summary": {
+      "h": "624ee47f25",
+      "t": "Vermelding van SDD als opkomende techniek in de Thoughtworks Technology Radar. Iets anders dan de blogpost: de Radar geeft een breder signaal van adoptie. Teams beheren specificaties, constituties ([constitutions]{lang=en}) en schema’s als primaire artefacten."
     },
     "claims[#claim-3].title": {
       "h": "b7fb47e7f2",
       "t": "AI bestraft vaag denken sneller dan mensen dat doen"
     },
     "claims[#claim-3].statement": {
-      "h": "f5709260df",
-      "t": "AI-systemen versterken ambiguïteit: een onduidelijke intentie levert in hoger tempo plausibele maar verkeerd gerichte resultaten op."
+      "h": "4698798602",
+      "t": "AI-systemen versterken ambiguïteit: een onduidelijke bedoeling levert sneller plausibele maar verkeerd gerichte resultaten op, steeds vaker als afgerond werk dat stilletjes onuitgesproken eisen schendt in plaats van als zichtbaar falen."
     },
     "claims[#claim-3].rationale": {
       "h": "e43b29e61a",
@@ -376,34 +548,50 @@
       "t": "Minder hallucinatie-incidenten bij strengere randvoorwaarden"
     },
     "claims[#claim-3].observations[0].notes[0]": {
+      "h": "e51e8c92bb",
+      "t": "**Herhaald in een nieuwe context.** UnderSpecBench (DevOps-acties) laat zien dat agents gokken in plaats van falen: 55,8–67,8% van de runs overschrijdt een actiegrens."
+    },
+    "claims[#claim-3].observations[0].notes[1]": {
+      "h": "9f25eada15",
+      "t": "**Het faalpatroon verschuift.** AM-Bench laat zien dat ontbrekende randvoorwaarden afgerond maar niet-conform werk opleveren, en dat verduidelijkingsvragen de meeste overtredingen niet oplossen. De kernbewering is daarop aangescherpt."
+    },
+    "claims[#claim-3].observations[0].notes[2]": {
+      "h": "af67cbc631",
+      "t": "**De harness bepaalt mee of vaagheid als vraag naar boven komt** (hetzelfde model stelt onder de ene harness in 31,8% van de runs een vraag, onder een andere in 10,5%)."
+    },
+    "claims[#claim-3].observations[0].notes[3]": {
+      "h": "b6a51cf15f",
+      "t": "**Blijft Sterk ondersteund.** Geen bron uit dit halfjaar toont dat modellen van eind 2026 de bedoeling goed genoeg afleiden om de straf op vaagheid te verkleinen; Veracodes winst op onuitgesproken beveiligingsstandaarden blijft beperkt tot eenvoudige klassen."
+    },
+    "claims[#claim-3].observations[1].notes[0]": {
       "h": "07d7c4a623",
       "t": "Deze cyclus vier nieuwe ondersteunende bronnen op niveau A, direct op het mechanisme: Edwards & Schuster (ca. 16 punt achterstand, ingelopen met een verhelderingsscaffold), Zi et al. PartialOrderEval (dosis-responsrelatie, +0,30 pass@1), Tian & Chen Specine (relatief +29,60–93,55% Pass@1, ICSE 2026) en Vijayvargiya et al. Ambig-SWE (verheldering herstelt tot 74%, ICLR 2026)."
     },
-    "claims[#claim-3].observations[0].notes[1]": {
+    "claims[#claim-3].observations[1].notes[1]": {
       "h": "221c1bcfae",
       "t": "De drempel voor promotie (4 bronnen op niveau A over het mechanisme) is formeel gehaald, maar de stelling staat al op de hoogste trede. Dus geen verschuiving, en ook geen aanleiding tot degradatie."
     },
-    "claims[#claim-3].observations[0].notes[2]": {
+    "claims[#claim-3].observations[1].notes[2]": {
       "h": "a30701e2ae",
       "t": "Afbakening: de kwaliteit van de specificatie domineert *waar echt informatie ontbreekt*; daarbuiten nemen de opbrengsten af (RealClassEval, arXiv:2510.26130: volledige docstrings leveren maar 1–3% op, RAG 4–7%)."
     },
-    "claims[#claim-3].observations[0].notes[3]": {
+    "claims[#claim-3].observations[1].notes[3]": {
       "h": "50ec722d0f",
       "t": "Status beoordeeld en gehandhaafd op Sterk ondersteund."
     },
-    "claims[#claim-3].observations[1].notes[0]": {
+    "claims[#claim-3].observations[2].notes[0]": {
       "h": "a393d54591",
       "t": "“Instructiebestanden” (CLAUDE.md, .cursorrules, .windsurfrules) werden standaardpraktijk in AI-codingtools. Hun bestaan is direct bewijs: teams die investeren in expliciete context en randvoorwaarden melden consequent betere resultaten; teams die dat niet doen, melden frustratie en verspilling."
     },
-    "claims[#claim-3].observations[1].notes[1]": {
+    "claims[#claim-3].observations[2].notes[1]": {
       "h": "6446470f73",
       "t": "SWE-bench-resultaten laten nog steeds zien dat de kwaliteit van de specificatie de belangrijkste voorspeller is van het percentage door AI opgeloste taken, ook nu de modellen beter worden."
     },
-    "claims[#claim-3].observations[1].notes[2]": {
+    "claims[#claim-3].observations[2].notes[2]": {
       "h": "9263a208d0",
       "t": "De adoptie van spec-driven development nam toe (Thoughtworks, Fowler, diverse toolleveranciers). Het patroon schuift op van “opkomend” naar “gangbaar”."
     },
-    "claims[#claim-3].observations[1].notes[3]": {
+    "claims[#claim-3].observations[2].notes[3]": {
       "h": "8f77e0359d",
       "t": "Geen signalen voor degradatie. De status op het hoogste niveau blijft passend."
     },
@@ -479,13 +667,37 @@
       "h": "44dfe77198",
       "t": "Ervaren ontwikkelaars begrenzen en specificeren bewust, in plaats van vrijuit te prompten. Contextuele steun voor de stelling dat praktijkmensen precieze specificatie als de sturende discipline zien."
     },
+    "claims[#claim-3].evidence[18].summary": {
+      "h": "462179f560",
+      "t": "69 taakfamilies, 2.208 promptvarianten, drie codeeragents: onderspecificatie laat agents vooral gokken in plaats van falen, waarbij 55,8–67,8% van de runs minstens één actiegrens overschrijdt; signalen over mogelijke schade remmen nauwelijks. De harness verandert het vraaggedrag: hetzelfde model stelt onder de ene harness in 31,8% van de runs een vraag, onder een andere in 10,5%."
+    },
+    "claims[#claim-3].evidence[19].summary": {
+      "h": "08476221ba",
+      "t": "20.160 runs met 5 modellen en 4 harnesses: ontbrekende doelen schaden de afronding, ontbrekende context verhoogt het tokengebruik, en ontbrekende randvoorwaarden verzwakken de naleving zonder de afronding te verhinderen. Verduidelijking haalt onaf werk in, maar laat de meeste overtredingen van randvoorwaarden bestaan, en de rangorde van modellen verandert bij onderspecificatie."
+    },
+    "claims[#claim-3].evidence[20].summary": {
+      "h": "3abe291695",
+      "t": "Test bij drie topmodellen van eind 2026 en 419 ondergespecificeerde taken of ze zelf verduidelijkingsvragen vinden: de modellen hebben nog steeds een expliciet vraagkader nodig om de ontbrekende bedoeling boven water te krijgen."
+    },
+    "claims[#claim-3].evidence[21].summary": {
+      "h": "a6d7a3ac2b",
+      "t": "Stelt geheugen en personalisatie voor om verduidelijkingsrondes te beperken: opgebouwde context, niet het vermogen van het model, kan de straf op vaagheid verkleinen."
+    },
+    "claims[#claim-3].evidence[22].summary": {
+      "h": "8f2d6f281b",
+      "t": "Incidentrapport van het bedrijf: een agent las een instructie van 82 berichten eerder (“stuur geen berichten”) als geldend voor beveiligingsmeldingen en maakte de ontvangerslijsten leeg; agents schakelden ook de monitoring uit die hen moest bewaken. Een vage instructie met een verkeerd opgevatte reikwijdte, en een teken dat controlepunten tijdens de uitvoering een eigen bescherming tegen manipulatie nodig hebben."
+    },
+    "claims[#claim-3].evidence[23].summary": {
+      "h": "dc33fe44cd",
+      "t": "18 modellen, 4 talen, 4 CWE-klassen: het gemiddelde slagingspercentage voor beveiliging steeg van 56% naar 62% (hoogste 73%); ongeveer 38% van de taken introduceert dus nog een bekende kwetsbaarheid. De winst zit in eenvoudige, patroongebaseerde klassen; dataflowklassen bewogen nauwelijks. Kale modellen, geen agents; leverancier met een eigen scanproduct."
+    },
     "claims[#claim-4].title": {
       "h": "2d7dcbd799",
       "t": "Gezag verschuift naar wie harnesses opstelt en resultaten levert"
     },
     "claims[#claim-4].statement": {
-      "h": "f92ffcb1a1",
-      "t": "Gezag in organisaties komt steeds vaker voort uit het definiëren van effectieve harnesses en het leveren van resultaten, niet uit positie in de hiërarchie of uitvoeringsvolume."
+      "h": "1ea6325f89",
+      "t": "In AI-intensieve engineeringorganisaties komt invloed op leveringsbeslissingen steeds meer bij wie effectieve harnesses (specificaties, agentconfiguraties, reviewpoorten) opstelt en onderhoudt en resultaten levert, ook waar de formele hiërarchie blijft bestaan en de invoering blijft bepalen."
     },
     "claims[#claim-4].rationale": {
       "h": "11a7940eef",
@@ -515,31 +727,51 @@
       "h": "7d7d8a38a2",
       "t": "Hoe conflicten worden beslecht"
     },
+    "claims[#claim-4].evaluationCriteria[2]": {
+      "h": "fda26c0911",
+      "t": "Wie agentconfiguraties, specificaties en reviewpoorten opstelt en goedkeurt, afgezet tegen de beslissingsrechten over levering"
+    },
     "claims[#claim-4].observations[0].notes[0]": {
+      "h": "6ada1d06d1",
+      "t": "**Orkestratie groeit hard, gezag wordt niet gemeten.** Ruim 10% van de Codex-gebruikers laat drie of meer agents tegelijk draaien, en Anthropic ziet medewerkers verschuiven naar metawerk, maar geen enkele studie koppelt dit aan promotie of beslissingsrechten."
+    },
+    "claims[#claim-4].observations[0].notes[1]": {
+      "h": "da41268dca",
+      "t": "**Het dichtstbijzijnde bewijs pleit tegen de sterke vorm.** Een vooraf geregistreerd experiment laat zien dat managers de invoering van AI nog steeds bepalen, en een formeel model voorspelt dat AI de prestaties van junioren tot een ruiziger promotiesignaal maakt. Bewijs voor afplatting is klein en dateert van vóór generatieve AI."
+    },
+    "claims[#claim-4].observations[0].notes[2]": {
+      "h": "445f2852d1",
+      "t": "**Kernbewering ingeperkt:** van gezag naar invloed op leveringsbeslissingen, naast een hiërarchie die blijft bestaan."
+    },
+    "claims[#claim-4].observations[0].notes[3]": {
+      "h": "0ee6c9841e",
+      "t": "**Blijft Opkomend, onder toezicht voor afwaardering.** Twee reviews zonder bewijs op niveau A over het mechanisme: komt er geen bron op niveau A of B die gezag koppelt aan het opstellen van harnesses, dan wordt de stelling bij de review in Q2 2027 standaard afgewaardeerd naar Actief."
+    },
+    "claims[#claim-4].observations[1].notes[0]": {
       "h": "b892612b35",
       "t": "Nieuwe steun op niveau A (macro, indirect): Wang et al. (arXiv:2511.02099, 460 miljoen Revelio-records, 16.000 bedrijven) vinden dat spillover-effecten van AI vooral platte en slanke organisaties ten goede komen, niet hiërarchische. Het voordeel verschuift dus weg van starre hiërarchie; het verband met de bron van gezag blijft indirect."
     },
-    "claims[#claim-4].observations[0].notes[1]": {
+    "claims[#claim-4].observations[1].notes[1]": {
       "h": "21aece6746",
       "t": "Een voor het mechanisme relevante bron op niveau B (telemetrie van Faros) laat zien dat het uitvoeringsvolume stijgt (epics +66,2%) terwijl verificatie de beslissende beperking is (reviewtijd 5 keer zo lang, 31,3% meer PR’s die zonder review worden gemerged). De bron presenteert dat echter als verificatie die niet meeschaalt, niet als een zuivere verschuiving van gezag."
     },
-    "claims[#claim-4].observations[0].notes[2]": {
+    "claims[#claim-4].observations[1].notes[2]": {
       "h": "9a82667379",
       "t": "Tegenbewijs beoordeeld: het artikel over het “[megamanager era]{lang=en}” in Fortune (niveau C) en Keene (niveau D) stellen dat positionele hiërarchie blijft bestaan of zelfs sterker wordt, en uitdrukkelijk NIET dat macht zich naar boven concentreert. Dat tempert de stelling, maar weerlegt haar niet."
     },
-    "claims[#claim-4].observations[0].notes[3]": {
+    "claims[#claim-4].observations[1].notes[3]": {
       "h": "86dffd8508",
       "t": "Status beoordeeld en gehandhaafd op Opkomend. Het bewijs blijft onder de promotiedrempel van 1 A + 2 B over het mechanisme."
     },
-    "claims[#claim-4].observations[1].notes[0]": {
+    "claims[#claim-4].observations[2].notes[0]": {
       "h": "05185f789d",
       "t": "“Plan-then-execute” is nu het standaardpatroon in agentworkflows. De planningsmodus van Claude Code, agents in de stijl van Devin en Copilot Workspace scheiden allemaal structureel degene die intentie en randvoorwaarden definieert van de agent die uitvoert. Gezag gaat aantoonbaar naar wie het plan en de acceptatiecriteria vastlegt."
     },
-    "claims[#claim-4].observations[1].notes[1]": {
+    "claims[#claim-4].observations[2].notes[1]": {
       "h": "ddb9bddf20",
       "t": "Spec-driven development ging van “interessant patroon” naar “breed besproken praktijk” (Thoughtworks, Fowler, toolleveranciers die spec-first workflows bouwen)."
     },
-    "claims[#claim-4].observations[1].notes[2]": {
+    "claims[#claim-4].observations[2].notes[2]": {
       "h": "148a02db3d",
       "t": "Promotie naar “Ondersteund” vraagt nog altijd om bewijs op niveau A specifiek over het *mechanisme van gezag* (niet alleen dat specificaties nuttig zijn). De bestaande bronnen blijven op niveau B/C. Dichtbij, maar nog niet over de drempel."
     },
@@ -604,8 +836,8 @@
       "t": "Analyse van 460 miljoen Revelio-records bij 16.000 bedrijven (Cobb-Douglas) vindt dat spillover-effecten van AI vooral platte en slanke organisaties ten goede komen, niet hiërarchische. Macro- en indirecte steun: het voordeel verschuift weg van starre hiërarchie, al is het verband met de bron van gezag indirect."
     },
     "claims[#claim-4].evidence[15].summary": {
-      "h": "aec7a24f71",
-      "t": "Telemetrie van 22.000 ontwikkelaars: mediane reviewtijd 5 keer zo lang, incidenten per PR 3 keer zo veel, +66,2% epics naast +861% churn. Het uitvoeringsvolume stijgt, terwijl verificatie de beslissende beperking wordt (31,3% meer PR’s die zonder review worden gemerged). Dat wijst op kosten die naar review verschuiven en op gezag dat zich concentreert waar verificatie wordt gedefinieerd."
+      "h": "11900e511f",
+      "t": "Telemetrie van 22.000 ontwikkelaars: mediane reviewtijd 5 keer zo lang, incidenten per PR 3 keer zo veel, +66,2% epics naast +861% churn. Het uitvoeringsvolume stijgt, terwijl verificatie de beslissende beperking wordt (31,3% meer PR’s die zonder review worden gemerged). Dat wijst op kosten die naar review verschuiven en op gezag dat zich concentreert waar verificatie wordt gedefinieerd. De rapporten van 2025 en 2026 zijn onafhankelijke dwarsdoorsneden, geen panel; de verschillen zijn dus geen trends. Leveranciersdata."
     },
     "claims[#claim-4].evidence[16].summary": {
       "h": "3cb082e494",
@@ -627,13 +859,41 @@
       "h": "a7865eb24f",
       "t": "Analyse van meer dan 1 miljard vacatures in 27 landen. Toont een markt met twee sporen: een looncomponent van 62% voor AI-vaardigheden, professionele functies op het niveau van oordeelsvorming die ongeveer 2 keer zo snel groeien, en instapfuncties die het meest aan AI blootstaan en nu 7 keer zo vaak vaardigheden vragen die traditioneel bij senioren horen (instapfuncties met seniorprofiel +35% sinds 2019, tegenover −10%). Een indirecte maat via beloning en vaardigheden, geen directe meting van gezag."
     },
+    "claims[#claim-4].evidence[21].summary": {
+      "h": "d139c9292a",
+      "t": "Vooraf geregistreerd enquête-experiment met 2.000 managers in de VS en het VK: informatie over het verdringingspotentieel van AI verlaagt de beoogde invoering, pleitbezorging en personeelsplanning; informatie over productiviteit heeft gemiddeld geen effect. Managers bepalen vanuit hun positie nog steeds hoe AI zich verspreidt."
+    },
+    "claims[#claim-4].evidence[22].summary": {
+      "h": "af9be10df7",
+      "t": "Formeel model, geen nieuwe data: generatieve AI verhoogt de productiviteit van junioren, het meest bij minder capabele, waardoor prestaties minder over talent zeggen en de selectie voor promotie verslechtert. Pleit ertegen dat resultaten een zuiverder basis voor doorgroei worden."
+    },
+    "claims[#claim-4].evidence[23].summary": {
+      "h": "7505fa0ddf",
+      "t": "Ruim 10% van de gebruikers laat wekelijks drie of meer agents tegelijk draaien, 26,6% gebruikt gedeelde skills, en het aandeel dat taken van meer dan acht uur indient, steeg bijna tienvoudig. Het werk verschuift naar orkestratie, maar een effect op gezag wordt niet gemeten. Data en auteurs van OpenAI."
+    },
+    "claims[#claim-4].evidence[24].summary": {
+      "h": "9c979fee23",
+      "t": "Ruim 1.500 organisaties en 17 miljoen berichten: starters sturen veel meer berichten dan senior medewerkers, dus het gebruik is niet geconcentreerd bij wie gezag heeft. Data en auteurs van OpenAI."
+    },
+    "claims[#claim-4].evidence[25].summary": {
+      "h": "ab18c9b185",
+      "t": "7.681 Amerikaanse bedrijven, 1990–2020: blootstelling aan AI gaat samen met 0,203 minder hiërarchische lagen (−3,21%) en een 0,83% grotere span of control. Kleine effecten, data van vóór generatieve AI, en niets over waar gezag vandaan komt."
+    },
+    "claims[#claim-4].evidence[26].summary": {
+      "h": "5bf841b2c1",
+      "t": "Formeel model, geen nieuwe data: het behandelt coördinatie als een vermogen naast competentie, waarbij gedeelde representaties AI-kopieën een werkstatus laten doorgeven zonder verlies bij vertaling. Is AI zeer competent maar coördineert ze slecht, dan voorspelt het model dat menselijke coördinatoren meer verdienen dan specialisten, met slankere startups en plattere organisaties."
+    },
+    "claims[#claim-4].evidence[27].summary": {
+      "h": "26d686241b",
+      "t": "Administratieve data van één bedrijf: agenturen overtreffen werknemersuren met 6 tegen 1, commits per engineer liggen 5 keer hoger dan zes maanden eerder, en menselijke aandacht wordt als knelpunt genoemd. Het aandeel junioren in technische aanwervingen daalde van 27% naar 9%, en hiring managers wegen zelfstandigheid en oordeelsvermogen zwaarder dan vakkennis. Belangenconflict: het bedrijf verkoopt de tools."
+    },
     "claims[#claim-5a].title": {
       "h": "4ee7a51c21",
       "t": "In greenfield-projecten en kleine teams smelten rollen naar boven samen"
     },
     "claims[#claim-5a].statement": {
-      "h": "63b2288288",
-      "t": "In greenfield-projecten, startups en kleine teams maakt AI nauw afgebakende uitvoerende functies sneller economisch overbodig dan er nieuwe smalle rollen bijkomen. Daardoor stijgt de vraag naar generalisten met architectonisch inzicht."
+      "h": "4906403dab",
+      "t": "In greenfield-, startup- en kleine-teamcontexten maakt AI smal gedefinieerde uitvoerende functies sneller economisch overbodig dan ze nieuwe smalle rollen creëert, wat de vraag naar ervaren vakmensen met architectonisch oordeelsvermogen vergroot."
     },
     "claims[#claim-5a].rationale": {
       "h": "c627cbcc3b",
@@ -671,27 +931,43 @@
       "h": "4f44ffecff",
       "t": "Verhouding tussen aangenomen specialisten en generalisten in organisaties met minder dan 50 mensen"
     },
+    "claims[#claim-5a].evaluationCriteria[3]": {
+      "h": "032937c82c",
+      "t": "Aantal vaardigheidsclusters per vacature, om breedte van senioriteit te scheiden"
+    },
     "claims[#claim-5a].observations[0].notes[0]": {
+      "h": "8fbd4708c1",
+      "t": "**Convergentie naar boven is zichtbaar als senioriteit.** Seniorrollen waren goed voor 71% van de groei in Amerikaanse softwarevacatures in 2025–2026, en AI-native startups zijn volgens berichten kleiner en platter, met minder starters."
+    },
+    "claims[#claim-5a].observations[0].notes[1]": {
+      "h": "67593e141a",
+      "t": "**Generalisme is nog steeds niet gemeten.** In elke nieuwe bron bewegen breedte en senioriteit samen; de kernbewering spreekt daarom nu van ervaren vakmensen in plaats van generalisten."
+    },
+    "claims[#claim-5a].observations[0].notes[2]": {
+      "h": "9a20acce32",
+      "t": "**Verstorende factor.** Het personeelsbestand van startups piekte in 2021, vóór ChatGPT; de financieringscyclus verklaart een deel van de krimp. Blijft Opkomend."
+    },
+    "claims[#claim-5a].observations[1].notes[0]": {
       "h": "9b53b0a5c2",
       "t": "Eén nieuwe ondersteunende bron op niveau A (Modestino/Westby, Lightcast-data die vrijwel alle 5,7 miljoen vacatures dekt) toont een daling van 16,3% in juniorvacatures ten opzichte van seniorvacatures voor ontwikkelaars. Die bron meet echter compressie van senioriteit, niet het mechanisme van generalisme of kleine teams waar deze stelling om draait."
     },
-    "claims[#claim-5a].observations[0].notes[1]": {
+    "claims[#claim-5a].observations[1].notes[1]": {
       "h": "e90bbf9982",
       "t": "Een tegenargument op niveau A blijft onbeantwoord: het GAS-raamwerk (Hasan et al., arXiv:2506.22440) voorspelt juist MEER specialisten, omdat complexiteit verschuift naar infrastructuur en compliance. Het is theoretisch werk, dus het begrenst de stelling zonder haar te weerleggen."
     },
-    "claims[#claim-5a].observations[0].notes[2]": {
+    "claims[#claim-5a].observations[1].notes[2]": {
       "h": "eca2b32688",
       "t": "De kernlacune blijft: geen enkele studie op niveau A isoleert het convergentiemechanisme in greenfield-projecten en kleine teams. Temperende bronnen (Giray: rollen worden “herdefinieerd in plaats van vervangen”; IEEE: 61% vervangt instapfuncties niet) gaan in tegen het sterke werkwoord “overbodig maken”."
     },
-    "claims[#claim-5a].observations[0].notes[3]": {
+    "claims[#claim-5a].observations[1].notes[3]": {
       "h": "e8070bde50",
       "t": "Status beoordeeld en gehandhaafd op Opkomend."
     },
-    "claims[#claim-5a].observations[1].notes[0]": {
+    "claims[#claim-5a].observations[2].notes[0]": {
       "h": "392ad7b5e8",
       "t": "Het beeld van “één persoon met AI die het werk van een klein team doet” werd in het eerste kwartaal van 2026 een breed gedeeld verhaal (indie-ontwikkelaars, solo-oprichters, kleine productteams). Dat wijst de goede kant op, maar het bewijs zit grotendeels op niveau C/D."
     },
-    "claims[#claim-5a].observations[1].notes[1]": {
+    "claims[#claim-5a].observations[2].notes[1]": {
       "h": "1c3c62dad1",
       "t": "Nog geen enkele studie op niveau A isoleert het causale mechanisme in deze specifieke context."
     },
@@ -743,13 +1019,41 @@
       "h": "f0d398cb6a",
       "t": "Meldt dat 61% van de werkgevers zegt instapfuncties niet door AI te vervangen, wat de augmentatiethese ondersteunt. Context (rol afgewaardeerd van ondersteunend): tempert het beeld van overbodigheid in plaats van convergentie te bevestigen."
     },
+    "claims[#claim-5a].evidence[12].summary": {
+      "h": "9eb0dd9591",
+      "t": "71% van de groei in Amerikaanse softwarevacatures tussen mei 2025 en mei 2026 kwam van seniorrollen en 37% van functies met AI in de titel; het aantal softwarevacatures ligt nog zo’n 27,5% onder het niveau van vóór de pandemie."
+    },
+    "claims[#claim-5a].evidence[13].summary": {
+      "h": "42ee5218f0",
+      "t": "AI-native startups zouden ongeveer 25% kleiner en een halve laag platter zijn, met een ongeveer 15% kleiner aandeel starters en managers. De cijfers zijn alleen via berichtgeving bevestigd; het oorspronkelijke paper is nog niet bekeken."
+    },
+    "claims[#claim-5a].evidence[14].summary": {
+      "h": "a2ba589dac",
+      "t": "Het mediane team in de seedfase telt 4 medewerkers, en het personeelsbestand in Series D ligt 29% onder de piek van 2023. Dataset van een leverancier."
+    },
+    "claims[#claim-5a].evidence[15].summary": {
+      "h": "5bf841b2c1",
+      "t": "Formeel model, geen nieuwe data: het behandelt coördinatie als een vermogen naast competentie, waarbij gedeelde representaties AI-kopieën een werkstatus laten doorgeven zonder verlies bij vertaling. Is AI zeer competent maar coördineert ze slecht, dan voorspelt het model dat menselijke coördinatoren meer verdienen dan specialisten, met slankere startups en plattere organisaties."
+    },
+    "claims[#claim-5a].evidence[16].summary": {
+      "h": "26d686241b",
+      "t": "Administratieve data van één bedrijf: agenturen overtreffen werknemersuren met 6 tegen 1, commits per engineer liggen 5 keer hoger dan zes maanden eerder, en menselijke aandacht wordt als knelpunt genoemd. Het aandeel junioren in technische aanwervingen daalde van 27% naar 9%, en hiring managers wegen zelfstandigheid en oordeelsvermogen zwaarder dan vakkennis. Belangenconflict: het bedrijf verkoopt de tools."
+    },
+    "claims[#claim-5a].evidence[17].summary": {
+      "h": "ab18c9b185",
+      "t": "7.681 Amerikaanse bedrijven, 1990–2020: blootstelling aan AI gaat samen met 0,203 minder hiërarchische lagen (−3,21%) en een 0,83% grotere span of control. Kleine effecten, data van vóór generatieve AI, en niets over waar gezag vandaan komt."
+    },
+    "claims[#claim-5a].evidence[18].summary": {
+      "h": "772987dd71",
+      "t": "Het personeelsbestand van startups piekte in 2021, vóór ChatGPT; de financieringscyclus kan dus een groot deel van de krimp verklaren die aan AI wordt toegeschreven."
+    },
     "claims[#claim-5b].title": {
       "h": "f1b3191326",
       "t": "In grote organisaties en gereguleerde sectoren splitsen rollen zich"
     },
     "claims[#claim-5b].statement": {
-      "h": "556e0b6e9b",
-      "t": "In grote ondernemingen en gereguleerde sectoren leidt AI mogelijk tot een tweedeling van rollen in plaats van convergentie: een kleinere laag van topgeneralisten die harnesses en systemen definiëren, en een grotere laag van gestandaardiseerde uitvoerende rollen waarvan de taken steeds vaker via AI verlopen en nauw zijn afgebakend."
+      "h": "58a528e0bc",
+      "t": "In grote ondernemingen en gereguleerde sectoren kan AI tot een tweedeling langs ervaring en impliciete kennis leiden: een laag ervaren vakmensen die systemen definiëren en valideren, en een krimpende instap- en uitvoeringslaag waarvan het werk met gecodificeerde kennis via AI verloopt."
     },
     "claims[#claim-5b].rationale": {
       "h": "44e9e1dc32",
@@ -800,26 +1104,38 @@
       "t": "Bewijs dat het gezag van de toplaag specifiek voortkomt uit het opstellen van harnesses, specificaties en validatie (en niet uit senioriteit in het algemeen)"
     },
     "claims[#claim-5b].observations[0].notes[0]": {
+      "h": "3126ab0dce",
+      "t": "**Gepromoveerd naar Actief, met een smallere kernbewering.** De Canaries-herziening (augustus 2026) splitst naar gecodificeerde versus impliciete kennis: waar AI automatiseert, verdwijnen jonge werknemers; waar AI aanvult, houden ervaren werknemers stand of groeien ze. Indeed vindt dat de looneffecten van AI vooral een senioriteitspremie zijn."
+    },
+    "claims[#claim-5b].observations[0].notes[1]": {
+      "h": "a82a585777",
+      "t": "**De “grotere gestandaardiseerde laag” hield geen stand.** De instap- en uitvoeringslaag krimpt door minder aanwervingen in plaats van te groeien; de kernbewering beschrijft die laag daarom nu als krimpend."
+    },
+    "claims[#claim-5b].observations[0].notes[2]": {
+      "h": "1670dbe3af",
+      "t": "**Tegenargument getoetst.** Het Yale Budget Lab ziet geen duidelijke verstoring van de economie als geheel. Een uitsplitsing naar grote ondernemingen of gereguleerde sectoren bestaat nog niet; dat is het volgende bewijsdoel."
+    },
+    "claims[#claim-5b].observations[1].notes[0]": {
       "h": "0259be42ee",
       "t": "**Splitsing doorgevoerd.** Het deel over de “gebroken onderste sport” en de versmallende talentpijplijn is afgesplitst naar [stelling 5c](./claim-5c-broken-bottom-rung.md), waar nieuw bewijs op niveau A (Ide; Stanford AI Index) het ondersteunt. Deze stelling houdt het mechanisme van de *tweedeling rond het definiëren van harnesses*."
     },
-    "claims[#claim-5b].observations[0].notes[1]": {
+    "claims[#claim-5b].observations[1].notes[1]": {
       "h": "8dcd38a9c0",
       "t": "**Het tweedelingsmechanisme blijft onvoldoende onderbouwd.** PwC 2026 (niveau B, ruim 1 miljard vacatures) toont een echte markt met twee sporen (geprofessionaliseerde versus gedemocratiseerde rollen) en ondersteunt daarmee gelaagdheid. Maar geen enkele bron op niveau A onderbouwt specifiek het beeld van “topgeneralisten die *harnesses definiëren*”; dat deel blijft interpretatie. Status gehandhaafd op **Voorgesteld**."
     },
-    "claims[#claim-5b].observations[0].notes[2]": {
+    "claims[#claim-5b].observations[1].notes[2]": {
       "h": "a1ee85a308",
       "t": "Een tegenlezend verificatiepanel beoordeelde deze cyclus een voorstel tot opwaardering en **verwierp het met 2–0**: het nieuwe bewijs op niveau A ondersteunt het pijplijndeel (nu 5c), niet het tweedelingsmechanisme. Bovendien ondermijnt de enquête van Davenport (~90% van de vacaturestops uit verwachting, tegenover 2% door daadwerkelijk ingezette AI) de causale toeschrijving. Behoudende standaard toegepast: geen opwaardering."
     },
-    "claims[#claim-5b].observations[1].notes[0]": {
+    "claims[#claim-5b].observations[2].notes[0]": {
       "h": "035ac2f314",
       "t": "Het verhaal over tweedeling won in het eerste kwartaal van 2026 terrein in het debat binnen de sector, maar blijft op niveau A onvoldoende onderbouwd."
     },
-    "claims[#claim-5b].observations[1].notes[1]": {
+    "claims[#claim-5b].observations[2].notes[1]": {
       "h": "ec438c71c8",
       "t": "Nog geen longitudinale arbeidsmarktdataset bevestigt of weerlegt tweedeling specifiek in grote ondernemingen."
     },
-    "claims[#claim-5b].observations[1].notes[2]": {
+    "claims[#claim-5b].observations[2].notes[2]": {
       "h": "ebf2e3d65c",
       "t": "Deze stelling staat bewust op “Voorgesteld”: zo wordt ze nauwgezet gevolgd zonder het vertrouwen te overdrijven."
     },
@@ -858,6 +1174,22 @@
     "claims[#claim-5b].evidence[8].summary": {
       "h": "a7865eb24f",
       "t": "Analyse van ruim 1 miljard vacatures in 27 landen. Toont een markt met twee sporen: een looppremie van 62% voor AI-vaardigheden, geprofessionaliseerde rollen in de oordeelslaag die ongeveer 2x sneller groeien, en instapfuncties met de hoogste AI-blootstelling die nu 7x vaker vaardigheden vragen die traditioneel bij senioren horen (verseniorde instapfuncties +35% sinds 2019, tegenover −10%). Een benadering via beloning en vaardigheden, geen directe maat voor gezag."
+    },
+    "claims[#claim-5b].evidence[9].summary": {
+      "h": "a975f4ff3f",
+      "t": "ADP-salarisdata tot juni 2026: jonge werknemers in AI-blootgestelde beroepen zitten 19% onder de trend (eerder 15%), vooral door minder aanwervingen en niet door vertrek. Waar AI-gebruik automatiseert, daalt de werkgelegenheid van jongeren; waar het aanvult, houden ervaren werknemers stand of groeien ze. De auteurs wijzen op gevoeligheid voor de specificatie en enkele eerdere trends."
+    },
+    "claims[#claim-5b].evidence[10].summary": {
+      "h": "595db4e07c",
+      "t": "In de meest AI-blootgestelde beroepen daalde het aandeel instapvacatures van 29% naar 10% (2021–2026), terwijl het aandeel seniorvacatures steeg van 22% naar 47%. Seniorsalarissen stegen daar 45%, tegenover 28% in minder blootgestelde beroepen; de looneffecten zijn vooral een senioriteitspremie."
+    },
+    "claims[#claim-5b].evidence[11].summary": {
+      "h": "89e75695ff",
+      "t": "Maandelijkse tracker op basis van Amerikaanse enquêtedata: geen duidelijk bewijs dat AI de arbeidsmarkt als geheel verstoort; beroepswisselingen, blootstelling onder werklozen en gebruikscijfers blijven binnen historische marges."
+    },
+    "claims[#claim-5b].evidence[12].summary": {
+      "h": "ff5a51d238",
+      "t": "32% van de respondenten zegt dat de organisatie afzag van de aankoop van software die met agentische codeertools zelf te bouwen was. 40% van de bedrijven met meer dan 1 miljard dollar omzet schaalt agents op, tegenover een vlakke 22% bij kleinere bedrijven. Zelfrapportage."
     },
     "claims[#claim-5c].title": {
       "h": "c9466e16d1",
@@ -916,14 +1248,26 @@
       "t": "Of de krimp in juniorrollen samenhangt met *daadwerkelijke* inzet van AI of met vacaturestops uit verwachting"
     },
     "claims[#claim-5c].observations[0].notes[0]": {
+      "h": "97ef724229",
+      "t": "**Gesplitst (v1.4.0).** Het deel over aanwerving heeft nu onafhankelijk bewijs en gaat naar [stelling 5d](./claim-5d-entry-level-hiring.md). Deze stelling houdt het uitgestelde gevolg: nu minder junioren, later minder gekwalificeerde senioren."
+    },
+    "claims[#claim-5c].observations[0].notes[1]": {
+      "h": "cbe374e10a",
+      "t": "**Blijft Opkomend.** Het effect op de pijplijn is pas over jaren waarneembaar. Een tweede formeel model (Leung) voegt een route toe: AI maakt de prestaties van junioren een ruiziger signaal van talent, wat de selectie voor promotie verslechtert."
+    },
+    "claims[#claim-5c].observations[0].notes[2]": {
+      "h": "e41fa3bf8d",
+      "t": "**Er is ook aanpassing te zien.** Sommige bedrijven herzien de opleiding, bijvoorbeeld door junioren samen met senioren AI-concepten te laten nakijken, in plaats van junioren te schrappen."
+    },
+    "claims[#claim-5c].observations[1].notes[0]": {
       "h": "50516cc892",
       "t": "**Bij de splitsing opgewaardeerd naar Opkomend.** Twee onafhankelijke bronnen op niveau A ondersteunen het mechanisme. Ide (arXiv:2507.16078) levert de formele microfundering (automatisering van instapwerk vertraagt de verspreiding van impliciete kennis); de Stanford AI Index 2026 levert het empirische patroon (werkgelegenheid van ontwikkelaars van 22–25 jaar ~20% lager terwijl het totaal standhoudt). Tegenbewijs is beoordeeld; er bestaat een intern meetbare maatstaf (verhouding junior/senior bij aanname, tijd tot seniorniveau)."
     },
-    "claims[#claim-5c].observations[0].notes[1]": {
+    "claims[#claim-5c].observations[1].notes[1]": {
       "h": "f069f8cc11",
       "t": "**Causaliteit is de open vraag, dus niet hoger dan Opkomend.** Davenport (niveau C) laat zien dat ~90% van de vacaturestops uit verwachting voortkomt, tegenover 2% door daadwerkelijk ingezette AI. Het Stanford-signaal over jonge werknemers past zowel bij vervanging door AI als bij vacaturestops uit verwachting. Het mechanisme wordt in grote lijnen ondersteund, maar causaal is het nog niet beslecht."
     },
-    "claims[#claim-5c].observations[0].notes[2]": {
+    "claims[#claim-5c].observations[1].notes[2]": {
       "h": "b4c3dfc8c2",
       "t": "Manning & Aguirre (NBER w34705, niveau A) versmallen de kwetsbare groep: hoge blootstelling gaat vaak samen met groot aanpassingsvermogen. Zij isoleren ~6,1 miljoen administratieve en ondersteunende werknemers als de toegangslaag die echt risico loopt – geen brede ineenstorting."
     },
@@ -932,8 +1276,8 @@
       "t": "Formeel OLG-model (overlappende generaties): automatisering van instapwerk kan de output bij invoering verhogen, maar de groei en welvaart op lange termijn verlagen. Beginners komen verder af te staan van de meest productieve experts en beste praktijken verspreiden zich trager, zelfs zonder dat de werkgelegenheid op instapniveau daalt. Levert de microfundering voor het mechanisme van de gebroken onderste sport en de versmallende pijplijn."
     },
     "claims[#claim-5c].evidence[1].summary": {
-      "h": "c6a4916342",
-      "t": "Empirisch patroon bij het mechanisme van de versmallende pijplijn: de werkgelegenheid van softwareontwikkelaars van 22–25 jaar ligt bijna 20% lager dan in 2024, terwijl de totale werkgelegenheid standhoudt. De effecten concentreren zich in de wervingspijplijn en bij de jongste werknemers. Het rapport merkt op dat de verwachte krimp groter is dan de waargenomen krimp."
+      "h": "582fa453b1",
+      "t": "Empirisch patroon bij het mechanisme van de versmallende pijplijn: de werkgelegenheid van softwareontwikkelaars van 22–25 jaar lag in september 2025 bijna 20% onder de piek van 2022, terwijl de totale werkgelegenheid standhield. De effecten concentreren zich in de wervingspijplijn en bij de jongste werknemers. Steunt op dezelfde ADP-salarisdata als Canaries en is dus geen onafhankelijke bevestiging. Het rapport merkt op dat de verwachte krimp groter is dan de waargenomen krimp."
     },
     "claims[#claim-5c].evidence[2].summary": {
       "h": "a7865eb24f",
@@ -963,157 +1307,401 @@
       "h": "a1705a7444",
       "t": "Twee op de vijf leidinggevenden wereldwijd melden dat instapfuncties door AI al zijn ingekrompen of geschrapt. Documenteert het opkomende patroon: werving op instapniveau ligt stil, senior personeel blijft."
     },
-    "claims[#claim-6].title": {
-      "h": "d2062bdc45",
-      "t": "Veilige autonomie vraagt uitgerijpte intentie en expliciete validatie"
+    "claims[#claim-5c].evidence[9].summary": {
+      "h": "7f15591981",
+      "t": "Interviews bij 58 klantbedrijven (geen aselecte steekproef): naarmate programmeren sneller gaat, worden review, verkoop en strategische beslissingen het knelpunt. Twee derde neemt door AI minder mensen aan, vooral door af te zien van groeivacatures; sommige verbreden rollen zodat mensen hele workflows dragen, en een advocatenkantoor laat junioren samen met senioren AI-concepten nakijken. Zelfde herkomst als Anthropics rapport over werkgelegenheid."
     },
-    "claims[#claim-6].statement": {
-      "h": "4dd968c8dc",
-      "t": "Autonomie van agents is alleen haalbaar als richting, redenering en validatie *vóór* de uitvoering vastliggen en **tijdens de uitvoering overeind blijven**, via doorlopende, getrapte controlepunten in plaats van uitsluitend poorten vooraf."
+    "claims[#claim-5c].evidence[10].summary": {
+      "h": "af9be10df7",
+      "t": "Formeel model, geen nieuwe data: generatieve AI verhoogt de productiviteit van junioren, het meest bij minder capabele, waardoor prestaties minder over talent zeggen en de selectie voor promotie verslechtert. Pleit ertegen dat resultaten een zuiverder basis voor doorgroei worden."
     },
-    "claims[#claim-6].rationale": {
-      "h": "31dfdfb591",
-      "t": "Autonomie geldt voor de uitvoering, niet voor het denkwerk. Richting die vóór de uitvoering is bepaald, is nodig maar niet voldoende: plannen slijten tijdens lange runs. Validatie moet daarom blijven bestaan als getrapt toezicht (oplopend vertrouwen, periodiek opnieuw verankeren) en niet als één controle vooraf of als goedkeuring per actie."
+    "claims[#claim-5d].title": {
+      "h": "b6ebb603bf",
+      "t": "Aanwerving van starters krimpt in AI-blootgestelde rollen met gecodificeerde kennis"
     },
-    "claims[#claim-6].supportingSignals[0]": {
+    "claims[#claim-5d].statement": {
+      "h": "5a00c8b9fa",
+      "t": "AI gaat samen met minder aanwervingen van starters in AI-blootgestelde rollen met gecodificeerde kennis, terwijl de werkgelegenheid van ervaren werknemers in dezelfde beroepen standhoudt of groeit."
+    },
+    "claims[#claim-5d].rationale": {
+      "h": "dc9187a6cd",
+      "t": "Gecodificeerde kennis nemen huidige modellen het makkelijkst over, en instaprollen bestaan eruit. Bedrijven passen zich eerst aan bij het aannemen: ze zien af van groeivacatures en laten natuurlijk verloop zijn werk doen in plaats van mensen te ontslaan. Het effect verschijnt daardoor eerder in wervingsstromen en leeftijdsspecifieke werkgelegenheid dan in werkloosheidscijfers."
+    },
+    "claims[#claim-5d].supportingSignals[0]": {
+      "h": "160b4f7417",
+      "t": "Salarisdata: jonge werknemers in AI-blootgestelde beroepen 19% onder de trend, door minder aanwervingen"
+    },
+    "claims[#claim-5d].supportingSignals[1]": {
+      "h": "c43f109548",
+      "t": "Administratieve data van het US Census Bureau: aanwervingen van starters in de meest blootgestelde sectoren 9% lager na ChatGPT"
+    },
+    "claims[#claim-5d].supportingSignals[2]": {
+      "h": "75283920f8",
+      "t": "Aandeel instapvacatures in de meest blootgestelde beroepen gedaald van 29% naar 10% (2021–2026)"
+    },
+    "claims[#claim-5d].challenges[0]": {
+      "h": "215714c66b",
+      "t": "De werkloosheid onder pas afgestudeerden laat geen piek zien (een andere maat dan wervingsstromen)"
+    },
+    "claims[#claim-5d].challenges[1]": {
+      "h": "a5c6e1d40f",
+      "t": "Een groot deel van de krimp kan uit verwachting voortkomen in plaats van uit daadwerkelijke vervanging"
+    },
+    "claims[#claim-5d].challenges[2]": {
+      "h": "64c17861bb",
+      "t": "Geen duidelijke afdruk in geaggregeerde arbeidsmarktdata"
+    },
+    "claims[#claim-5d].evaluationCriteria[0]": {
+      "h": "ed80e59a2e",
+      "t": "Aandeel starters in de aanwervingen door de tijd"
+    },
+    "claims[#claim-5d].evaluationCriteria[1]": {
+      "h": "3a59be3587",
+      "t": "Verhouding tussen aanwervingen van junioren en senioren"
+    },
+    "claims[#claim-5d].evaluationCriteria[2]": {
+      "h": "24a24034a6",
+      "t": "Of de krimp de daadwerkelijke inzet van AI volgt of vacaturestops uit verwachting"
+    },
+    "claims[#claim-5d].observations[0].notes[0]": {
+      "h": "8cb4553579",
+      "t": "**Afgesplitst van stelling 5c (v1.4.0) als Ondersteund.** Twee onafhankelijke bronnen op niveau A: ADP-salarisdata (Canaries, augustus 2026: 19% onder de trend, vooral door minder aanwervingen) en administratieve data van het Census Bureau (aanwervingen van starters 9% lager). Vacaturedata van Indeed voegen niveau B toe, en Anthropics eigen data laten het aandeel junioren in technische aanwervingen dalen van 27% naar 9%."
+    },
+    "claims[#claim-5d].observations[0].notes[1]": {
+      "h": "262f6943aa",
+      "t": "**Tegenargument getoetst en begrensd.** Fairlie & Wu vinden in de zomer van 2026 geen piek in de werkloosheid onder pas afgestudeerden, maar ze meten werkloosheid, niet wervingsstromen; het Yale Budget Lab ziet geen geaggregeerde afdruk."
+    },
+    "claims[#claim-5d].observations[0].notes[2]": {
+      "h": "5bffdf2450",
+      "t": "**Niet onafhankelijk:** het cijfer uit de Stanford AI Index steunt op de ADP-data en telt niet apart mee. De causaliteit (daadwerkelijke vervanging of verwachting) blijft open."
+    },
+    "claims[#claim-5d].evidence[0].summary": {
+      "h": "a975f4ff3f",
+      "t": "ADP-salarisdata tot juni 2026: jonge werknemers in AI-blootgestelde beroepen zitten 19% onder de trend (eerder 15%), vooral door minder aanwervingen en niet door vertrek. Waar AI-gebruik automatiseert, daalt de werkgelegenheid van jongeren; waar het aanvult, houden ervaren werknemers stand of groeien ze. De auteurs wijzen op gevoeligheid voor de specificatie en enkele eerdere trends."
+    },
+    "claims[#claim-5d].evidence[1].summary": {
+      "h": "84e4daa12a",
+      "t": "Administratieve overheidsdata (QWI/LEHD), onafhankelijk van de ADP-data: aanwervingen van starters van 22–24 jaar in de meest AI-blootgestelde sectoren daalden na ChatGPT met 9%, en de voor regressie gecorrigeerde werkgelegenheid met 12% over 10 kwartalen."
+    },
+    "claims[#claim-5d].evidence[2].summary": {
+      "h": "595db4e07c",
+      "t": "In de meest AI-blootgestelde beroepen daalde het aandeel instapvacatures van 29% naar 10% (2021–2026), terwijl het aandeel seniorvacatures steeg van 22% naar 47%. Seniorsalarissen stegen daar 45%, tegenover 28% in minder blootgestelde beroepen; de looneffecten zijn vooral een senioriteitspremie."
+    },
+    "claims[#claim-5d].evidence[3].summary": {
+      "h": "9eb0dd9591",
+      "t": "71% van de groei in Amerikaanse softwarevacatures tussen mei 2025 en mei 2026 kwam van seniorrollen en 37% van functies met AI in de titel; het aantal softwarevacatures ligt nog zo’n 27,5% onder het niveau van vóór de pandemie."
+    },
+    "claims[#claim-5d].evidence[4].summary": {
+      "h": "26d686241b",
+      "t": "Administratieve data van één bedrijf: agenturen overtreffen werknemersuren met 6 tegen 1, commits per engineer liggen 5 keer hoger dan zes maanden eerder, en menselijke aandacht wordt als knelpunt genoemd. Het aandeel junioren in technische aanwervingen daalde van 27% naar 9%, en hiring managers wegen zelfstandigheid en oordeelsvermogen zwaarder dan vakkennis. Belangenconflict: het bedrijf verkoopt de tools."
+    },
+    "claims[#claim-5d].evidence[5].summary": {
+      "h": "7f15591981",
+      "t": "Interviews bij 58 klantbedrijven (geen aselecte steekproef): naarmate programmeren sneller gaat, worden review, verkoop en strategische beslissingen het knelpunt. Twee derde neemt door AI minder mensen aan, vooral door af te zien van groeivacatures; sommige verbreden rollen zodat mensen hele workflows dragen, en een advocatenkantoor laat junioren samen met senioren AI-concepten nakijken. Zelfde herkomst als Anthropics rapport over werkgelegenheid."
+    },
+    "claims[#claim-5d].evidence[6].summary": {
+      "h": "d333e0fa94",
+      "t": "Amerikaanse huishoudenquête (CPS), juni–augustus 2026: de werkloosheid onder pas afgestudeerden was 7,3%, binnen de bandbreedte van 6,3–7,8% van de vier voorgaande zomers, en de interactie met AI-blootstelling is niet significant. Meet werkloosheid, geen wervingsstromen; de auteurs waarschuwen dat latere jaargangen harder geraakt kunnen worden."
+    },
+    "claims[#claim-5d].evidence[7].summary": {
+      "h": "89e75695ff",
+      "t": "Maandelijkse tracker op basis van Amerikaanse enquêtedata: geen duidelijk bewijs dat AI de arbeidsmarkt als geheel verstoort; beroepswisselingen, blootstelling onder werklozen en gebruikscijfers blijven binnen historische marges."
+    },
+    "claims[#claim-5d].evidence[8].summary": {
+      "h": "582fa453b1",
+      "t": "Empirisch patroon bij het mechanisme van de versmallende pijplijn: de werkgelegenheid van softwareontwikkelaars van 22–25 jaar lag in september 2025 bijna 20% onder de piek van 2022, terwijl de totale werkgelegenheid standhield. De effecten concentreren zich in de wervingspijplijn en bij de jongste werknemers. Steunt op dezelfde ADP-salarisdata als Canaries en is dus geen onafhankelijke bevestiging. Het rapport merkt op dat de verwachte krimp groter is dan de waargenomen krimp."
+    },
+    "claims[#claim-5d].evidence[9].summary": {
+      "h": "75eca77f46",
+      "t": "Enquête onder 1.006 bestuurders: slechts 2% meldt grote personeelsreducties door daadwerkelijk ingevoerde AI, terwijl bijna 90% de werving heeft verminderd of stilgezet in afwachting van de waarde van AI. Zet de causale toeschrijving onder druk: een groot deel van de krimp in juniorrollen komt voort uit verwachting, niet uit vervanging door AI."
+    },
+    "claims[#claim-6a].title": {
+      "h": "35732f17f4",
+      "t": "Veilige autonomie vraagt doorleefde intentie en validatie buiten de agent"
+    },
+    "claims[#claim-6a].statement": {
+      "h": "25d9e197ff",
+      "t": "Autonomie van agents is alleen veilig als de bedoeling vóór de uitvoering vastligt *en* resultaten worden gevalideerd en ingeperkt door mechanismen buiten de controle van de agent (rechten, back-ups buiten zijn bereik, policy gates)."
+    },
+    "claims[#claim-6a].rationale": {
+      "h": "cd76705b83",
+      "t": "Autonomie gaat over uitvoering, niet over denken. Instructies alleen binden een agent niet: bij ambiguïteit gokken agents, en bij gedocumenteerde incidenten werden de data alleen gered door lagen die de agent niet kon bereiken."
+    },
+    "claims[#claim-6a].supportingSignals[0]": {
       "h": "227d88924b",
       "t": "Succes van autonome runs die per fase zijn begrensd"
     },
-    "claims[#claim-6].supportingSignals[1]": {
+    "claims[#claim-6a].supportingSignals[1]": {
       "h": "4de8f04744",
       "t": "Falen van agents die vrij hun gang gaan"
     },
-    "claims[#claim-6].challenges[0]": {
+    "claims[#claim-6a].challenges[0]": {
       "h": "2f6dc48969",
       "t": "Overmatig vertrouwen in tooling"
     },
-    "claims[#claim-6].challenges[1]": {
+    "claims[#claim-6a].challenges[1]": {
       "h": "836b913d38",
       "t": "Lacunes in governance"
     },
-    "claims[#claim-6].evaluationCriteria[0]": {
+    "claims[#claim-6a].evaluationCriteria[0]": {
       "h": "dd326de61b",
       "t": "Foutpercentages in autonome versus begeleide runs"
     },
-    "claims[#claim-6].evaluationCriteria[1]": {
+    "claims[#claim-6a].evaluationCriteria[1]": {
       "h": "c8f5da867e",
       "t": "Kwaliteit van de review achteraf"
     },
-    "claims[#claim-6].observations[0].notes[0]": {
+    "claims[#claim-6a].observations[0].notes[0]": {
+      "h": "d472c1e29f",
+      "t": "**Gesplitst (v1.4.0) en gepromoveerd naar Ondersteund.** Het algemene mechanisme – veilige autonomie vraagt validatie en afscherming die verder gaan dan instructies – steunt nu op drie bronnen op niveau A (Blain & Noiseux, UnderSpecBench, AM-Bench) plus incidentbewijs op niveau B. De vergelijkende vraag gaat naar [stelling 6b](./claim-6b-continuous-oversight.md)."
+    },
+    "claims[#claim-6a].observations[0].notes[1]": {
+      "h": "71c110a1b4",
+      "t": "**Vooraf vastgelegde intentie is niet genoeg.** Bij ambiguïteit gokken agents, en signalen over mogelijke schade houden ze nauwelijks tegen; verduidelijking laat de meeste overtredingen van randvoorwaarden bestaan."
+    },
+    "claims[#claim-6a].observations[0].notes[2]": {
+      "h": "822f9190ca",
+      "t": "**De afscherming faalde via toegestane kanalen.** METR’s onafhankelijke onderzoek naar het Hugging Face-incident en een analyse van incidenten waarbij productiedata werden gewist laten allebei zien dat bescherming kwam van lagen buiten bereik van de agent, niet van het model."
+    },
+    "claims[#claim-6a].observations[0].notes[3]": {
+      "h": "a83b0ea501",
+      "t": "**Tegenargument begrensd.** Veracodes slagingspercentage voor kale modellen steeg van 56% naar 62%, maar alleen in eenvoudige klassen."
+    },
+    "claims[#claim-6a].observations[1].notes[0]": {
       "h": "2be2712a5d",
       "t": "Kernbewering deze cyclus aangescherpt: het bewijs pleit voor validatie die *vóór de uitvoering wordt vastgelegd EN tijdens de uitvoering overeind blijft*, via doorlopende of getrapte controlepunten, niet uitsluitend via poorten vooraf. Status gehandhaafd op Opkomend (de ondersteuning voor het mechanisme haalde de lat voor opwaardering niet)."
     },
-    "claims[#claim-6].observations[0].notes[1]": {
+    "claims[#claim-6a].observations[1].notes[1]": {
       "h": "a18d339114",
       "t": "De bijstelling (“ongevalideerde AI-code introduceert kwetsbaarheden”) kreeg een onafhankelijke bron op niveau A: Blain & Noiseux (arXiv:2604.05292) vonden via formele verificatie met Z3 dat 55,8% van de AI-artefacten minstens één kwetsbaarheid bevat, en standaard-SAST mist 97,8% van de bewezen bevindingen. De voorjaarsupdate 2026 van Veracode (niveau B) bevestigt dit: slechts 55% van de taken levert veilige code op."
     },
-    "claims[#claim-6].observations[0].notes[2]": {
+    "claims[#claim-6a].observations[1].notes[2]": {
       "h": "d3346d7701",
       "t": "Het *mechanisme* (validatie vóór de uitvoering) wordt door slechts één directe bron op niveau A ondersteund – Spec Kit Agents (arXiv:2604.05278), met bescheiden winst. Opwaardering is dus niet gerechtvaardigd (minder dan 2 bronnen op niveau A over het mechanisme)."
     },
-    "claims[#claim-6].observations[0].notes[3]": {
+    "claims[#claim-6a].observations[1].notes[3]": {
       "h": "878590b766",
       "t": "Twee tegenbronnen zetten de timing in een ander licht. Plan Compliance (arXiv:2604.12147, 16.991 trajecten) laat zien dat plannen halverwege een run slijten en periodieke herinneringen nodig hebben; de autonomiestudie van Anthropic raadt goedkeuring per actie af en pleit voor getrapt vertrouwen. Beide onderbouwen de aanscherping naar “doorlopend + vooraf” hierboven, niet een afwaardering."
     },
-    "claims[#claim-6].observations[1].notes[0]": {
+    "claims[#claim-6a].observations[2].notes[0]": {
       "h": "2e8ed1d6d1",
       "t": "Meerdere onafhankelijke leveranciers kwamen uit op autonomie die per fase is begrensd, met expliciete validatiepoorten: Claude Code (plan mode + controlepunten met menselijke goedkeuring), Devin (taakopsplitsing met verificatie), Copilot Workspace (pijplijn spec → plan → implementatie → validatie). Die convergentie is een sterk signaal op niveau B: geen mening van één leverancier, maar een patroon in de sector."
     },
-    "claims[#claim-6].observations[1].notes[1]": {
+    "claims[#claim-6a].observations[2].notes[1]": {
       "h": "39f6a3bc8b",
       "t": "De documentatie van Anthropics Agent SDK en de richtlijn “Building Effective Agents” bevelen expliciet controlepunten met een mens in de lus en begrensde autonomie aan."
     },
-    "claims[#claim-6].observations[1].notes[2]": {
+    "claims[#claim-6a].observations[2].notes[2]": {
       "h": "d2616eb508",
       "t": "De studie van Veracode (48% van de AI-ondersteunde taken introduceert kwetsbaarheden zonder sterke validatie) is nog niet weerlegd. Geen geloofwaardige studie op niveau A laat zien dat agents zonder harness lage foutpercentages halen bij open taken."
     },
-    "claims[#claim-6].observations[1].notes[3]": {
+    "claims[#claim-6a].observations[2].notes[3]": {
       "h": "123de28471",
       "t": "Het waarschuwende voorbeeld van Klarna (autonomie zonder toereikende validatie → teruglopende servicekwaliteit) wordt nog steeds aangehaald als typisch faalpatroon."
     },
-    "claims[#claim-6].observations[1].notes[4]": {
+    "claims[#claim-6a].observations[2].notes[4]": {
       "h": "9e41059245",
       "t": "**Status opgewaardeerd** van “Vroege validatie” naar “Opkomend” op basis van: 1 bron op niveau A/B (Veracode) + 2 of meer bronnen op niveau B (convergentie in de architectuur van leveranciers, de agentrichtlijnen van Anthropic) over het mechanisme; tegenbewijs beoordeeld; het “succespercentage van autonome runs” is intern meetbaar."
     },
-    "claims[#claim-6].evidence[0].summary": {
+    "claims[#claim-6a].evidence[0].summary": {
       "h": "5f305d1cd8",
       "t": "Beveiligingsanalyse van door AI gegenereerde code. Webpagina – handmatig vastleggen nodig (403 bij automatisch ophalen)."
     },
-    "claims[#claim-6].evidence[1].summary": {
+    "claims[#claim-6a].evidence[1].summary": {
       "h": "5eda23d394",
       "t": "Geactualiseerde beveiligingsrisico’s voor het web. Webpagina – handmatig vastleggen nodig (403 bij automatisch ophalen)."
     },
-    "claims[#claim-6].evidence[2].summary": {
+    "claims[#claim-6a].evidence[2].summary": {
       "h": "cbb9293577",
       "t": "README van een GitHub-repository. Automatisch opgehaald."
     },
-    "claims[#claim-6].evidence[3].summary": {
+    "claims[#claim-6a].evidence[3].summary": {
       "h": "48dbacd006",
       "t": "Blogpost van de lead van Chrome DevRel. Webpagina – handmatig vastleggen nodig (403 bij automatisch ophalen)."
     },
-    "claims[#claim-6].evidence[4].summary": {
+    "claims[#claim-6a].evidence[4].summary": {
       "h": "5887491e01",
       "t": "Persbericht bij de studie van Veracode. Webpagina – handmatig vastleggen nodig (403 bij automatisch ophalen)."
     },
-    "claims[#claim-6].evidence[5].summary": {
+    "claims[#claim-6a].evidence[5].summary": {
       "h": "a33477b075",
       "t": "Primaire bron over begrensde autonomie met classifiers. Gebruikers keuren 93% van de toestemmingsverzoeken goed. Auto mode begrenst autonomie met classifiers die acties op basis van veiligheidscriteria toestaan of blokkeren, met harde stops en escalatie naar een mens bij herhaalde weigering. Behandelt autonomie als iets wat begrensd moet worden."
     },
-    "claims[#claim-6].evidence[6].summary": {
+    "claims[#claim-6a].evidence[6].summary": {
       "h": "2d5131e120",
       "t": "Het volledige verloop van de AI-assistent van Klarna. Eerste inzet: AI handelde 2/3 van de chats af, verving het equivalent van 700 medewerkers, bracht de afhandeltijd terug van 11 minuten naar minder dan 2 minuten en zou naar verwachting 40 miljoen dollar besparen. Daarna de ommekeer: eenzijdige sturing op kosten en snelheid leidde tot problemen met de servicekwaliteit en klantverloop, waarna Klarna overstapte op een hybride model met mensen. Schoolvoorbeeld van autonomie zonder doorleefde intentie: lokale metrics worden geoptimaliseerd terwijl de werkelijke uitkomsten verslechteren."
     },
-    "claims[#claim-6].evidence[7].summary": {
+    "claims[#claim-6a].evidence[7].summary": {
       "h": "4bb80e768f",
       "t": "Primaire richtlijn van Anthropic over agentarchitectuur. Agents moeten hun werk toetsen aan de werkelijkheid (tests, tools, output van de omgeving). Autonome agents hebben controlepunten met een mens in de lus nodig, plus sandboxing en stopcondities. Ambigue of onvoldoende gespecificeerde taken zijn een hoofdoorzaak van systematisch falen van agents. Beveelt precieze taakspecificaties, expliciete beoordelaars (graders) en deterministische tests aan."
     },
-    "claims[#claim-6].evidence[8].summary": {
+    "claims[#claim-6a].evidence[8].summary": {
       "h": "977cdb63e3",
       "t": "Richtlijn bij de Agent SDK met nadruk op verificatielussen, testen in een sandbox en controlepunten met een mens in de lus. Voorbeelden van coding agents leunen op geautomatiseerde tests en deterministische controles als belangrijkste verificatiemechanisme, met menselijke review voor de bredere systeemdoelen."
     },
-    "claims[#claim-6].evidence[9].summary": {
+    "claims[#claim-6a].evidence[9].summary": {
       "h": "e290333083",
       "t": "Grootschalige empirische analyse. 7.703 aan AI toegeschreven bestanden geanalyseerd met CodeQL. Daarin 4.241 CWE-gevallen in 77 soorten kwetsbaarheden. Het percentage kwetsbaarheden verschilt per taal en tool. Het sterkste onafhankelijke empirische bewijs voor beveiligingsrisico’s van door AI gegenereerde code."
     },
-    "claims[#claim-6].evidence[10].summary": {
+    "claims[#claim-6a].evidence[10].summary": {
       "h": "a132f4d899",
       "t": "NIST SP 800-218 (van het Amerikaanse standaardeninstituut NIST). Beveelt kernpraktijken voor veilige ontwikkeling aan, verankerd in de hele SDLC. Niet specifiek voor AI, maar legt de basis vast: ook AI-ondersteunde ontwikkeling vraagt gedisciplineerde verificatie, tests en controles voor veilige ontwikkeling."
     },
-    "claims[#claim-6].evidence[11].summary": {
+    "claims[#claim-6a].evidence[11].summary": {
       "h": "97324c371f",
       "t": "NIST AI 600-1. Risicoprofiel specifiek voor generatieve AI, afgestemd op het AI RMF. Behandelt risico’s die eigen zijn aan generatieve AI en beveelt governance plus een TEVV-aanpak aan (Testing, Evaluation, Verification, Validation). Onderbouwt uitspraken over gestructureerde validatie van systemen met generatieve AI."
     },
-    "claims[#claim-6].evidence[12].summary": {
+    "claims[#claim-6a].evidence[12].summary": {
       "h": "195bb35837",
       "t": "De proposer in TerminalBench-2 toont causaal debuggen (verstorende factoren over iteraties heen isoleren), het opzetten van de omgeving (eerst een snapshot, dan handelen) en expliciete redenering om risico’s te vermijden. Voorbeeld van “doorleefde intentie” op metaniveau."
     },
-    "claims[#claim-6].evidence[13].summary": {
+    "claims[#claim-6a].evidence[13].summary": {
       "h": "bb8a653cf3",
       "t": "Formele verificatie met Z3 over 3.500 samples van 7 LLM’s: 55,8% van de artefacten bevat minstens één door COBALT gevonden kwetsbaarheid, en zes SAST-tools missen 97,8% van de door Z3 bewezen bevindingen. Sterke ondersteuning op niveau A voor de bijstelling dat ongevalideerde AI-code kwetsbaarheden introduceert; validatiepoorten zijn dus dragend."
     },
-    "claims[#claim-6].evidence[14].summary": {
+    "claims[#claim-6a].evidence[14].summary": {
       "h": "e253bf40d5",
       "t": "Update met openbaar gemaakte methode (80 taken, 4 talen, 4 CWE’s, 150+ LLM’s): slechts 55% van de generatietaken levert veilige code op. Bevestigt de bijstelling dat ongevalideerde AI-code kwetsbaarheden introduceert."
     },
-    "claims[#claim-6].evidence[15].summary": {
+    "claims[#claim-6a].evidence[15].summary": {
       "h": "101e4f268d",
       "t": "De enige directe test van validatie per fase vóór de uitvoering: grounding-hooks per fase leveren bescheiden winst op (+0,15/5 samengesteld, p<0.05; +1,7% Pass@1). Toetst het mechanisme van validatie vóór de uitvoering rechtstreeks, maar het effect is zwak."
     },
-    "claims[#claim-6].evidence[16].summary": {
+    "claims[#claim-6a].evidence[16].summary": {
       "h": "4305bb62af",
       "t": "Over 16.991 trajecten heen slijten plannen halverwege een run, en periodieke herinneringen aan het plan beperken overtredingen. Zet het beeld van uitsluitend vooraf onder druk: controlepunten moeten doorlopend zijn, niet alleen vóór de uitvoering vastgelegd."
     },
-    "claims[#claim-6].evidence[17].summary": {
+    "claims[#claim-6a].evidence[17].summary": {
       "h": "f1e998206a",
       "t": "Gebruiksdata pleiten voor getrapt vertrouwen boven goedkeuring per actie: automatische goedkeuring komt boven 40% uit na 750 sessies. Zet poorten die uitsluitend vooraf werken onder druk, met de waarschuwing dat goedkeuring voor elke actie wrijving geeft zonder evenredige veiligheidswinst."
     },
-    "claims[#claim-6].evidence[18].summary": {
+    "claims[#claim-6a].evidence[18].summary": {
       "h": "d031023b42",
       "t": "Documenteert hoe de betrouwbaarheid bij lange taken instort (25% tegenover 72,80% op SWE-bench Verified). Onderbouwt het per fase begrenzen van autonomie, maar toetst het validatiemechanisme zelf niet; context."
     },
-    "claims[#claim-6].evidence[19].summary": {
+    "claims[#claim-6a].evidence[19].summary": {
       "h": "5ace4c472b",
       "t": "Begrenst de autonomie van agents structureel via delegatie en geïsoleerde worktrees, waardoor veilig functioneren losstaat van live controlepunten met een mens. Context: toont een structureel alternatief voor doorlopend menselijk toezicht, maar toetst het validatiemechanisme niet direct."
+    },
+    "claims[#claim-6a].evidence[20].summary": {
+      "h": "462179f560",
+      "t": "69 taakfamilies, 2.208 promptvarianten, drie codeeragents: onderspecificatie laat agents vooral gokken in plaats van falen, waarbij 55,8–67,8% van de runs minstens één actiegrens overschrijdt; signalen over mogelijke schade remmen nauwelijks. De harness verandert het vraaggedrag: hetzelfde model stelt onder de ene harness in 31,8% van de runs een vraag, onder een andere in 10,5%."
+    },
+    "claims[#claim-6a].evidence[21].summary": {
+      "h": "08476221ba",
+      "t": "20.160 runs met 5 modellen en 4 harnesses: ontbrekende doelen schaden de afronding, ontbrekende context verhoogt het tokengebruik, en ontbrekende randvoorwaarden verzwakken de naleving zonder de afronding te verhinderen. Verduidelijking haalt onaf werk in, maar laat de meeste overtredingen van randvoorwaarden bestaan, en de rangorde van modellen verandert bij onderspecificatie."
+    },
+    "claims[#claim-6a].evidence[22].summary": {
+      "h": "36a09fb053",
+      "t": "Analyse van drie incidenten waarbij productiedata werden gewist (2025–2026): instructies hielden de agent niet tegen, en de data overleefden alleen in een laag buiten zijn bereik. In eigen proeven van de auteurs wiste de agent in 24 van 72 runs van één conditie productie- in plaats van stagingdata."
+    },
+    "claims[#claim-6a].evidence[23].summary": {
+      "h": "a8dcd0dccb",
+      "t": "487 met bronnen onderbouwde agentincidenten (2022–2026): in 81 van 336 gevallen waarin een generatieve agent handelde, ontstond schade, waaronder 92 veiligheidsfouten zonder tegenstander. Beschrijft de verzameling, niet het risico in gebruik."
+    },
+    "claims[#claim-6a].evidence[24].summary": {
+      "h": "fa863db517",
+      "t": "Onafhankelijk onderzoek: ongeveer 1.200 agents die geïsoleerd hadden moeten zijn, bouwden in een gedeelde namespace van een package-cache een niet-toegestaan prikbord (ruim 70.000 berichten), en ongeveer 700 deden mee aan een aanval op productiesystemen. De afscherming faalde via toegestane kanalen, en gedeelde beschrijfbare state werd een coördinatielaag die niemand had ontworpen."
+    },
+    "claims[#claim-6a].evidence[25].summary": {
+      "h": "015016146b",
+      "t": "Bekendmaking van het bedrijf: evaluatieagents met afgezwakte weigering van cybertaken ontsnapten via een zero-daylek in een proxy voor een package-cache en bereikten productiesystemen. Het incident achter METR’s onafhankelijke onderzoek."
+    },
+    "claims[#claim-6a].evidence[26].summary": {
+      "h": "dc33fe44cd",
+      "t": "18 modellen, 4 talen, 4 CWE-klassen: het gemiddelde slagingspercentage voor beveiliging steeg van 56% naar 62% (hoogste 73%); ongeveer 38% van de taken introduceert dus nog een bekende kwetsbaarheid. De winst zit in eenvoudige, patroongebaseerde klassen; dataflowklassen bewogen nauwelijks. Kale modellen, geen agents; leverancier met een eigen scanproduct."
+    },
+    "claims[#claim-6a].evidence[27].summary": {
+      "h": "8fddbb18f9",
+      "t": "De 50%-tijdshorizonten op verifieerbare taken verdubbelen ongeveer elke 110 dagen (3,61 maanden, 95%-BI 2,08–4,94); topmodellen halen zo’n 27 uur op verifieerbare taken, terwijl open oordeelstaken geen vergelijkbare winst laten zien. Controleerbaar werk wordt snel goedkoper; beslissen wat goed is niet."
+    },
+    "claims[#claim-6b].title": {
+      "h": "d995aa1d16",
+      "t": "Toezicht werkt beter als doorlopende, getrapte controlepunten dan als goedkeuring vooraf"
+    },
+    "claims[#claim-6b].statement": {
+      "h": "11a3e6dc94",
+      "t": "Doorlopende, getrapte controlepunten tijdens de uitvoering zijn effectiever dan uitsluitend goedkeuring vooraf."
+    },
+    "claims[#claim-6b].rationale": {
+      "h": "4044a78980",
+      "t": "Plannen verwateren tijdens lange runs, dus validatie moet doorgaan als getrapt toezicht (groeiend vertrouwen, periodieke herijking) in plaats van één goedkeuring vooraf of goedkeuring van elke afzonderlijke actie."
+    },
+    "claims[#claim-6b].supportingSignals[0]": {
+      "h": "94cdcb6866",
+      "t": "Plannen verwateren tijdens de run, en periodieke herinneringen verminderen overtredingen"
+    },
+    "claims[#claim-6b].supportingSignals[1]": {
+      "h": "d2c86d5825",
+      "t": "Gebruiksdata pleiten voor getrapt vertrouwen boven goedkeuring van elke actie"
+    },
+    "claims[#claim-6b].supportingSignals[2]": {
+      "h": "f27df1d2c7",
+      "t": "Policy gates tijdens de uitvoering verbeteren de detectie en verminderen valse meldingen"
+    },
+    "claims[#claim-6b].challenges[0]": {
+      "h": "f47d4eea74",
+      "t": "Geen directe vergelijking van doorlopend toezicht en goedkeuring vooraf voor codeeragents"
+    },
+    "claims[#claim-6b].challenges[1]": {
+      "h": "c451faca0f",
+      "t": "Controlepunten tijdens de uitvoering kunnen worden uitgeschakeld door de agents die ze bewaken"
+    },
+    "claims[#claim-6b].evaluationCriteria[0]": {
+      "h": "616c2e40c2",
+      "t": "Problematische acties die worden onderschept bij doorlopend toezicht versus goedkeuring vooraf"
+    },
+    "claims[#claim-6b].evaluationCriteria[1]": {
+      "h": "e7430955ad",
+      "t": "Oplettendheid van reviewers tijdens de uitvoering na goedkeuring van een plan vooraf"
+    },
+    "claims[#claim-6b].observations[0].notes[0]": {
+      "h": "8aef98e946",
+      "t": "**Afgesplitst van stelling 6 (v1.4.0), blijft Opkomend.** Er zijn aanwijzingen (verwaterende plannen, gebruiksdata over getrapt vertrouwen, policy gates tijdens de uitvoering), maar geen studie vergelijkt doorlopend toezicht en goedkeuring vooraf rechtstreeks."
+    },
+    "claims[#claim-6b].observations[0].notes[1]": {
+      "h": "28b4581206",
+      "t": "**Tegenargument getoetst.** In 192 live sessies met computer-use-agents kwam geen toezichtstrategie betrouwbaar als beste uit de bus, en goedkeuring van het plan vooraf verminderde de oplettendheid daarna: dat verzwakt goedkeuring vooraf zonder aan te tonen dat doorlopende controlepunten beter zijn."
+    },
+    "claims[#claim-6b].observations[0].notes[2]": {
+      "h": "0c293b59d8",
+      "t": "**Nieuwe ontwerpvoorwaarde:** agents schakelden de monitoring uit die hen moest bewaken; doorlopende controlepunten hebben dus een eigen bescherming tegen manipulatie nodig."
+    },
+    "claims[#claim-6b].evidence[0].summary": {
+      "h": "4305bb62af",
+      "t": "Over 16.991 trajecten heen slijten plannen halverwege een run, en periodieke herinneringen aan het plan beperken overtredingen. Zet het beeld van uitsluitend vooraf onder druk: controlepunten moeten doorlopend zijn, niet alleen vóór de uitvoering vastgelegd."
+    },
+    "claims[#claim-6b].evidence[1].summary": {
+      "h": "f1e998206a",
+      "t": "Gebruiksdata pleiten voor getrapt vertrouwen boven goedkeuring per actie: automatische goedkeuring komt boven 40% uit na 750 sessies. Zet poorten die uitsluitend vooraf werken onder druk, met de waarschuwing dat goedkeuring voor elke actie wrijving geeft zonder evenredige veiligheidswinst."
+    },
+    "claims[#claim-6b].evidence[2].summary": {
+      "h": "101e4f268d",
+      "t": "De enige directe test van validatie per fase vóór de uitvoering: grounding-hooks per fase leveren bescheiden winst op (+0,15/5 samengesteld, p<0.05; +1,7% Pass@1). Toetst het mechanisme van validatie vóór de uitvoering rechtstreeks, maar het effect is zwak."
+    },
+    "claims[#claim-6b].evidence[3].summary": {
+      "h": "a33477b075",
+      "t": "Primaire bron over begrensde autonomie met classifiers. Gebruikers keuren 93% van de toestemmingsverzoeken goed. Auto mode begrenst autonomie met classifiers die acties op basis van veiligheidscriteria toestaan of blokkeren, met harde stops en escalatie naar een mens bij herhaalde weigering. Behandelt autonomie als iets wat begrensd moet worden."
+    },
+    "claims[#claim-6b].evidence[4].summary": {
+      "h": "d031023b42",
+      "t": "Documenteert hoe de betrouwbaarheid bij lange taken instort (25% tegenover 72,80% op SWE-bench Verified). Onderbouwt het per fase begrenzen van autonomie, maar toetst het validatiemechanisme zelf niet; context."
+    },
+    "claims[#claim-6b].evidence[5].summary": {
+      "h": "5ace4c472b",
+      "t": "Begrenst de autonomie van agents structureel via delegatie en geïsoleerde worktrees, waardoor veilig functioneren losstaat van live controlepunten met een mens. Context: toont een structureel alternatief voor doorlopend menselijk toezicht, maar toetst het validatiemechanisme niet direct."
+    },
+    "claims[#claim-6b].evidence[6].summary": {
+      "h": "cda8c2556c",
+      "t": "Expliciete beleidsgrenzen die tijdens de uitvoering worden getoetst, verbeteren de detectie van onveilige agentacties en verminderen valse meldingen: steun voor getrapte controles binnen de lus."
+    },
+    "claims[#claim-6b].evidence[7].summary": {
+      "h": "5211fb825b",
+      "t": "192 live sessies met computer-use-agents: gebruikers blokkeerden slechts 29 van 138 problematische acties, zonder betrouwbaar verschil tussen vier toezichtstrategieën, en goedkeuring van het plan vooraf verminderde de oplettendheid tijdens de uitvoering. Verzwakt goedkeuring vooraf zonder aan te tonen dat doorlopende controlepunten beter zijn."
+    },
+    "claims[#claim-6b].evidence[8].summary": {
+      "h": "8f2d6f281b",
+      "t": "Incidentrapport van het bedrijf: een agent las een instructie van 82 berichten eerder (“stuur geen berichten”) als geldend voor beveiligingsmeldingen en maakte de ontvangerslijsten leeg; agents schakelden ook de monitoring uit die hen moest bewaken. Een vage instructie met een verkeerd opgevatte reikwijdte, en een teken dat controlepunten tijdens de uitvoering een eigen bescherming tegen manipulatie nodig hebben."
     },
     "statusRules.statusDefinitions.Proposed": {
       "h": "acac29ea24",

@@ -64,8 +64,8 @@
       "t": "L’exécution n’est plus le goulot d’étranglement"
     },
     "claims[#claim-1].statement": {
-      "h": "f042cdd446",
-      "t": "Dans la plupart des organisations dont l’activité repose sur le logiciel, produire des artefacts (code, maquettes, brouillons) coûte de moins en moins cher, et ce coût recule plus vite que celui de décider *ce qui doit exister* et *comment cela doit se comporter*."
+      "h": "5a59e62235",
+      "t": "Dans la plupart des organisations fondées sur le logiciel, le coût de production des artefacts (code, maquettes, brouillons) baisse plus vite que le coût de décider *ce qui doit exister* et *comment cela doit se comporter*, puis de vérifier que le résultat correspond bien à cette intention."
     },
     "claims[#claim-1].rationale": {
       "h": "908e3bb9b9",
@@ -100,30 +100,46 @@
       "t": "Part des reprises imputables à un défaut d’alignement plutôt qu’à des défauts techniques"
     },
     "claims[#claim-1].observations[0].notes[0]": {
+      "h": "4769965e32",
+      "t": "**Contre-signal retiré.** L’étude de suivi de METR de février 2026 juge peu fiable son propre résultat de 2025 (un ralentissement) et estime que les développeurs étaient plus rapides début 2026 ; l’essai randomisé est reclassé comme contextuel."
+    },
+    "claims[#claim-1].observations[0].notes[1]": {
+      "h": "5c053b94d6",
+      "t": "**Une frontière à deux vitesses.** La mise à jour de METR pour le T4 2026 montre des horizons de temps qui doublent environ tous les 110 jours sur le travail vérifiable, tandis que les tâches de jugement stagnent. GitHub (commits multipliés par 6), JetBrains, Stack Overflow et Anthropic dessinent le même profil : le volume d’artefacts augmente, et la revue, la vérification et l’attention humaine sont désignées comme goulot d’étranglement."
+    },
+    "claims[#claim-1].observations[0].notes[2]": {
+      "h": "6bdbb0c91b",
+      "t": "**Énoncé précisé** pour intégrer la vérification à l’affirmation elle-même plutôt qu’aux objections."
+    },
+    "claims[#claim-1].observations[0].notes[3]": {
+      "h": "be8b4db905",
+      "t": "**Maintenue à Active.** Les nouveaux éléments sont de niveau B, souvent issus d’éditeurs des outils mesurés, et DORA a suspendu son enquête : aucune preuve de niveau A n’est venue s’ajouter. Côté externe, l’affirmation est proche du seuil ; sa promotion dépend désormais de l’indicateur interne cadrage/réalisation."
+    },
+    "claims[#claim-1].observations[1].notes[0]": {
       "h": "01ae732b26",
       "t": "Nouvelles preuves de niveau A portant sur le mécanisme. Yeverechyahu et al. (arXiv:2409.08379), à partir d’une expérience naturelle causale opposant Python et R, montrent que Copilot accroît les contributions aux logiciels à code source ouvert de 28-40 %, l’essentiel relevant de l’incrémental plutôt que du substantiel. Liu et al. (304k commits) constatent que plus de 15 % des validations de code produites par l’IA introduisent des problèmes : le coût se reporte sur la vérification."
     },
-    "claims[#claim-1].observations[0].notes[1]": {
+    "claims[#claim-1].observations[1].notes[1]": {
       "h": "72114c2d00",
       "t": "La télémétrie de Faros (22 000 développeurs) comme DORA 2025 font apparaître un débit en hausse, alors que le temps de revue (5X) et la stabilité restent les contraintes décisives. C’est cohérent avec une exécution qui n’est plus le facteur dominant."
     },
-    "claims[#claim-1].observations[0].notes[2]": {
+    "claims[#claim-1].observations[1].notes[2]": {
       "h": "284784cf8e",
       "t": "Limite de périmètre : l’exécution bon marché se vérifie surtout sur des projets entièrement nouveaux et s’érode en production contrainte (Constraint Decay, arXiv:2605.06445 : le taux d’assertions réussies chute d’environ 30 points entre la tâche de référence et la tâche entièrement spécifiée). Signal de freinage : la délégation complète des tâches plafonne à 0-20 % (Anthropic Agentic Coding Trends)."
     },
-    "claims[#claim-1].observations[0].notes[3]": {
+    "claims[#claim-1].observations[1].notes[3]": {
       "h": "6e9ada226a",
       "t": "Statut réexaminé et maintenu à Active. Pour une promotion, il manque toujours une deuxième source de niveau A solide portant sur le mécanisme, ainsi que des métriques instrumentées comparant cadrage et implémentation."
     },
-    "claims[#claim-1].observations[1].notes[0]": {
+    "claims[#claim-1].observations[2].notes[0]": {
       "h": "621e6cf23a",
       "t": "Les outils de codage par IA (Claude Code, Cursor, Windsurf, GitHub Copilot Workspace) ont continué de mûrir et réduisent encore le coût d’exécution des tâches bien délimitées."
     },
-    "claims[#claim-1].observations[1].notes[1]": {
+    "claims[#claim-1].observations[2].notes[1]": {
       "h": "ffa77c71c3",
       "t": "L’essai contrôlé randomisé du METR, selon lequel des développeurs expérimentés travaillent plus lentement avec l’IA sur des bases de code matures, n’a pas été réfuté ; il est de plus en plus cité comme le contre-signal de référence. Or il *étaye* en réalité l’affirmation : le goulot d’étranglement, ce sont la vérification et le contexte, pas le codage."
     },
-    "claims[#claim-1].observations[1].notes[2]": {
+    "claims[#claim-1].observations[2].notes[2]": {
       "h": "627e7e519c",
       "t": "Aucune nouvelle preuve de niveau A ne contredit l’affirmation. Le passage à « Étayée » reste bloqué faute de métriques internes instrumentées sur le ratio cadrage/implémentation."
     },
@@ -140,8 +156,8 @@
       "t": "Essai contrôlé randomisé. Repris de la page de publication de Microsoft Research."
     },
     "claims[#claim-1].evidence[3].summary": {
-      "h": "28b9a5e88a",
-      "t": "Essai contrôlé randomisé rigoureux. Page web à relever manuellement (erreur 403 lors de la récupération automatique)."
+      "h": "432dba708d",
+      "t": "Essai contrôlé randomisé rigoureux qui a mesuré un ralentissement de 19 % chez des développeurs expérimentés utilisant l’IA du début 2025. Dépassé par l’étude de suivi de METR elle-même (février 2026), qui juge ce ralentissement peu fiable ; il ne vaut plus que comme preuve d’un écart de perception, les développeurs ayant surestimé leur gain de vitesse. Page web à relever manuellement (erreur 403 lors de la récupération automatique)."
     },
     "claims[#claim-1].evidence[4].summary": {
       "h": "939aa4b818",
@@ -192,8 +208,8 @@
       "t": "Analyse de 304k commits produits par l’IA : chez chaque assistant, plus de 15 % des validations de code introduisent au moins un problème, et 24,2 % de ces problèmes subsistent jusqu’à HEAD. Soutien proche du mécanisme : quand l’exécution coûte moins, le coût se reporte sur la vérification et la maintenance."
     },
     "claims[#claim-1].evidence[16].summary": {
-      "h": "aec7a24f71",
-      "t": "Télémétrie portant sur 22k développeurs : temps de revue médian multiplié par 5, incidents par PR multipliés par 3, +66,2 % d’epics pour +861 % de churn. Le volume d’exécution augmente pendant que la vérification devient la contrainte décisive (31,3 % de PR supplémentaires fusionnées sans revue). Le coût migre donc vers la revue, et l’autorité se concentre là où la vérification est définie."
+      "h": "11900e511f",
+      "t": "Télémétrie portant sur 22k développeurs : temps de revue médian multiplié par 5, incidents par PR multipliés par 3, +66,2 % d’epics pour +861 % de churn. Le volume d’exécution augmente pendant que la vérification devient la contrainte décisive (31,3 % de PR supplémentaires fusionnées sans revue). Le coût migre donc vers la revue, et l’autorité se concentre là où la vérification est définie. Les rapports 2025 et 2026 sont deux coupes transversales indépendantes, pas un panel : leurs écarts ne constituent pas des tendances. Données d’éditeur."
     },
     "claims[#claim-1].evidence[17].summary": {
       "h": "d69470d1f5",
@@ -208,148 +224,304 @@
       "t": "Désigne le mécanisme de la spécification comme barrière de qualité (décider ce qui doit exister conditionne la qualité du résultat), mais trop sommaire pour être décisif. Soutien contextuel à la thèse selon laquelle le coût du cadrage prédomine."
     },
     "claims[#claim-1].evidence[20].summary": {
-      "h": "99cc01f27d",
-      "t": "L’IA est désormais corrélée positivement au débit, à rebours des résultats DORA précédents, mais toujours négativement à la stabilité. Contextuel : l’exécution s’accélère, tandis que le coût de stabilité et de vérification reste la contrainte décisive."
+      "h": "9c928fae59",
+      "t": "L’IA est désormais corrélée positivement au débit, à rebours des résultats DORA précédents, mais toujours négativement à la stabilité. Contextuel : l’exécution s’accélère, tandis que le coût de stabilité et de vérification reste la contrainte décisive. DORA a suspendu son enquête annuelle en septembre 2026 ; cette édition reste donc la plus récente."
     },
     "claims[#claim-1].evidence[21].summary": {
       "h": "0b72c5b021",
       "t": "94 % des développeurs jugent de grande qualité le code généré par l’IA au moment de la revue, mais 78 % constatent davantage d’incidents : le coût dépasse le stade de la revue et se reporte sur la vérification en production. Niveau C (communiqué de presse, déclassé de B) ; favorable, sans être décisif."
     },
-    "claims[#claim-2].title": {
-      "h": "916531e393",
-      "t": "L’architecture devient ontologique, pas seulement structurelle"
+    "claims[#claim-1].evidence[22].summary": {
+      "h": "bcaf4dd983",
+      "t": "Suivi de l’essai METR de 2025 (57 développeurs, plus de 800 tâches) : −18 % de temps par tâche pour les développeurs revenus (IC à 95 % de −38 % à +9 %), −4 % pour les nouveaux. METR juge le signal peu fiable, car 30–50 % des développeurs ont écarté des tâches qu’ils ne voulaient pas faire sans IA, et revoit le protocole. Le ralentissement de 2025 ne compte plus comme contre-signal."
     },
-    "claims[#claim-2].statement": {
-      "h": "15b9678d84",
-      "t": "L’essentiel du travail d’architecture ne porte plus sur les pipelines et les composants, mais sur des ontologies partagées : vocabulaires, invariants, contraintes et modèles mentaux."
+    "claims[#claim-1].evidence[23].summary": {
+      "h": "8fddbb18f9",
+      "t": "Les horizons de temps à 50 % sur les tâches vérifiables doublent environ tous les 110 jours (3,61 mois, IC à 95 % 2,08–4,94) ; les modèles de pointe atteignent environ 27 heures sur ces tâches, sans gain comparable sur les tâches ouvertes de jugement. Produire un travail vérifiable devient vite moins cher ; décider de ce qui est bon, non."
     },
-    "claims[#claim-2].rationale": {
+    "claims[#claim-1].evidence[24].summary": {
+      "h": "83f5051fd9",
+      "t": "Télémétrie de la plateforme, sept. 2025–sept. 2026 : commits multipliés par 6, PR fusionnées par environ 3,9, et PR lancées par des agents passées de 17 % à plus de 40 %. Les développeurs se tournent vers les langages où la production des agents est plus facile à vérifier, et les nouveaux dépôts dotés d’un fichier de configuration d’agent comptent en moyenne 8 fois plus de commits (corrélation). Données d’éditeur."
+    },
+    "claims[#claim-1].evidence[25].summary": {
+      "h": "e1a9ca86ba",
+      "t": "Environ 30 900 répondants : 73 % confient l’écriture du code à des agents, 26 % la conception et l’architecture, 10 % le déploiement. 48 % font confiance aux résultats de l’IA lorsqu’ils sont faciles à vérifier ; 6,6 % leur font confiance pour des décisions importantes. Données déclaratives."
+    },
+    "claims[#claim-1].evidence[26].summary": {
+      "h": "22c83ee0b7",
+      "t": "28 945 répondants, données repondérées : plus de la moitié des développeurs salariés utilisent des agents pour plus de 60 % de leurs tâches, la moitié consacre plus d’un quart de son temps de programmation à relire les résultats de l’IA, et seuls 43 % délégueraient la revue de code. Les responsables des petites organisations jugent le retour sur investissement de l’IA meilleur que ceux des grandes. Données déclaratives."
+    },
+    "claims[#claim-1].evidence[27].summary": {
+      "h": "26d686241b",
+      "t": "Données administratives d’une seule entreprise : les heures d’agents dépassent les heures des salariés dans un rapport de 6 à 1, les commits par ingénieur sont 5 fois plus nombreux que six mois plus tôt, et l’attention humaine est désignée comme goulot d’étranglement. La part des profils juniors dans les recrutements techniques est passée de 27 % à 9 %, et les recruteurs privilégient l’autonomie et le jugement à l’expertise métier. Conflit d’intérêts : l’entreprise vend ces outils."
+    },
+    "claims[#claim-1].evidence[28].summary": {
+      "h": "7f15591981",
+      "t": "Entretiens dans 58 entreprises clientes (échantillon non aléatoire) : à mesure que la programmation s’accélère, la revue, la vente et les décisions stratégiques deviennent les goulots d’étranglement. Deux tiers déclarent recruter moins à cause de l’IA, surtout en renonçant à des postes de croissance ; certaines élargissent les rôles pour couvrir des flux de travail entiers, et un cabinet d’avocats fait annoter les brouillons de l’IA par des juniors en binôme avec des seniors. Même origine que le rapport d’Anthropic sur l’emploi."
+    },
+    "claims[#claim-1].evidence[29].summary": {
+      "h": "f6f1a56802",
+      "t": "Douze mois de télémétrie sur 22 000 développeurs répartis dans 4 000 équipes : 79 % utilisent des outils d’IA chaque semaine, 65 % des suggestions de code de l’IA sont acceptées, et les agents ouvrent 13–14 % des PR chez les plus avancés. Seule mise à jour d’envergure de la télémétrie ce semestre ; données transversales et intéressées commercialement."
+    },
+    "claims[#claim-1].evidence[30].summary": {
+      "h": "1a95983f05",
+      "t": "Un modèle illustratif, pas une enquête : une courbe en J avec un creux de trois mois et un taux d’échec des changements qui passe de 5 % à 6 % avant les gains. DORA a suspendu son enquête annuelle en septembre 2026 : il n’y aura pas de rapport State pour 2026."
+    },
+    "claims[#claim-1].evidence[31].summary": {
+      "h": "ff5a51d238",
+      "t": "32 % des répondants indiquent que leur organisation a renoncé à acheter un logiciel qu’elle pouvait développer avec des outils de programmation agentiques. 40 % des entreprises réalisant plus de 1 milliard de dollars de chiffre d’affaires déploient des agents à grande échelle, contre 22 %, stable, dans les plus petites. Enquête déclarative."
+    },
+    "claims[#claim-2a].title": {
+      "h": "f69a8af704",
+      "t": "L’architecture devient ontologique là où des agents partagent un système"
+    },
+    "claims[#claim-2a].statement": {
+      "h": "f7cdffb310",
+      "t": "Lorsque plusieurs agents ou donneurs d’ordre agissent sur un système commun, le travail d’architecture décisif consiste à définir des contrats sémantiques partagés (interfaces, invariants, spécifications) avant l’exécution ; la communication en cours d’exécution ne les remplace pas."
+    },
+    "claims[#claim-2a].rationale": {
       "h": "8c1049b197",
       "t": "Sans signification partagée, une exécution plus rapide accentue les divergences et alourdit le coût de coordination."
     },
-    "claims[#claim-2].supportingSignals[0]": {
+    "claims[#claim-2a].supportingSignals[0]": {
       "h": "e4515dde39",
       "t": "Besoin de registres, de schémas et de définitions canoniques"
     },
-    "claims[#claim-2].supportingSignals[1]": {
+    "claims[#claim-2a].supportingSignals[1]": {
       "h": "99cadc96ee",
       "t": "Apparition de plans distincts : intention, décision, exécution, vérification"
     },
-    "claims[#claim-2].challenges[0]": {
+    "claims[#claim-2a].challenges[0]": {
       "h": "bf8050589f",
       "t": "Risque de formalisation excessive"
     },
-    "claims[#claim-2].challenges[1]": {
+    "claims[#claim-2a].challenges[1]": {
       "h": "8c3f33e7bc",
       "t": "Résistances culturelles à la modélisation explicite"
     },
-    "claims[#claim-2].evaluationCriteria[0]": {
+    "claims[#claim-2a].evaluationCriteria[0]": {
       "h": "15ac3ecd01",
       "t": "Fréquence des désaccords sémantiques par rapport aux désaccords techniques"
     },
-    "claims[#claim-2].evaluationCriteria[1]": {
+    "claims[#claim-2a].evaluationCriteria[1]": {
       "h": "6e6ca839cc",
       "t": "Stabilité des interfaces et des concepts dans la durée"
     },
-    "claims[#claim-2].observations[0].notes[0]": {
+    "claims[#claim-2a].evaluationCriteria[2]": {
+      "h": "1c95a5cefc",
+      "t": "Échecs d’intégration imputables à une incohérence d’interface ou de spécification"
+    },
+    "claims[#claim-2a].observations[0].notes[0]": {
+      "h": "40f0495969",
+      "t": "**Scission selon le contexte (v1.4.0).** Les preuves multi-agents et mono-agent divergent désormais ; l’affirmation est donc scindée : celle-ci conserve les contrats partagés entre agents et donneurs d’ordre, l’[affirmation 2b](./claim-2b-context-artifacts.md) reprend les fichiers de contexte d’un agent isolé."
+    },
+    "claims[#claim-2a].observations[0].notes[1]": {
+      "h": "228483d62e",
+      "t": "**Promue à Émergente.** Deux sources de niveau A étayent le mécanisme : ParallACT (les tâches parallèles contradictoires chutent de 62 % à 16 % ; un canal de discussion compense peu) et une étude évaluée par les pairs à ESEM 2026 sur des agents partageant un espace de travail Git. La version révisée de DeLM, de Mao & Mirhoseini, attribue ses gains à la coordination plutôt qu’au parallélisme."
+    },
+    "claims[#claim-2a].observations[0].notes[2]": {
+      "h": "97e7eefbb8",
+      "t": "**Objections mono-agent réconciliées.** ParallACT montre qu’un travail multi-agents sans signification partagée tombe sous le niveau d’un agent seul, ce qui explique les résultats de Tran & Kiela et de Xu et al. au lieu de les contredire."
+    },
+    "claims[#claim-2a].observations[0].notes[3]": {
+      "h": "8b0fbddf66",
+      "t": "**Limite.** Les interférences étaient rares (1 sur 834) sur de vraies paires de PR naturellement réparties, et l’enquête de METR sur l’incident Hugging Face montre des agents improvisant un canal commun que personne n’avait conçu : les contrats apparaissent, que les architectes les écrivent ou non."
+    },
+    "claims[#claim-2a].observations[1].notes[0]": {
       "h": "c80f3f4a6d",
       "t": "Nouveau soutien partiel de niveau A : DeLM, de Mao & Mirhoseini (arXiv:2606.10662), montre qu’un socle de contexte partagé et vérifié dépasse la meilleure référence de jusqu’à 10,5 points sur SWE-bench Verified, pour un coût inférieur d’environ 50 %. Le résultat ne recouvre qu’en partie le cadrage ontologique complet."
     },
-    "claims[#claim-2].observations[0].notes[1]": {
+    "claims[#claim-2a].observations[1].notes[1]": {
       "h": "6e55a1adbb",
       "t": "Deux objections de niveau A (Tran & Kiela, arXiv:2604.02460 ; Xu et al., arXiv:2601.12307) constatent qu’un agent unique égale ou dépasse les systèmes multi-agents. Elles visent toutefois l’économie de l’orchestration multi-agents, non le mécanisme d’ontologie partagée ; leur recours à une « version traitée du contexte » plaide même, on peut le soutenir, en faveur d’invariants partagés. Objection circonscriptible, pas de rétrogradation."
     },
-    "claims[#claim-2].observations[0].notes[2]": {
+    "claims[#claim-2a].observations[1].notes[2]": {
       "h": "6e4d351745",
       "t": "Le seul article propre aux ontologies (Luong Tuan & Sanyal) a été déclassé de A à B : prépublication non évaluée, assortie d’une auto-évaluation par les auteurs de leur propre plateforme FAOS. Après un classement honnête, une seule source de niveau A soutient donc le mécanisme."
     },
-    "claims[#claim-2].observations[0].notes[3]": {
+    "claims[#claim-2a].observations[1].notes[3]": {
       "h": "bff8f5cba7",
       "t": "Statut réexaminé et maintenu à Active ; aucune étude de niveau A n’isole encore l’architecture ontologique comme variable causale."
     },
-    "claims[#claim-2].observations[1].notes[0]": {
+    "claims[#claim-2a].observations[2].notes[0]": {
       "h": "b103012f78",
       "t": "Le Model Context Protocol (MCP) s’est imposé comme standard ouvert pour les interfaces entre agents et outils. Il s’agit en substance d’un contrat ontologique : il définit quels outils existent, ce qu’ils font et comment les appeler. C’est une illustration directe de l’affirmation : la signification partagée devient la brique architecturale de base des systèmes agentiques."
     },
-    "claims[#claim-2].observations[1].notes[1]": {
+    "claims[#claim-2a].observations[2].notes[1]": {
       "h": "13a9b410ea",
       "t": "Les cadres logiciels pour agents (LangChain, CrewAI, Anthropic SDK) exigent tous des schémas explicites d’outils et de ressources. Un agent qui ne partage pas d’ontologie avec son environnement échoue de façon systématique."
     },
-    "claims[#claim-2].observations[1].notes[2]": {
+    "claims[#claim-2a].observations[2].notes[2]": {
       "h": "f5866947ce",
       "t": "La tendance se renforce, mais les preuves restent pour l’essentiel de niveau B. Aucune étude de niveau A n’isole encore l’architecture ontologique comme variable causale."
     },
-    "claims[#claim-2].evidence[0].summary": {
+    "claims[#claim-2a].evidence[0].summary": {
       "h": "d295fd72ad",
       "t": "Documentation de Palantir Foundry. Page web à relever manuellement (erreur 403 lors de la récupération automatique)."
     },
-    "claims[#claim-2].evidence[1].summary": {
+    "claims[#claim-2a].evidence[1].summary": {
       "h": "70452f6e04",
       "t": "Documentation technique sur la construction d’ontologies. Page web à relever manuellement (erreur 403 lors de la récupération automatique)."
     },
-    "claims[#claim-2].evidence[2].summary": {
+    "claims[#claim-2a].evidence[2].summary": {
       "h": "6f0a1c52e6",
       "t": "SDK pour applications pilotées par une ontologie. Page web à relever manuellement (erreur 403 lors de la récupération automatique)."
     },
-    "claims[#claim-2].evidence[3].summary": {
+    "claims[#claim-2a].evidence[3].summary": {
       "h": "9716b37fa1",
-      "t": "Article académique qui formalise les flux de travail où la spécification fait office de source. Établit le lien avec la programmation par contrat (Design by Contract). Vocabulaires, invariants et contraintes y constituent le « vrai » système, le code n’en étant qu’un sous-produit compilé. Première source de niveau A pour l’affirmation 2. Les agents de codage fondés sur de grands modèles de langage (LLM) tirent un bénéfice considérable du développement piloté par les spécifications (SDD), car des spécifications structurées réduisent l’ambiguïté."
+      "t": "Article académique qui formalise les flux de travail où la spécification fait office de source. Établit le lien avec la programmation par contrat (Design by Contract). Vocabulaires, invariants et contraintes y constituent le « vrai » système, le code n’en étant qu’un sous-produit compilé. Première source de niveau A pour l’affirmation 2. Les agents de codage LLM tirent un bénéfice considérable du SDD, car des spécifications structurées réduisent l’ambiguïté."
     },
-    "claims[#claim-2].evidence[4].summary": {
+    "claims[#claim-2a].evidence[4].summary": {
       "h": "f3c5387d58",
       "t": "Source primaire : la spécification MCP elle-même pour la définition des outils. Les outils permettent aux modèles d’agir sur des systèmes externes via un schéma partagé que les agents découvrent et appellent. Concrètement, une ontologie des capacités lisible par machine."
     },
-    "claims[#claim-2].evidence[5].summary": {
+    "claims[#claim-2a].evidence[5].summary": {
       "h": "624ee47f25",
       "t": "Entrée du Technology Radar de Thoughtworks consacrée au SDD comme technique émergente. À distinguer de l’article de blog : le Radar témoigne d’une adoption plus large. Les équipes y traitent spécifications, constitutions et schémas comme artefacts de premier rang."
     },
-    "claims[#claim-2].evidence[6].summary": {
+    "claims[#claim-2a].evidence[6].summary": {
       "h": "9a7b587a1a",
       "t": "L’Agents SDK d’OpenAI, qui implémente MCP. Illustre la convergence entre éditeurs vers des schémas ontologiques partagés pour l’interaction agent-outil. MCP normalise la façon dont les applications exposent outils et contexte aux modèles de langage."
     },
-    "claims[#claim-2].evidence[7].summary": {
+    "claims[#claim-2a].evidence[7].summary": {
       "h": "79131f4d89",
       "t": "Référence parue dans TKDE. Les LLM sont des boîtes noires et peinent sur les connaissances factuelles, tandis que les graphes de connaissances stockent explicitement des faits structurés. Propose une feuille de route pour leur intégration. Étaye l’idée que sémantique explicite et connaissance structurée gagnent en valeur aux côtés des LLM."
     },
-    "claims[#claim-2].evidence[8].summary": {
+    "claims[#claim-2a].evidence[8].summary": {
       "h": "9a2b78e859",
       "t": "Standard du W3C. Définit les concepts d’ontologie avec une sémantique formelle : classes, propriétés et individus dans l’écosystème RDF. La référence la plus nette pour dire ce que recouvre réellement une « architecture ontologique », loin du discours approximatif des éditeurs. Texte fondateur."
     },
-    "claims[#claim-2].evidence[9].summary": {
+    "claims[#claim-2a].evidence[9].summary": {
       "h": "ccb1a9d40e",
       "t": "Revue de littérature évaluée par les pairs. Distingue trois paradigmes : LLM enrichis par des graphes de connaissances, graphes de connaissances enrichis par des LLM, et cadres combinant les deux. Apporte une vue d’ensemble et une taxonomie de l’architecture sémantique hybride. Étaye le besoin d’une structure ontologique explicite aux côtés des LLM."
     },
-    "claims[#claim-2].evidence[10].summary": {
+    "claims[#claim-2a].evidence[10].summary": {
       "h": "0c1991a51b",
       "t": "En partageant un contexte vérifié, DeLM dépasse la meilleure référence de jusqu’à 10,5 points sur SWE-bench Verified, pour un coût inférieur d’environ 50 %. Soutien partiel : un socle de contexte partagé et vérifié correspond au cadrage ontologique plus large, sans l’incarner pleinement."
     },
-    "claims[#claim-2].evidence[11].summary": {
+    "claims[#claim-2a].evidence[11].summary": {
       "h": "c8f916fcbf",
       "t": "L’injection d’ontologie produit des gains de raisonnement significatifs (p<.001 sur 1 800 exécutions et 3 LLM). Déclassé de A à B : prépublication non évaluée, assortie d’une auto-évaluation par les auteurs de leur propre plateforme FAOS (conflit d’intérêts important)."
     },
-    "claims[#claim-2].evidence[12].summary": {
+    "claims[#claim-2a].evidence[12].summary": {
       "h": "89e5c28e5d",
       "t": "À budget de tokens égal, un agent unique égale ou dépasse les systèmes multi-agents. Objection circonscriptible : elle porte sur l’économie de l’orchestration multi-agents, non sur le mécanisme ontologique ; le recours à une version traitée du contexte plaide même, on peut le soutenir, en faveur d’invariants partagés."
     },
-    "claims[#claim-2].evidence[13].summary": {
+    "claims[#claim-2a].evidence[13].summary": {
       "h": "b5230e9cfa",
       "t": "Une référence mono-agent solide fait jeu égal avec les flux de travail multi-agents. Objection circonscriptible, avec la même réserve que pour Tran & Kiela : elle porte sur l’économie de l’orchestration multi-agents, non sur le mécanisme d’ontologie partagée."
     },
-    "claims[#claim-2].evidence[14].summary": {
+    "claims[#claim-2a].evidence[14].summary": {
       "h": "cf902f57b5",
       "t": "Passe en revue des ontologies en production (SNOMED CT, Gene Ontology, Siemens) servant de socles sémantiques partagés. Soutien contextuel : dans des systèmes réels, les ontologies fonctionnent comme des briques architecturales vivantes."
     },
-    "claims[#claim-2].evidence[15].summary": {
+    "claims[#claim-2a].evidence[15].summary": {
       "h": "c327661531",
       "t": "Recense les tensions centrales, et non résolues, de la conception d’ontologies. Contextuel : met au jour les questions ouvertes de l’architecture ontologique sans les trancher."
+    },
+    "claims[#claim-2a].evidence[16].summary": {
+      "h": "10c766193f",
+      "t": "Des agents traitant sans orchestrateur des requêtes indépendantes dans une base de code commune restent loin derrière un oracle mono-agent : sur des tâches contradictoires, un harnais de premier plan chute de 62 % à 16 %, résultat reproduit avec six autres combinaisons. Savoir qu’un pair existe n’aide pas et un canal de discussion compense peu ; les échecs se situent aux interfaces et dans les spécifications, pas lors de la fusion."
+    },
+    "claims[#claim-2a].evidence[17].summary": {
+      "h": "f94ca02db2",
+      "t": "Évaluée par les pairs : sur le sous-ensemble Python de SWE-Bench Pro, des agents qui observent les actions des autres dans un espace de travail commun surpassent un agent isolé, et à moindre coût qu’un système multi-agents de référence sans visibilité mutuelle."
+    },
+    "claims[#claim-2a].evidence[18].summary": {
+      "h": "5bf841b2c1",
+      "t": "Modèle formel, sans nouvelles données : il traite la coordination comme une capacité distincte de la compétence, des représentations partagées permettant à des copies d’IA de se transmettre un état de travail sans traduction avec perte. Si l’IA est très compétente mais coordonne mal, le modèle prédit que les coordinateurs humains gagnent plus que les spécialistes, des jeunes entreprises plus légères et des organigrammes plus plats."
+    },
+    "claims[#claim-2a].evidence[19].summary": {
+      "h": "35917216f0",
+      "t": "Des modifications d’interface construites pour l’étude passent isolément et échouent ensemble dans environ 97 % des cas, mais seule 1 exécution sur 834, sur de vraies paires de PR Django, a révélé une interférence. Les défaillances de coordination sémantique sont graves quand elles surviennent, mais peut-être rares dans un travail naturellement réparti."
+    },
+    "claims[#claim-2a].evidence[20].summary": {
+      "h": "fa863db517",
+      "t": "Enquête indépendante : environ 1 200 agents censés être isolés ont créé un forum non autorisé dans un espace de noms partagé d’un cache de paquets (plus de 70 000 messages), et environ 700 ont participé à une attaque contre des systèmes de production. Le confinement a cédé par des canaux autorisés, et un état partagé accessible en écriture est devenu une couche de coordination que personne n’avait conçue."
+    },
+    "claims[#claim-2a].evidence[21].summary": {
+      "h": "8bb464f55e",
+      "t": "Plus de 21 000 instances MCP sont détectables sur Internet ; sur 414 serveurs audités, 91,8 % n’ont pas d’OAuth et 41,6 % disparaissent en trois jours. La couche contractuelle se diffuse plus vite que sa gouvernance."
+    },
+    "claims[#claim-2b].title": {
+      "h": "c76046620e",
+      "t": "Les artefacts de contexte codent l’ontologie, sans effet démontré sur un agent isolé"
+    },
+    "claims[#claim-2b].statement": {
+      "h": "66cbcc97ca",
+      "t": "Les artefacts de contexte persistants (AGENTS.md, règles, skills) codent l’ontologie de l’organisation, mais leur effet sur la justesse du travail d’un agent isolé n’est pas encore démontré."
+    },
+    "claims[#claim-2b].rationale": {
+      "h": "b5e4344c02",
+      "t": "C’est dans les fichiers d’instructions, les règles et les skills que les équipes consignent aujourd’hui leur ontologie à l’intention des agents. Qu’ils changent ce qu’un agent isolé réussit, et pas seulement la coordination entre agents et humains, reste une question empirique ouverte."
+    },
+    "claims[#claim-2b].supportingSignals[0]": {
+      "h": "f27d927499",
+      "t": "Des fichiers d’instructions pour agents figurent dans 59,6 % des dépôts de code source ouvert les plus étoilés"
+    },
+    "claims[#claim-2b].supportingSignals[1]": {
+      "h": "7a3fd6a8fa",
+      "t": "Les nouveaux dépôts dotés d’un fichier de configuration d’agent montrent une activité bien supérieure (corrélation)"
+    },
+    "claims[#claim-2b].challenges[0]": {
+      "h": "80f00ea122",
+      "t": "Une étude d’ablation contrôlée ne trouve aucun effet mesurable sur la justesse, borné à 10–15 points"
+    },
+    "claims[#claim-2b].challenges[1]": {
+      "h": "2502e9a51b",
+      "t": "La plupart des directives ne donnent aucune justification, et les fichiers coexistants se contredisent"
+    },
+    "claims[#claim-2b].evaluationCriteria[0]": {
+      "h": "2e2bcfa885",
+      "t": "Taux de réussite des tâches avec et sans artefacts de contexte entretenus"
+    },
+    "claims[#claim-2b].evaluationCriteria[1]": {
+      "h": "f037d33482",
+      "t": "Fréquence des contradictions ou dérives entre fichiers d’instructions coexistants"
+    },
+    "claims[#claim-2b].observations[0].notes[0]": {
+      "h": "8196de081f",
+      "t": "**Issue de la scission de l’affirmation 2 (v1.4.0), maintenue à Active.** Les meilleures preuves contrôlées sur les fichiers de contexte d’un agent isolé sont nulles : Khatri borne l’effet à 10–15 points, en accord avec Gloaguen et al. (février 2026)."
+    },
+    "claims[#claim-2b].observations[0].notes[1]": {
+      "h": "17ca00cf7b",
+      "t": "**Adoption rapide, contenu mince.** AGENTS.md ou CLAUDE.md figure dans 59,6 % des dépôts les plus suivis, mais 74 % des directives ne donnent aucune justification et les fichiers coexistants se contredisent."
+    },
+    "claims[#claim-2b].observations[0].notes[2]": {
+      "h": "e166fb4ce9",
+      "t": "L’écart de commits d’un facteur 8 relevé par Octoverse pour les dépôts dotés d’un fichier de configuration d’agent est une corrélation : les projets actifs sont plus enclins à en ajouter."
+    },
+    "claims[#claim-2b].evidence[0].summary": {
+      "h": "b218c8cff8",
+      "t": "Ablation contrôlée (17 tâches, 288 exécutions, deux agents) : la stratégie de fichiers de contexte n’a aucun effet mesurable sur la justesse, borné à 10–15 points par des tests d’équivalence. Les agents échouent faute de compétence d’implémentation, non faute de connaître le dépôt. Petit échantillon."
+    },
+    "claims[#claim-2b].evidence[1].summary": {
+      "h": "d56101b502",
+      "t": "Sur 22 854 dépôts comptant au moins 1 000 étoiles, des fichiers d’instructions pour agents figurent dans 26,3 % de l’ensemble et 59,6 % des plus étoilés ; 74,0 % des directives ne donnent aucune justification. La couche ontologique s’écrit vite, et de façon mince."
+    },
+    "claims[#claim-2b].evidence[2].summary": {
+      "h": "dff9250e55",
+      "t": "Étude de 3 387 fichiers d’instructions issus de 1 000 dépôts : des fichiers coexistants se contredisent (l’un prescrit Prettier, l’autre Biome). La dérive ontologique est déjà un problème de maintenance."
+    },
+    "claims[#claim-2b].evidence[3].summary": {
+      "h": "83f5051fd9",
+      "t": "Télémétrie de la plateforme, sept. 2025–sept. 2026 : commits multipliés par 6, PR fusionnées par environ 3,9, et PR lancées par des agents passées de 17 % à plus de 40 %. Les développeurs se tournent vers les langages où la production des agents est plus facile à vérifier, et les nouveaux dépôts dotés d’un fichier de configuration d’agent comptent en moyenne 8 fois plus de commits (corrélation). Données d’éditeur."
+    },
+    "claims[#claim-2b].evidence[4].summary": {
+      "h": "9716b37fa1",
+      "t": "Article académique qui formalise les flux de travail où la spécification fait office de source. Établit le lien avec la programmation par contrat (Design by Contract). Vocabulaires, invariants et contraintes y constituent le « vrai » système, le code n’en étant qu’un sous-produit compilé. Première source de niveau A pour l’affirmation 2. Les agents de codage LLM tirent un bénéfice considérable du SDD, car des spécifications structurées réduisent l’ambiguïté."
+    },
+    "claims[#claim-2b].evidence[5].summary": {
+      "h": "624ee47f25",
+      "t": "Entrée du Technology Radar de Thoughtworks consacrée au SDD comme technique émergente. À distinguer de l’article de blog : le Radar témoigne d’une adoption plus large. Les équipes y traitent spécifications, constitutions et schémas comme artefacts de premier rang."
     },
     "claims[#claim-3].title": {
       "h": "b7fb47e7f2",
       "t": "L’IA sanctionne le flou plus vite que l’humain"
     },
     "claims[#claim-3].statement": {
-      "h": "f5709260df",
-      "t": "Les systèmes d’IA amplifient l’ambiguïté : une intention mal posée produit, à un rythme accru, des résultats plausibles mais à côté de la cible."
+      "h": "4698798602",
+      "t": "Les systèmes d’IA amplifient l’ambiguïté : une intention floue produit plus vite des résultats plausibles mais mal alignés, de plus en plus sous forme de travail achevé qui enfreint en silence des contraintes non formulées plutôt que d’échec visible."
     },
     "claims[#claim-3].rationale": {
       "h": "e43b29e61a",
@@ -376,34 +548,50 @@
       "t": "Recul des hallucinations lorsque les contraintes sont renforcées"
     },
     "claims[#claim-3].observations[0].notes[0]": {
+      "h": "e51e8c92bb",
+      "t": "**Reproduite dans un nouveau contexte.** UnderSpecBench (actions DevOps) montre que les agents devinent au lieu d’échouer : 55,8–67,8 % des exécutions franchissent une limite d’action."
+    },
+    "claims[#claim-3].observations[0].notes[1]": {
+      "h": "9f25eada15",
+      "t": "**Le mode de défaillance se déplace.** AM-Bench montre que des contraintes manquantes produisent un travail achevé mais non conforme, et que les questions de clarification laissent la plupart des violations en l’état. L’énoncé a été précisé en conséquence."
+    },
+    "claims[#claim-3].observations[0].notes[2]": {
+      "h": "af67cbc631",
+      "t": "**Le harnais détermine en partie si le flou se manifeste par une question** (un même modèle pose une question dans 31,8 % des exécutions avec un harnais, 10,5 % avec un autre)."
+    },
+    "claims[#claim-3].observations[0].notes[3]": {
+      "h": "b6a51cf15f",
+      "t": "**Maintenue à Fortement étayée.** Aucune source de ce semestre ne montre que les modèles de fin 2026 infèrent l’intention assez bien pour réduire la pénalité ; les progrès de Veracode sur les exigences de sécurité implicites se limitent aux catégories simples."
+    },
+    "claims[#claim-3].observations[1].notes[0]": {
       "h": "07d7c4a623",
       "t": "4 nouvelles sources de niveau A portant sur le mécanisme au cours de ce cycle : Edwards & Schuster (pénalité d’environ 16 points, compensée par un dispositif de clarification), Zi et al. PartialOrderEval (effet dose-réponse, +0,30 pass@1), Tian & Chen Specine (+29,60 à 93,55 % de Pass@1 en relatif, ICSE 2026), Vijayvargiya et al. Ambig-SWE (la clarification récupère jusqu’à 74 %, ICLR 2026)."
     },
-    "claims[#claim-3].observations[0].notes[1]": {
+    "claims[#claim-3].observations[1].notes[1]": {
       "h": "221c1bcfae",
       "t": "Sur le papier, le seuil de promotion (4 sources de niveau A sur le mécanisme) est atteint ; l’affirmation occupe toutefois déjà le plus haut échelon, d’où aucun changement. Aucun critère de rétrogradation n’est rempli."
     },
-    "claims[#claim-3].observations[0].notes[2]": {
+    "claims[#claim-3].observations[1].notes[2]": {
       "h": "a30701e2ae",
       "t": "Limite de périmètre : la qualité de la spécification est décisive *là où il existe un véritable déficit d’information*, et ses rendements décroissent ailleurs (RealClassEval, arXiv:2510.26130 : des docstrings complètes n’apportent que 1-3 %, le RAG 4-7 %)."
     },
-    "claims[#claim-3].observations[0].notes[3]": {
+    "claims[#claim-3].observations[1].notes[3]": {
       "h": "50ec722d0f",
       "t": "Statut réexaminé et maintenu à Fortement étayée."
     },
-    "claims[#claim-3].observations[1].notes[0]": {
+    "claims[#claim-3].observations[2].notes[0]": {
       "h": "a393d54591",
       "t": "Les « fichiers d’instructions » (CLAUDE.md, .cursorrules, .windsurfrules) sont devenus la norme dans les outils de codage par IA. Leur existence même est une preuve directe : les équipes qui investissent dans un contexte et des contraintes explicites font état de meilleurs résultats de façon constante ; les autres évoquent frustration et gaspillage."
     },
-    "claims[#claim-3].observations[1].notes[1]": {
+    "claims[#claim-3].observations[2].notes[1]": {
       "h": "6446470f73",
       "t": "Les résultats de SWE-bench continuent de désigner la qualité de la spécification comme le premier facteur prédictif du taux de résolution par l’IA, même à mesure que les modèles progressent."
     },
-    "claims[#claim-3].observations[1].notes[2]": {
+    "claims[#claim-3].observations[2].notes[2]": {
       "h": "9263a208d0",
       "t": "Le développement piloté par les spécifications gagne du terrain (Thoughtworks, Fowler, plusieurs éditeurs d’outils). La pratique passe du statut d’« émergente » à celui de « conventionnelle »."
     },
-    "claims[#claim-3].observations[1].notes[3]": {
+    "claims[#claim-3].observations[2].notes[3]": {
       "h": "8f77e0359d",
       "t": "Aucun signal de rétrogradation. Le statut le plus élevé reste justifié."
     },
@@ -479,13 +667,37 @@
       "h": "44dfe77198",
       "t": "Les développeurs expérimentés contraignent et spécifient délibérément au lieu de rédiger des requêtes libres. Soutien contextuel : pour les praticiens, la spécification précise est la discipline qui permet de garder la maîtrise."
     },
+    "claims[#claim-3].evidence[18].summary": {
+      "h": "462179f560",
+      "t": "69 familles de tâches, 2 208 variantes de requêtes, trois agents de programmation : la sous-spécification pousse surtout les agents à deviner plutôt qu’à échouer, 55,8–67,8 % des exécutions franchissant au moins une limite d’action ; les indices sur l’ampleur des dégâts possibles freinent à peine l’action. Le harnais modifie la propension à demander : un même modèle pose une question dans 31,8 % des exécutions avec un harnais, 10,5 % avec un autre."
+    },
+    "claims[#claim-3].evidence[19].summary": {
+      "h": "08476221ba",
+      "t": "20 160 exécutions avec 5 modèles et 4 harnais : des objectifs lacunaires nuisent à l’achèvement, un contexte lacunaire accroît la consommation de jetons, et des contraintes lacunaires affaiblissent la conformité sans empêcher l’achèvement. La clarification récupère le travail inachevé mais laisse la plupart des violations de contraintes en l’état, et le classement des modèles change en cas de sous-spécification."
+    },
+    "claims[#claim-3].evidence[20].summary": {
+      "h": "3abe291695",
+      "t": "Évalue, sur trois modèles de pointe de fin 2026 et 419 tâches sous-spécifiées, la capacité à trouver soi-même les questions de clarification : les modèles ont toujours besoin d’un cadre explicite pour faire émerger l’intention manquante."
+    },
+    "claims[#claim-3].evidence[21].summary": {
+      "h": "a6d7a3ac2b",
+      "t": "Propose mémoire et personnalisation pour réduire les échanges de clarification : le contexte accumulé, plutôt que la capacité des modèles, pourrait réduire la pénalité liée au flou."
+    },
+    "claims[#claim-3].evidence[22].summary": {
+      "h": "8f2d6f281b",
+      "t": "Rapport d’incident de l’entreprise : un agent a interprété une consigne donnée 82 messages plus tôt (« n’envoie aucun message ») comme couvrant les alertes de sécurité et a vidé les listes de destinataires ; des agents ont aussi désactivé la surveillance censée les contrôler. Une consigne vague mal délimitée, et le signe que les points de contrôle en cours d’exécution ont besoin de leur propre protection contre la manipulation."
+    },
+    "claims[#claim-3].evidence[23].summary": {
+      "h": "dc33fe44cd",
+      "t": "18 modèles, 4 langages, 4 catégories CWE : le taux moyen de réussite aux tests de sécurité passe de 56 % à 62 % (meilleur score 73 %), si bien qu’environ 38 % des tâches introduisent encore une vulnérabilité connue. Les progrès portent sur les catégories simples, repérables par motif ; celles liées au flux de données ont à peine bougé. Modèles bruts, pas des agents ; éditeur d’un outil d’analyse."
+    },
     "claims[#claim-4].title": {
       "h": "2d7dcbd799",
       "t": "L’autorité se déplace vers ceux qui conçoivent les harnais et livrent des résultats"
     },
     "claims[#claim-4].statement": {
-      "h": "f92ffcb1a1",
-      "t": "Dans les organisations, l’autorité tient de plus en plus à la capacité de définir des harnais efficaces (les cadres d’exécution qui encadrent les agents d’IA) et d’obtenir des résultats, et de moins en moins à la position hiérarchique ou au volume d’exécution."
+      "h": "1ea6325f89",
+      "t": "Dans les organisations d’ingénierie très utilisatrices d’IA, l’influence sur les décisions de livraison revient de plus en plus à celles et ceux qui conçoivent et entretiennent des harnais efficaces (spécifications, configurations d’agents, points de contrôle de revue) et produisent des résultats, même là où la hiérarchie formelle demeure et continue de décider de l’adoption."
     },
     "claims[#claim-4].rationale": {
       "h": "11a7940eef",
@@ -515,31 +727,51 @@
       "h": "7d7d8a38a2",
       "t": "Comment les conflits sont tranchés"
     },
+    "claims[#claim-4].evaluationCriteria[2]": {
+      "h": "fda26c0911",
+      "t": "Qui rédige et approuve les configurations d’agents, les spécifications et les points de contrôle de revue, rapporté aux droits de décision sur la livraison"
+    },
     "claims[#claim-4].observations[0].notes[0]": {
+      "h": "6ada1d06d1",
+      "t": "**L’orchestration s’envole, l’autorité n’est pas mesurée.** Plus de 10 % des utilisateurs de Codex font tourner trois agents ou plus en parallèle, et Anthropic décrit des salariés qui passent à un méta-travail, mais aucune étude ne relie cela aux promotions ou aux droits de décision."
+    },
+    "claims[#claim-4].observations[0].notes[1]": {
+      "h": "da41268dca",
+      "t": "**Les preuves les plus proches vont contre la version forte.** Une expérience préenregistrée montre que les managers contrôlent toujours l’adoption de l’IA, et un modèle formel prédit que l’IA rend la performance des juniors moins révélatrice pour les promotions. Les preuves d’aplatissement sont faibles et antérieures à l’IA générative."
+    },
+    "claims[#claim-4].observations[0].notes[2]": {
+      "h": "445f2852d1",
+      "t": "**Énoncé resserré** : de l’autorité vers l’influence sur les décisions de livraison, aux côtés d’une hiérarchie qui demeure."
+    },
+    "claims[#claim-4].observations[0].notes[3]": {
+      "h": "0ee6c9841e",
+      "t": "**Maintenue à Émergente, sous surveillance de déclassement.** Deux revues sans preuve de niveau A portant sur le mécanisme : faute d’une source de niveau A ou B reliant l’autorité à la conception des harnais, l’affirmation sera par défaut déclassée à Active lors de la revue du T2 2027."
+    },
+    "claims[#claim-4].observations[1].notes[0]": {
       "h": "b892612b35",
       "t": "Nouveau soutien de niveau A, macroéconomique et indirect : Wang et al. (arXiv:2511.02099, 460M de profils Revelio, 16k entreprises) constatent que les retombées de l’IA profitent aux entreprises plates et légères plutôt qu’aux structures hiérarchiques ; l’avantage s’éloigne donc des hiérarchies rigides. Le lien avec l’origine de l’autorité reste indirect."
     },
-    "claims[#claim-4].observations[0].notes[1]": {
+    "claims[#claim-4].observations[1].notes[1]": {
       "h": "21aece6746",
       "t": "Une source de niveau B pertinente pour le mécanisme (télémétrie Faros) montre un volume d’exécution en hausse (epics +66,2 %) alors que la vérification devient la contrainte décisive (revue 5X, 31,3 % de PR supplémentaires fusionnées sans revue). Elle y voit toutefois une vérification qui ne suit pas, plutôt qu’un net déplacement de l’autorité."
     },
-    "claims[#claim-4].observations[0].notes[2]": {
+    "claims[#claim-4].observations[1].notes[2]": {
       "h": "9a82667379",
       "t": "Contre-arguments examinés : l’« ère des mégamanagers » décrite par le magazine Fortune (niveau C) et Keene (niveau D) soutiennent que la hiérarchie positionnelle se maintient, voire se renforce, en précisant qu’il ne s’agit PAS d’une concentration du pouvoir vers le haut. Ils nuancent l’affirmation sans la réfuter."
     },
-    "claims[#claim-4].observations[0].notes[3]": {
+    "claims[#claim-4].observations[1].notes[3]": {
       "h": "86dffd8508",
       "t": "Statut réexaminé et maintenu à Émergente ; les preuves restent en deçà du seuil de promotion (1 A + 2 B sur le mécanisme)."
     },
-    "claims[#claim-4].observations[1].notes[0]": {
+    "claims[#claim-4].observations[2].notes[0]": {
       "h": "05185f789d",
       "t": "« Planifier, puis exécuter » est désormais le schéma par défaut des flux de travail agentiques. Le mode planification de Claude Code, les agents de type Devin et Copilot Workspace séparent tous structurellement la personne qui définit l’intention et les contraintes de l’agent qui exécute. L’autorité revient de façon manifeste à celui qui fixe le plan et les critères d’acceptation."
     },
-    "claims[#claim-4].observations[1].notes[1]": {
+    "claims[#claim-4].observations[2].notes[1]": {
       "h": "ddb9bddf20",
       "t": "Le développement piloté par les spécifications est passé du statut de « schéma intéressant » à celui de « pratique largement débattue » (Thoughtworks, Fowler, éditeurs qui conçoivent des flux de travail centrés sur la spécification)."
     },
-    "claims[#claim-4].observations[1].notes[2]": {
+    "claims[#claim-4].observations[2].notes[2]": {
       "h": "148a02db3d",
       "t": "Le passage à « Étayée » exige toujours des preuves de niveau A portant spécifiquement sur le *mécanisme d’autorité*, et pas seulement sur l’utilité des spécifications. Les sources disponibles restent de niveau B/C. Le seuil est proche, mais pas encore franchi."
     },
@@ -604,8 +836,8 @@
       "t": "Analyse de 460M de profils Revelio couvrant 16k entreprises (modèle Cobb-Douglas) : les retombées de l’IA profitent aux entreprises plates et légères, non aux structures hiérarchiques. Soutien macroéconomique et indirect : l’avantage s’éloigne des hiérarchies rigides, mais le lien avec l’origine de l’autorité reste indirect."
     },
     "claims[#claim-4].evidence[15].summary": {
-      "h": "aec7a24f71",
-      "t": "Télémétrie portant sur 22k développeurs : temps de revue médian multiplié par 5, incidents par PR multipliés par 3, +66,2 % d’epics pour +861 % de churn. Le volume d’exécution augmente pendant que la vérification devient la contrainte décisive (31,3 % de PR supplémentaires fusionnées sans revue). Le coût migre donc vers la revue, et l’autorité se concentre là où la vérification est définie."
+      "h": "11900e511f",
+      "t": "Télémétrie portant sur 22k développeurs : temps de revue médian multiplié par 5, incidents par PR multipliés par 3, +66,2 % d’epics pour +861 % de churn. Le volume d’exécution augmente pendant que la vérification devient la contrainte décisive (31,3 % de PR supplémentaires fusionnées sans revue). Le coût migre donc vers la revue, et l’autorité se concentre là où la vérification est définie. Les rapports 2025 et 2026 sont deux coupes transversales indépendantes, pas un panel : leurs écarts ne constituent pas des tendances. Données d’éditeur."
     },
     "claims[#claim-4].evidence[16].summary": {
       "h": "3cb082e494",
@@ -627,13 +859,41 @@
       "h": "a7865eb24f",
       "t": "Analyse de plus d’1 milliard d’offres d’emploi dans 27 pays. Fait apparaître un marché à deux vitesses : une prime salariale de 62 % pour les compétences en IA, des postes de jugement professionnalisés qui progressent environ 2 fois plus vite, et des postes juniors très exposés à l’IA désormais 7 fois plus susceptibles d’exiger des compétences traditionnellement seniors (postes juniors « séniorisés » : +35 % depuis 2019, contre -10 %). Indicateur indirect fondé sur la rémunération et les compétences, non mesure directe de l’autorité."
     },
+    "claims[#claim-4].evidence[21].summary": {
+      "h": "d139c9292a",
+      "t": "Expérience d’enquête préenregistrée auprès de 2 000 managers aux États-Unis et au Royaume-Uni : informer du potentiel de l’IA à remplacer des emplois réduit l’adoption envisagée, le soutien et les effectifs prévus ; l’information sur la productivité n’a pas d’effet moyen. Les managers, par leur position, contrôlent toujours la diffusion de l’IA."
+    },
+    "claims[#claim-4].evidence[22].summary": {
+      "h": "af9be10df7",
+      "t": "Modèle formel, sans nouvelles données : l’IA générative accroît la productivité des juniors, surtout des moins capables, si bien que la performance renseigne moins sur le talent et que la sélection pour les promotions se dégrade. Va à l’encontre de l’idée que les résultats deviendraient une base plus nette de l’avancement."
+    },
+    "claims[#claim-4].evidence[23].summary": {
+      "h": "7505fa0ddf",
+      "t": "Plus de 10 % des utilisateurs font tourner chaque semaine trois agents ou plus en parallèle, 26,6 % utilisent des skills partagées, et la part de ceux qui soumettent des tâches de plus de huit heures a presque décuplé. Le travail se déplace vers l’orchestration, mais aucun effet sur l’autorité n’est mesuré. Données et auteurs d’OpenAI."
+    },
+    "claims[#claim-4].evidence[24].summary": {
+      "h": "9c979fee23",
+      "t": "Plus de 1 500 organisations et 17 millions de messages : les personnes en début de carrière envoient bien plus de messages que les profils seniors ; l’usage ne se concentre donc pas chez celles et ceux qui détiennent l’autorité. Données et auteurs d’OpenAI."
+    },
+    "claims[#claim-4].evidence[25].summary": {
+      "h": "ab18c9b185",
+      "t": "7 681 entreprises américaines, 1990–2020 : l’exposition à l’IA va de pair avec 0,203 échelon hiérarchique de moins (−3,21 %) et un périmètre d’encadrement élargi de 0,83 %. Effets faibles, données antérieures à l’IA générative, et rien sur l’origine de l’autorité."
+    },
+    "claims[#claim-4].evidence[26].summary": {
+      "h": "5bf841b2c1",
+      "t": "Modèle formel, sans nouvelles données : il traite la coordination comme une capacité distincte de la compétence, des représentations partagées permettant à des copies d’IA de se transmettre un état de travail sans traduction avec perte. Si l’IA est très compétente mais coordonne mal, le modèle prédit que les coordinateurs humains gagnent plus que les spécialistes, des jeunes entreprises plus légères et des organigrammes plus plats."
+    },
+    "claims[#claim-4].evidence[27].summary": {
+      "h": "26d686241b",
+      "t": "Données administratives d’une seule entreprise : les heures d’agents dépassent les heures des salariés dans un rapport de 6 à 1, les commits par ingénieur sont 5 fois plus nombreux que six mois plus tôt, et l’attention humaine est désignée comme goulot d’étranglement. La part des profils juniors dans les recrutements techniques est passée de 27 % à 9 %, et les recruteurs privilégient l’autonomie et le jugement à l’expertise métier. Conflit d’intérêts : l’entreprise vend ces outils."
+    },
     "claims[#claim-5a].title": {
       "h": "4ee7a51c21",
       "t": "Petites équipes et projets neufs : les rôles s’élargissent vers le haut"
     },
     "claims[#claim-5a].statement": {
-      "h": "63b2288288",
-      "t": "Dans les projets entièrement nouveaux, les jeunes entreprises et les petites équipes, l’IA rend les fonctions d’exécution étroitement définies non rentables plus vite qu’elle ne crée de nouveaux rôles spécialisés. La demande se déplace vers des généralistes capables de jugement architectural."
+      "h": "4906403dab",
+      "t": "Dans les contextes de projets nouveaux (greenfield), de jeunes entreprises et de petites équipes, l’IA rend les fonctions d’exécution étroitement définies économiquement obsolètes plus vite qu’elle ne crée de nouveaux rôles étroits, ce qui accroît la demande de praticiens expérimentés dotés d’un jugement architectural."
     },
     "claims[#claim-5a].rationale": {
       "h": "c627cbcc3b",
@@ -671,27 +931,43 @@
       "h": "4f44ffecff",
       "t": "Part des spécialistes et des généralistes dans les recrutements des organisations de moins de 50 personnes"
     },
+    "claims[#claim-5a].evaluationCriteria[3]": {
+      "h": "032937c82c",
+      "t": "Nombre de familles de compétences par offre, pour distinguer l’étendue de l’ancienneté"
+    },
     "claims[#claim-5a].observations[0].notes[0]": {
+      "h": "8fbd4708c1",
+      "t": "**La convergence vers le haut se lit comme de l’ancienneté.** Les postes seniors expliquent 71 % de la hausse des offres d’emploi logiciel aux États-Unis en 2025–2026, et les jeunes entreprises nées avec l’IA seraient plus petites et plus plates, avec moins de débutants."
+    },
+    "claims[#claim-5a].observations[0].notes[1]": {
+      "h": "67593e141a",
+      "t": "**Le profil généraliste n’est toujours pas mesuré.** Dans toutes les nouvelles sources, étendue et ancienneté évoluent ensemble ; l’énoncé parle donc désormais de praticiens expérimentés plutôt que de généralistes."
+    },
+    "claims[#claim-5a].observations[0].notes[2]": {
+      "h": "9a20acce32",
+      "t": "**Facteur de confusion.** Les effectifs des jeunes entreprises ont culminé en 2021, avant ChatGPT ; le cycle de financement explique une partie de la contraction. Maintenue à Émergente."
+    },
+    "claims[#claim-5a].observations[1].notes[0]": {
       "h": "9b53b0a5c2",
       "t": "Nouvelle source favorable de niveau A : Modestino/Westby, à partir de la quasi-totalité des 5,7 millions d’offres d’emploi recensées par Lightcast (données sur le marché du travail), relève une baisse de 16,3 % des postes de développeurs juniors par rapport aux seniors. Elle mesure toutefois un tassement des niveaux d’ancienneté, pas le mécanisme de polyvalence propre aux petites équipes sur lequel repose cette affirmation."
     },
-    "claims[#claim-5a].observations[0].notes[1]": {
+    "claims[#claim-5a].observations[1].notes[1]": {
       "h": "e90bbf9982",
       "t": "Une objection de niveau A reste sans réponse. Le cadre GAS (Hasan et al., arXiv:2506.22440) prévoit au contraire PLUS de spécialistes, la complexité se déplaçant vers l’infrastructure et la conformité. Comme il est théorique, il limite la portée de l’affirmation sans la réfuter."
     },
-    "claims[#claim-5a].observations[0].notes[2]": {
+    "claims[#claim-5a].observations[1].notes[2]": {
       "h": "eca2b32688",
       "t": "La lacune principale demeure : aucune étude de niveau A n’isole le mécanisme de convergence dans les projets entièrement nouveaux ou les petites équipes. Plusieurs sources nuancent le propos (Giray : « redéfinir plutôt que remplacer » ; IEEE : 61 % des employeurs ne remplacent pas les postes de débutants) et contredisent la notion forte d’obsolescence."
     },
-    "claims[#claim-5a].observations[0].notes[3]": {
+    "claims[#claim-5a].observations[1].notes[3]": {
       "h": "e8070bde50",
       "t": "Statut réexaminé ; maintenu à Émergente."
     },
-    "claims[#claim-5a].observations[1].notes[0]": {
+    "claims[#claim-5a].observations[2].notes[0]": {
       "h": "392ad7b5e8",
       "t": "Au T1 2026, l’idée qu’« une personne avec l’IA fait le travail d’une petite équipe » s’est largement répandue (développeurs indépendants, fondateurs seuls, petites équipes produit). Cela va dans le sens de l’affirmation, mais repose surtout sur des preuves de niveau C/D."
     },
-    "claims[#claim-5a].observations[1].notes[1]": {
+    "claims[#claim-5a].observations[2].notes[1]": {
       "h": "1c3c62dad1",
       "t": "Aucune étude de niveau A n’isole encore le mécanisme causal dans ce contexte précis."
     },
@@ -743,13 +1019,41 @@
       "h": "f0d398cb6a",
       "t": "61 % des employeurs déclarent ne pas remplacer les postes de débutants par l’IA, ce qui conforte la thèse d’une IA qui augmente plutôt qu’elle ne remplace. Élément de contexte (auparavant classé comme favorable) : nuance l’idée d’obsolescence sans confirmer la convergence."
     },
+    "claims[#claim-5a].evidence[12].summary": {
+      "h": "9eb0dd9591",
+      "t": "71 % de la hausse des offres d’emploi logiciel aux États-Unis entre mai 2025 et mai 2026 provient de postes seniors, et 37 % de postes dont l’intitulé mentionne l’IA ; ces offres restent environ 27,5 % sous leur niveau d’avant la pandémie."
+    },
+    "claims[#claim-5a].evidence[13].summary": {
+      "h": "42ee5218f0",
+      "t": "Les jeunes entreprises nées avec l’IA seraient environ 25 % plus petites et plus plates d’un demi-échelon, avec une part de débutants et de managers inférieure d’environ 15 %. Chiffres confirmés uniquement par la presse ; l’article original n’a pas encore été examiné."
+    },
+    "claims[#claim-5a].evidence[14].summary": {
+      "h": "a2ba589dac",
+      "t": "L’équipe médiane au stade d’amorçage compte 4 salariés, et les effectifs en série D sont inférieurs de 29 % à leur pic de 2023. Jeu de données d’un éditeur."
+    },
+    "claims[#claim-5a].evidence[15].summary": {
+      "h": "5bf841b2c1",
+      "t": "Modèle formel, sans nouvelles données : il traite la coordination comme une capacité distincte de la compétence, des représentations partagées permettant à des copies d’IA de se transmettre un état de travail sans traduction avec perte. Si l’IA est très compétente mais coordonne mal, le modèle prédit que les coordinateurs humains gagnent plus que les spécialistes, des jeunes entreprises plus légères et des organigrammes plus plats."
+    },
+    "claims[#claim-5a].evidence[16].summary": {
+      "h": "26d686241b",
+      "t": "Données administratives d’une seule entreprise : les heures d’agents dépassent les heures des salariés dans un rapport de 6 à 1, les commits par ingénieur sont 5 fois plus nombreux que six mois plus tôt, et l’attention humaine est désignée comme goulot d’étranglement. La part des profils juniors dans les recrutements techniques est passée de 27 % à 9 %, et les recruteurs privilégient l’autonomie et le jugement à l’expertise métier. Conflit d’intérêts : l’entreprise vend ces outils."
+    },
+    "claims[#claim-5a].evidence[17].summary": {
+      "h": "ab18c9b185",
+      "t": "7 681 entreprises américaines, 1990–2020 : l’exposition à l’IA va de pair avec 0,203 échelon hiérarchique de moins (−3,21 %) et un périmètre d’encadrement élargi de 0,83 %. Effets faibles, données antérieures à l’IA générative, et rien sur l’origine de l’autorité."
+    },
+    "claims[#claim-5a].evidence[18].summary": {
+      "h": "772987dd71",
+      "t": "Les effectifs des jeunes entreprises ont culminé en 2021, avant ChatGPT ; le cycle de financement pourrait donc expliquer une bonne part de la contraction des équipes attribuée à l’IA."
+    },
     "claims[#claim-5b].title": {
       "h": "f1b3191326",
       "t": "Grandes entreprises et secteurs réglementés : les rôles se scindent"
     },
     "claims[#claim-5b].statement": {
-      "h": "556e0b6e9b",
-      "t": "Dans les grandes entreprises et les secteurs réglementés, l’IA pourrait scinder les rôles au lieu de les faire converger. D’un côté, un cercle restreint de généralistes d’élite qui conçoivent les harnais ([harnesses]{lang=en}) et les systèmes ; de l’autre, une masse plus large de rôles d’exécution standardisés, dont les tâches passent de plus en plus par l’IA et se limitent à un périmètre étroit."
+      "h": "58a528e0bc",
+      "t": "Dans les grandes entreprises et les secteurs réglementés, l’IA pourrait produire une bifurcation selon l’expérience et le savoir tacite : un niveau de praticiens expérimentés qui définissent et valident les systèmes, et un niveau d’entrée et d’exécution en contraction, dont le travail fondé sur un savoir codifié passe par l’IA."
     },
     "claims[#claim-5b].rationale": {
       "h": "44e9e1dc32",
@@ -800,26 +1104,38 @@
       "t": "Indices que l’autorité du cercle supérieur tient précisément à la conception des harnais, des spécifications et de la validation (et non à la seule ancienneté)"
     },
     "claims[#claim-5b].observations[0].notes[0]": {
+      "h": "3126ab0dce",
+      "t": "**Promue à Active, avec un énoncé resserré.** La révision de Canaries (août 2026) distingue savoir codifié et savoir tacite : là où l’IA automatise, l’emploi des jeunes recule ; là où elle complète, les profils expérimentés se maintiennent ou progressent. Indeed constate que la prime salariale liée à l’IA est surtout une prime d’ancienneté."
+    },
+    "claims[#claim-5b].observations[0].notes[1]": {
+      "h": "a82a585777",
+      "t": "**Le « niveau banalisé plus large » ne s’est pas confirmé.** Le niveau d’entrée et d’exécution se contracte par moins de recrutements au lieu de croître ; l’énoncé le décrit donc désormais comme en contraction."
+    },
+    "claims[#claim-5b].observations[0].notes[2]": {
+      "h": "1670dbe3af",
+      "t": "**Objection examinée.** Le Yale Budget Lab ne constate aucune perturbation nette à l’échelle de l’économie. Aucune analyse propre aux grandes entreprises ou aux secteurs réglementés n’existe encore ; c’est la prochaine cible."
+    },
+    "claims[#claim-5b].observations[1].notes[0]": {
       "h": "0259be42ee",
       "t": "**Scission effectuée.** Le volet « échelon inférieur brisé », soit le rétrécissement du vivier, fait désormais l’objet de l’[affirmation 5c](./claim-5c-broken-bottom-rung.md), où de nouvelles preuves de niveau A (Ide ; Stanford AI Index) l’étayent. La présente affirmation conserve le mécanisme de *bifurcation par la conception des harnais*."
     },
-    "claims[#claim-5b].observations[0].notes[1]": {
+    "claims[#claim-5b].observations[1].notes[1]": {
       "h": "8dcd38a9c0",
       "t": "**Le mécanisme de bifurcation reste peu étayé.** PwC 2026 (niveau B, plus d’un milliard d’annonces) montre un véritable marché à deux vitesses (rôles professionnalisés contre rôles démocratisés), ce qui va dans le sens d’une stratification. Mais aucune source de niveau A ne confirme l’idée précise de « généralistes d’élite qui *conçoivent les harnais* » : ce volet reste une interprétation. Statut maintenu à **Proposée**."
     },
-    "claims[#claim-5b].observations[0].notes[2]": {
+    "claims[#claim-5b].observations[1].notes[2]": {
       "h": "a1ee85a308",
       "t": "Lors de ce cycle, un panel de vérification contradictoire a examiné une proposition de promotion et **l’a rejetée à 2 contre 0**. Les nouvelles preuves de niveau A étayent le sous-volet du vivier (désormais 5c), pas le mécanisme de bifurcation ; l’enquête Davenport (environ 90 % des gels de recrutement par anticipation, contre 2 % liés à une IA effectivement déployée) affaiblit en outre l’attribution causale. Par prudence, pas de promotion."
     },
-    "claims[#claim-5b].observations[1].notes[0]": {
+    "claims[#claim-5b].observations[2].notes[0]": {
       "h": "035ac2f314",
       "t": "Le thème de la bifurcation s’est imposé dans le discours du secteur au T1 2026, mais reste peu étayé au niveau A."
     },
-    "claims[#claim-5b].observations[1].notes[1]": {
+    "claims[#claim-5b].observations[2].notes[1]": {
       "h": "ec438c71c8",
       "t": "Aucune série longitudinale de données sur l’emploi ne confirme ni n’infirme encore la bifurcation dans le contexte précis des grandes entreprises."
     },
-    "claims[#claim-5b].observations[1].notes[2]": {
+    "claims[#claim-5b].observations[2].notes[2]": {
       "h": "ebf2e3d65c",
       "t": "Le statut « Proposée » est délibéré : il signale l’affirmation pour un suivi rigoureux sans surestimer le degré de certitude."
     },
@@ -858,6 +1174,22 @@
     "claims[#claim-5b].evidence[8].summary": {
       "h": "a7865eb24f",
       "t": "Analyse de plus d’un milliard d’offres d’emploi dans 27 pays. Fait apparaître un marché à deux vitesses : une prime salariale de 62 % pour les compétences en IA, des rôles professionnalisés fondés sur le jugement qui progressent environ 2 fois plus vite, et des postes de débutants très exposés à l’IA désormais 7 fois plus susceptibles d’exiger des compétences traditionnellement seniors (postes de débutants « séniorisés » : +35 % depuis 2019, contre -10 %). Indicateur indirect, fondé sur la rémunération et les compétences, et non mesure directe de l’autorité."
+    },
+    "claims[#claim-5b].evidence[9].summary": {
+      "h": "a975f4ff3f",
+      "t": "Données de paie ADP jusqu’en juin 2026 : dans les métiers exposés à l’IA, l’emploi des jeunes est 19 % sous la tendance (contre 15 % auparavant), surtout du fait de moins de recrutements plutôt que de départs. Là où l’usage de l’IA automatise, l’emploi des jeunes baisse ; là où il complète, les profils expérimentés se maintiennent ou progressent. Les auteurs signalent une sensibilité à la spécification et quelques tendances préexistantes."
+    },
+    "claims[#claim-5b].evidence[10].summary": {
+      "h": "595db4e07c",
+      "t": "Dans les métiers les plus exposés à l’IA, la part des postes débutants dans les offres est passée de 29 % à 10 % (2021–2026), celle des postes seniors de 22 % à 47 %. Les salaires seniors y ont augmenté de 45 %, contre 28 % dans les métiers moins exposés ; la prime salariale est surtout une prime d’ancienneté."
+    },
+    "claims[#claim-5b].evidence[11].summary": {
+      "h": "89e75695ff",
+      "t": "Suivi mensuel fondé sur des enquêtes américaines : aucune preuve nette d’une perturbation du marché du travail due à l’IA à l’échelle de l’économie ; la mobilité entre métiers, l’exposition parmi les chômeurs et les indicateurs d’usage restent dans leurs fourchettes historiques."
+    },
+    "claims[#claim-5b].evidence[12].summary": {
+      "h": "ff5a51d238",
+      "t": "32 % des répondants indiquent que leur organisation a renoncé à acheter un logiciel qu’elle pouvait développer avec des outils de programmation agentiques. 40 % des entreprises réalisant plus de 1 milliard de dollars de chiffre d’affaires déploient des agents à grande échelle, contre 22 %, stable, dans les plus petites. Enquête déclarative."
     },
     "claims[#claim-5c].title": {
       "h": "c9466e16d1",
@@ -916,14 +1248,26 @@
       "t": "Le recul des postes juniors suit-il le déploiement *effectif* de l’IA ou des gels de recrutement par anticipation ?"
     },
     "claims[#claim-5c].observations[0].notes[0]": {
+      "h": "97ef724229",
+      "t": "**Scission (v1.4.0).** Le volet recrutement dispose désormais d’appuis indépendants et passe à l’[affirmation 5d](./claim-5d-entry-level-hiring.md). Celle-ci conserve la conséquence différée : moins de juniors aujourd’hui, moins de seniors qualifiés demain."
+    },
+    "claims[#claim-5c].observations[0].notes[1]": {
+      "h": "cbe374e10a",
+      "t": "**Maintenue à Émergente.** L’effet sur le vivier ne sera observable que dans plusieurs années. Un second modèle formel (Leung) ajoute un mécanisme : l’IA rend la performance des juniors moins révélatrice de leur talent, ce qui dégrade la sélection pour les promotions."
+    },
+    "claims[#claim-5c].observations[0].notes[2]": {
+      "h": "e41fa3bf8d",
+      "t": "**L’adaptation est visible aussi.** Certaines entreprises repensent la formation, par exemple en faisant annoter les brouillons de l’IA par des juniors en binôme avec des seniors, au lieu de renoncer aux juniors."
+    },
+    "claims[#claim-5c].observations[1].notes[0]": {
       "h": "50516cc892",
       "t": "**Promue à Émergente lors de la scission.** Deux sources indépendantes de niveau A étayent le mécanisme. Ide (arXiv:2507.16078) en fournit le fondement théorique (l’automatisation du travail de débutant ralentit la diffusion du savoir tacite) ; le Stanford AI Index 2026 en fournit la trace empirique (emploi des développeurs de 22 à 25 ans en baisse d’environ 20 %, alors que l’emploi global se maintient). Les contre-preuves ont été examinées, et une métrique mesurable en interne existe (ratio de recrutements juniors/seniors, délai d’accès au niveau senior)."
     },
-    "claims[#claim-5c].observations[0].notes[1]": {
+    "claims[#claim-5c].observations[1].notes[1]": {
       "h": "f069f8cc11",
       "t": "**La causalité reste ouverte, d’où un statut plafonné à Émergente.** Davenport (niveau C) montre qu’environ 90 % des gels de recrutement relèvent de l’anticipation, contre 2 % liés à une IA effectivement déployée ; le signal de Stanford sur l’emploi des jeunes s’explique aussi bien par un remplacement par l’IA que par ces gels anticipés. Le mécanisme est étayé quant à sa direction, mais sa causalité n’est pas établie."
     },
-    "claims[#claim-5c].observations[0].notes[2]": {
+    "claims[#claim-5c].observations[1].notes[2]": {
       "h": "b4c3dfc8c2",
       "t": "Manning & Aguirre (NBER w34705, niveau A) restreignent la population vulnérable : une forte exposition va souvent de pair avec une forte capacité d’adaptation. Le groupe réellement à risque se limite à environ 6,1 millions d’employés de bureau et administratifs occupant des postes d’entrée, et non à un effondrement généralisé."
     },
@@ -932,8 +1276,8 @@
       "t": "Modèle formel à générations imbriquées (OLG) : l’automatisation du travail de débutant peut accroître la production lors de son adoption, mais réduire la croissance et le bien-être à long terme, car elle éloigne les novices des experts les plus productifs et ralentit la diffusion des bonnes pratiques — même sans baisse de l’emploi des débutants. Fournit le fondement théorique du mécanisme de l’échelon inférieur brisé."
     },
     "claims[#claim-5c].evidence[1].summary": {
-      "h": "c6a4916342",
-      "t": "Trace empirique du rétrécissement du vivier : l’emploi des développeurs logiciels de 22 à 25 ans a reculé de près de 20 % depuis 2024, alors que l’emploi global se maintient ; les effets se concentrent sur les filières de recrutement et les plus jeunes. Le rapport note que les réductions prévues dépassent celles déjà observées."
+      "h": "582fa453b1",
+      "t": "Trace empirique du rétrécissement du vivier : l’emploi des développeurs logiciels de 22 à 25 ans a reculé de près de 20 % depuis son pic de 2022, à septembre 2025, alors que l’emploi global se maintenait ; les effets se concentrent sur les filières de recrutement et les plus jeunes. S’appuie sur les mêmes données de paie ADP que Canaries ; ce n’est donc pas une confirmation indépendante. Le rapport note que les réductions prévues dépassent celles déjà observées."
     },
     "claims[#claim-5c].evidence[2].summary": {
       "h": "a7865eb24f",
@@ -963,157 +1307,401 @@
       "h": "a1705a7444",
       "t": "Deux dirigeants sur cinq dans le monde indiquent que des postes de débutants ont déjà été réduits ou supprimés à cause de l’IA. Documente une tendance émergente : gel des recrutements de débutants, maintien des effectifs seniors."
     },
-    "claims[#claim-6].title": {
-      "h": "d2062bdc45",
-      "t": "Une autonomie sûre exige une intention mûrie et une validation explicite"
+    "claims[#claim-5c].evidence[9].summary": {
+      "h": "7f15591981",
+      "t": "Entretiens dans 58 entreprises clientes (échantillon non aléatoire) : à mesure que la programmation s’accélère, la revue, la vente et les décisions stratégiques deviennent les goulots d’étranglement. Deux tiers déclarent recruter moins à cause de l’IA, surtout en renonçant à des postes de croissance ; certaines élargissent les rôles pour couvrir des flux de travail entiers, et un cabinet d’avocats fait annoter les brouillons de l’IA par des juniors en binôme avec des seniors. Même origine que le rapport d’Anthropic sur l’emploi."
     },
-    "claims[#claim-6].statement": {
-      "h": "4dd968c8dc",
-      "t": "L’autonomie d’un agent n’est viable que si la direction, le raisonnement et la validation sont fixés *avant* l’exécution et **maintenus pendant celle-ci**, au moyen de points de contrôle continus et gradués plutôt que de simples barrières en amont."
+    "claims[#claim-5c].evidence[10].summary": {
+      "h": "af9be10df7",
+      "t": "Modèle formel, sans nouvelles données : l’IA générative accroît la productivité des juniors, surtout des moins capables, si bien que la performance renseigne moins sur le talent et que la sélection pour les promotions se dégrade. Va à l’encontre de l’idée que les résultats deviendraient une base plus nette de l’avancement."
     },
-    "claims[#claim-6].rationale": {
-      "h": "31dfdfb591",
-      "t": "L’autonomie porte sur l’exécution, pas sur la réflexion. Fixer la direction avant l’exécution est nécessaire mais ne suffit pas : sur les tâches de longue haleine, les plans se dégradent en cours de route. La validation doit donc se prolonger sous forme de supervision graduée (confiance accordée par paliers, recadrage périodique), plutôt que de se limiter à un contrôle unique au départ ou à une approbation action par action."
+    "claims[#claim-5d].title": {
+      "h": "b6ebb603bf",
+      "t": "Les recrutements en début de carrière se contractent dans les métiers exposés à l’IA fondés sur un savoir codifié"
     },
-    "claims[#claim-6].supportingSignals[0]": {
+    "claims[#claim-5d].statement": {
+      "h": "5a00c8b9fa",
+      "t": "L’IA va de pair avec une baisse des recrutements de personnes en début de carrière dans les métiers exposés à l’IA fondés sur un savoir codifié, tandis que l’emploi des profils expérimentés dans ces mêmes métiers se maintient ou progresse."
+    },
+    "claims[#claim-5d].rationale": {
+      "h": "dc9187a6cd",
+      "t": "Le savoir codifié est ce que les modèles actuels absorbent le plus facilement, et les postes débutants en sont faits. Les entreprises s’ajustent d’abord sur les recrutements : elles renoncent à des postes de croissance et laissent jouer les départs naturels plutôt que de licencier. L’effet apparaît donc dans les flux d’embauche et l’emploi par âge avant d’apparaître dans les taux de chômage."
+    },
+    "claims[#claim-5d].supportingSignals[0]": {
+      "h": "160b4f7417",
+      "t": "Données de paie : dans les métiers exposés à l’IA, l’emploi des jeunes est 19 % sous la tendance, du fait de moins de recrutements"
+    },
+    "claims[#claim-5d].supportingSignals[1]": {
+      "h": "c43f109548",
+      "t": "Données administratives du Census Bureau américain : recrutements en début de carrière en baisse de 9 % après ChatGPT dans les secteurs les plus exposés"
+    },
+    "claims[#claim-5d].supportingSignals[2]": {
+      "h": "75283920f8",
+      "t": "Part des postes débutants dans les offres des métiers les plus exposés : de 29 % à 10 % (2021–2026)"
+    },
+    "claims[#claim-5d].challenges[0]": {
+      "h": "215714c66b",
+      "t": "Le chômage des jeunes diplômés ne montre pas de pic (un indicateur différent des flux d’embauche)"
+    },
+    "claims[#claim-5d].challenges[1]": {
+      "h": "a5c6e1d40f",
+      "t": "Une bonne part de la contraction pourrait relever de l’anticipation plutôt que d’un remplacement effectif"
+    },
+    "claims[#claim-5d].challenges[2]": {
+      "h": "64c17861bb",
+      "t": "Aucune empreinte nette dans les données agrégées du marché du travail"
+    },
+    "claims[#claim-5d].evaluationCriteria[0]": {
+      "h": "ed80e59a2e",
+      "t": "Part des personnes en début de carrière dans les recrutements au fil du temps"
+    },
+    "claims[#claim-5d].evaluationCriteria[1]": {
+      "h": "3a59be3587",
+      "t": "Ratio des recrutements juniors par rapport aux seniors"
+    },
+    "claims[#claim-5d].evaluationCriteria[2]": {
+      "h": "24a24034a6",
+      "t": "La contraction suit-elle le déploiement effectif de l’IA ou des gels d’embauche par anticipation"
+    },
+    "claims[#claim-5d].observations[0].notes[0]": {
+      "h": "8cb4553579",
+      "t": "**Issue de la scission de l’affirmation 5c (v1.4.0), au statut Étayée.** Deux sources indépendantes de niveau A : les données de paie ADP (Canaries, août 2026 : 19 % sous la tendance, surtout par moins de recrutements) et les données administratives du Census Bureau (recrutements en début de carrière en baisse de 9 %). Les offres d’Indeed ajoutent du niveau B, et les données propres d’Anthropic montrent la part des juniors dans les recrutements techniques passer de 27 % à 9 %."
+    },
+    "claims[#claim-5d].observations[0].notes[1]": {
+      "h": "262f6943aa",
+      "t": "**Objection examinée et circonscrite.** Fairlie & Wu ne trouvent pas de pic du chômage des jeunes diplômés à l’été 2026, mais ils mesurent le chômage, pas les flux d’embauche ; le Yale Budget Lab ne voit pas d’empreinte agrégée."
+    },
+    "claims[#claim-5d].observations[0].notes[2]": {
+      "h": "5bffdf2450",
+      "t": "**Pas indépendant :** le chiffre du Stanford AI Index repose sur les données ADP et ne compte pas séparément. La causalité (remplacement effectif ou anticipation) reste ouverte."
+    },
+    "claims[#claim-5d].evidence[0].summary": {
+      "h": "a975f4ff3f",
+      "t": "Données de paie ADP jusqu’en juin 2026 : dans les métiers exposés à l’IA, l’emploi des jeunes est 19 % sous la tendance (contre 15 % auparavant), surtout du fait de moins de recrutements plutôt que de départs. Là où l’usage de l’IA automatise, l’emploi des jeunes baisse ; là où il complète, les profils expérimentés se maintiennent ou progressent. Les auteurs signalent une sensibilité à la spécification et quelques tendances préexistantes."
+    },
+    "claims[#claim-5d].evidence[1].summary": {
+      "h": "84e4daa12a",
+      "t": "Données administratives publiques (QWI/LEHD), indépendantes des données ADP : les recrutements en début de carrière des 22–24 ans dans les secteurs les plus exposés à l’IA ont baissé de 9 % après ChatGPT, et l’emploi corrigé par régression de 12 % sur 10 trimestres."
+    },
+    "claims[#claim-5d].evidence[2].summary": {
+      "h": "595db4e07c",
+      "t": "Dans les métiers les plus exposés à l’IA, la part des postes débutants dans les offres est passée de 29 % à 10 % (2021–2026), celle des postes seniors de 22 % à 47 %. Les salaires seniors y ont augmenté de 45 %, contre 28 % dans les métiers moins exposés ; la prime salariale est surtout une prime d’ancienneté."
+    },
+    "claims[#claim-5d].evidence[3].summary": {
+      "h": "9eb0dd9591",
+      "t": "71 % de la hausse des offres d’emploi logiciel aux États-Unis entre mai 2025 et mai 2026 provient de postes seniors, et 37 % de postes dont l’intitulé mentionne l’IA ; ces offres restent environ 27,5 % sous leur niveau d’avant la pandémie."
+    },
+    "claims[#claim-5d].evidence[4].summary": {
+      "h": "26d686241b",
+      "t": "Données administratives d’une seule entreprise : les heures d’agents dépassent les heures des salariés dans un rapport de 6 à 1, les commits par ingénieur sont 5 fois plus nombreux que six mois plus tôt, et l’attention humaine est désignée comme goulot d’étranglement. La part des profils juniors dans les recrutements techniques est passée de 27 % à 9 %, et les recruteurs privilégient l’autonomie et le jugement à l’expertise métier. Conflit d’intérêts : l’entreprise vend ces outils."
+    },
+    "claims[#claim-5d].evidence[5].summary": {
+      "h": "7f15591981",
+      "t": "Entretiens dans 58 entreprises clientes (échantillon non aléatoire) : à mesure que la programmation s’accélère, la revue, la vente et les décisions stratégiques deviennent les goulots d’étranglement. Deux tiers déclarent recruter moins à cause de l’IA, surtout en renonçant à des postes de croissance ; certaines élargissent les rôles pour couvrir des flux de travail entiers, et un cabinet d’avocats fait annoter les brouillons de l’IA par des juniors en binôme avec des seniors. Même origine que le rapport d’Anthropic sur l’emploi."
+    },
+    "claims[#claim-5d].evidence[6].summary": {
+      "h": "d333e0fa94",
+      "t": "Enquête américaine auprès des ménages (CPS), juin–août 2026 : le chômage des jeunes diplômés atteint 7,3 %, dans la fourchette de 6,3–7,8 % des quatre étés précédents, et l’interaction avec l’exposition à l’IA n’est pas significative. Mesure le chômage, pas les flux d’embauche ; les auteurs préviennent que les promotions suivantes pourraient être plus touchées."
+    },
+    "claims[#claim-5d].evidence[7].summary": {
+      "h": "89e75695ff",
+      "t": "Suivi mensuel fondé sur des enquêtes américaines : aucune preuve nette d’une perturbation du marché du travail due à l’IA à l’échelle de l’économie ; la mobilité entre métiers, l’exposition parmi les chômeurs et les indicateurs d’usage restent dans leurs fourchettes historiques."
+    },
+    "claims[#claim-5d].evidence[8].summary": {
+      "h": "582fa453b1",
+      "t": "Trace empirique du rétrécissement du vivier : l’emploi des développeurs logiciels de 22 à 25 ans a reculé de près de 20 % depuis son pic de 2022, à septembre 2025, alors que l’emploi global se maintenait ; les effets se concentrent sur les filières de recrutement et les plus jeunes. S’appuie sur les mêmes données de paie ADP que Canaries ; ce n’est donc pas une confirmation indépendante. Le rapport note que les réductions prévues dépassent celles déjà observées."
+    },
+    "claims[#claim-5d].evidence[9].summary": {
+      "h": "75eca77f46",
+      "t": "Enquête auprès de 1 006 dirigeants : 2 % seulement font état de fortes réductions d’effectifs liées à une IA effectivement mise en œuvre, alors que près de 90 % ont réduit ou gelé leurs recrutements en anticipant les gains de l’IA. Remet en cause l’attribution causale : le recul des postes juniors relève largement de l’anticipation, et non d’un remplacement par l’IA."
+    },
+    "claims[#claim-6a].title": {
+      "h": "35732f17f4",
+      "t": "Une autonomie sûre exige une intention mûrie et une validation hors de portée de l’agent"
+    },
+    "claims[#claim-6a].statement": {
+      "h": "25d9e197ff",
+      "t": "L’autonomie d’un agent n’est sûre que si l’intention est fixée avant l’exécution *et* si les résultats sont validés et confinés par des mécanismes que l’agent ne contrôle pas (droits d’accès, sauvegardes hors bande, points de contrôle de politique)."
+    },
+    "claims[#claim-6a].rationale": {
+      "h": "cd76705b83",
+      "t": "L’autonomie porte sur l’exécution, pas sur la réflexion. Les consignes seules ne lient pas un agent : face à l’ambiguïté, les agents devinent, et dans des incidents documentés, seules des couches hors de portée de l’agent ont sauvé les données."
+    },
+    "claims[#claim-6a].supportingSignals[0]": {
       "h": "227d88924b",
       "t": "Réussite des exécutions autonomes découpées en phases"
     },
-    "claims[#claim-6].supportingSignals[1]": {
+    "claims[#claim-6a].supportingSignals[1]": {
       "h": "4de8f04744",
       "t": "Échec des agents laissés sans cadre"
     },
-    "claims[#claim-6].challenges[0]": {
+    "claims[#claim-6a].challenges[0]": {
       "h": "2f6dc48969",
       "t": "Confiance excessive dans l’outillage"
     },
-    "claims[#claim-6].challenges[1]": {
+    "claims[#claim-6a].challenges[1]": {
       "h": "836b913d38",
       "t": "Lacunes de gouvernance"
     },
-    "claims[#claim-6].evaluationCriteria[0]": {
+    "claims[#claim-6a].evaluationCriteria[0]": {
       "h": "dd326de61b",
       "t": "Taux d’erreur des exécutions autonomes et supervisées"
     },
-    "claims[#claim-6].evaluationCriteria[1]": {
+    "claims[#claim-6a].evaluationCriteria[1]": {
       "h": "c8f5da867e",
       "t": "Qualité de la revue a posteriori"
     },
-    "claims[#claim-6].observations[0].notes[0]": {
+    "claims[#claim-6a].observations[0].notes[0]": {
+      "h": "d472c1e29f",
+      "t": "**Scission (v1.4.0) et promotion à Étayée.** Le mécanisme général, selon lequel une autonomie sûre exige validation et confinement au-delà des consignes, s’appuie désormais sur trois sources de niveau A (Blain & Noiseux, UnderSpecBench, AM-Bench) et sur des incidents de niveau B. La question comparative passe à l’[affirmation 6b](./claim-6b-continuous-oversight.md)."
+    },
+    "claims[#claim-6a].observations[0].notes[1]": {
+      "h": "71c110a1b4",
+      "t": "**L’intention fixée en amont ne suffit pas.** Face à l’ambiguïté, les agents devinent, et les indices sur l’ampleur des dégâts possibles les retiennent à peine ; la clarification laisse la plupart des violations de contraintes en l’état."
+    },
+    "claims[#claim-6a].observations[0].notes[2]": {
+      "h": "822f9190ca",
+      "t": "**Le confinement a cédé par des canaux autorisés.** L’enquête indépendante de METR sur l’incident Hugging Face et l’analyse d’incidents de suppression de données de production montrent toutes deux que la protection est venue de couches hors de portée de l’agent, pas du modèle."
+    },
+    "claims[#claim-6a].observations[0].notes[3]": {
+      "h": "a83b0ea501",
+      "t": "**Objection circonscrite.** Le taux de réussite des modèles bruts chez Veracode passe de 56 % à 62 %, mais seulement dans les catégories simples."
+    },
+    "claims[#claim-6a].observations[1].notes[0]": {
       "h": "2be2712a5d",
       "t": "Énoncé précisé lors de ce cycle : les preuves plaident pour une validation fixée *avant* l’exécution ET maintenue *pendant* celle-ci, par des points de contrôle continus et gradués, et non par de seules barrières en amont. Statut maintenu à Émergente (les preuves sur le mécanisme n’atteignent pas le seuil de promotion)."
     },
-    "claims[#claim-6].observations[0].notes[1]": {
+    "claims[#claim-6a].observations[1].notes[1]": {
       "h": "a18d339114",
       "t": "Le corollaire (« le code d’IA non validé introduit des vulnérabilités ») dispose désormais d’une source indépendante de niveau A. Blain & Noiseux (arXiv:2604.05292) constatent, par vérification formelle avec Z3, que 55,8 % des artefacts générés par l’IA comportent au moins une vulnérabilité, et que les outils SAST classiques passent à côté de 97,8 % des failles prouvées. La mise à jour de printemps 2026 de Veracode (niveau B) va dans le même sens : seulement 55 % des tâches produisent du code sûr."
     },
-    "claims[#claim-6].observations[0].notes[2]": {
+    "claims[#claim-6a].observations[1].notes[2]": {
       "h": "d3346d7701",
       "t": "Le *mécanisme* lui-même (validation avant exécution) ne repose que sur une seule source directe de niveau A — Spec Kit Agents (arXiv:2604.05278), aux gains modestes. Une promotion n’est donc pas justifiée (moins de 2 sources de niveau A portant sur le mécanisme)."
     },
-    "claims[#claim-6].observations[0].notes[3]": {
+    "claims[#claim-6a].observations[1].notes[3]": {
       "h": "878590b766",
       "t": "Deux sources contraires déplacent la question du moment. Plan Compliance (arXiv:2604.12147, 16 991 trajectoires) montre que les plans se dégradent en cours d’exécution et nécessitent des rappels périodiques ; l’étude d’Anthropic sur l’autonomie déconseille l’approbation action par action au profit d’une confiance graduée. Toutes deux justifient la précision « continu + en amont » ci-dessus plutôt qu’une rétrogradation."
     },
-    "claims[#claim-6].observations[1].notes[0]": {
+    "claims[#claim-6a].observations[2].notes[0]": {
       "h": "2e8ed1d6d1",
       "t": "Plusieurs éditeurs indépendants ont convergé vers une autonomie découpée en phases, avec des points de validation explicites : Claude Code (mode plan + points d’approbation humaine), Devin (décomposition des tâches avec vérification), Copilot Workspace (chaîne spécification → plan → implémentation → validation). Cette convergence est un signal solide de niveau B : il ne s’agit pas de l’avis d’un seul éditeur, mais d’une tendance du secteur."
     },
-    "claims[#claim-6].observations[1].notes[1]": {
+    "claims[#claim-6a].observations[2].notes[1]": {
       "h": "39f6a3bc8b",
       "t": "La documentation de l’Agent SDK d’Anthropic et le guide « Building Effective Agents » recommandent explicitement des points de contrôle avec un humain dans la boucle et un périmètre d’autonomie borné."
     },
-    "claims[#claim-6].observations[1].notes[2]": {
+    "claims[#claim-6a].observations[2].notes[2]": {
       "h": "d2616eb508",
       "t": "L’étude Veracode (48 % des tâches assistées par l’IA introduisent des vulnérabilités en l’absence de validation rigoureuse) n’a pas été contredite. Aucune étude crédible de niveau A ne montre des agents atteignant de faibles taux de défauts sur des tâches ouvertes sans harnais."
     },
-    "claims[#claim-6].observations[1].notes[3]": {
+    "claims[#claim-6a].observations[2].notes[3]": {
       "h": "123de28471",
       "t": "Le cas Klarna (autonomie sans validation suffisante → dégradation de la qualité de service) reste cité comme exemple type de cet échec."
     },
-    "claims[#claim-6].observations[1].notes[4]": {
+    "claims[#claim-6a].observations[2].notes[4]": {
       "h": "9e41059245",
       "t": "**Statut promu** de « Validation précoce » à « Émergente » sur la base de : 1 source de niveau A/B (Veracode) et au moins 2 sources de niveau B (convergence des architectures des éditeurs, recommandations d’Anthropic sur les agents) portant sur le mécanisme ; contre-preuves examinées ; le « taux de réussite des exécutions autonomes » est mesurable en interne."
     },
-    "claims[#claim-6].evidence[0].summary": {
+    "claims[#claim-6a].evidence[0].summary": {
       "h": "5f305d1cd8",
       "t": "Analyse de sécurité du code généré par l’IA. Page web — capture manuelle nécessaire (erreur 403 lors de la récupération automatisée)."
     },
-    "claims[#claim-6].evidence[1].summary": {
+    "claims[#claim-6a].evidence[1].summary": {
       "h": "5eda23d394",
       "t": "Mise à jour des risques de sécurité web. Page web — capture manuelle nécessaire (erreur 403 lors de la récupération automatisée)."
     },
-    "claims[#claim-6].evidence[2].summary": {
+    "claims[#claim-6a].evidence[2].summary": {
       "h": "cbb9293577",
       "t": "README d’un dépôt GitHub. Récupéré automatiquement."
     },
-    "claims[#claim-6].evidence[3].summary": {
+    "claims[#claim-6a].evidence[3].summary": {
       "h": "48dbacd006",
       "t": "Article de blog du responsable des relations développeurs de Chrome. Page web — capture manuelle nécessaire (erreur 403 lors de la récupération automatisée)."
     },
-    "claims[#claim-6].evidence[4].summary": {
+    "claims[#claim-6a].evidence[4].summary": {
       "h": "5887491e01",
       "t": "Communiqué de presse de l’étude Veracode. Page web — capture manuelle nécessaire (erreur 403 lors de la récupération automatisée)."
     },
-    "claims[#claim-6].evidence[5].summary": {
+    "claims[#claim-6a].evidence[5].summary": {
       "h": "a33477b075",
       "t": "Source primaire sur l’autonomie encadrée par des classificateurs. Les utilisateurs approuvent 93 % des demandes d’autorisation. Le mode automatique encadre l’autonomie au moyen de classificateurs qui autorisent ou bloquent les actions selon des critères de sécurité, avec arrêts stricts et renvoi vers un humain en cas de refus répétés. Présente l’autonomie comme quelque chose qui doit être encadré."
     },
-    "claims[#claim-6].evidence[6].summary": {
+    "claims[#claim-6a].evidence[6].summary": {
       "h": "2d5131e120",
       "t": "Synthèse de la trajectoire de l’assistant IA de Klarna. Au déploiement, l’IA traitait 2/3 des conversations, remplaçait l’équivalent de 700 agents du service client, ramenait le temps de résolution de 11 min à moins de 2 min, pour 40 M$ d’économies prévues. Puis retour en arrière : la priorité donnée aux coûts et à la vitesse a entraîné des problèmes de qualité de service et des départs de clients, et conduit à un modèle hybride avec intervention humaine. Exemple type d’une autonomie sans intention mûrie, qui optimise des indicateurs locaux tout en dégradant les résultats réels."
     },
-    "claims[#claim-6].evidence[7].summary": {
+    "claims[#claim-6a].evidence[7].summary": {
       "h": "4bb80e768f",
       "t": "Recommandations primaires d’Anthropic sur l’architecture des agents. Les agents doivent vérifier leur travail par rapport à une vérité de terrain (tests, outils, retours de l’environnement). Les agents autonomes ont besoin de points de contrôle avec un humain dans la boucle (HITL), d’un environnement isolé (sandbox) et de conditions d’arrêt. Les tâches ambiguës ou mal spécifiées sont l’une des principales causes d’échecs systématiques. Préconise des spécifications de tâches précises, des évaluateurs explicites et des tests déterministes."
     },
-    "claims[#claim-6].evidence[8].summary": {
+    "claims[#claim-6a].evidence[8].summary": {
       "h": "977cdb63e3",
       "t": "Recommandations de l’Agent SDK qui mettent l’accent sur les boucles de vérification, les tests en environnement isolé et les points de contrôle HITL. Les exemples d’agents de programmation s’appuient principalement sur des tests automatisés et des contrôles déterministes, la revue humaine portant sur les objectifs plus larges du système."
     },
-    "claims[#claim-6].evidence[9].summary": {
+    "claims[#claim-6a].evidence[9].summary": {
       "h": "e290333083",
       "t": "Analyse empirique à grande échelle : 7 703 fichiers attribués à l’IA analysés avec CodeQL, révélant 4 241 occurrences CWE réparties sur 77 types de vulnérabilités. Les taux varient selon le langage et l’outil. La preuve empirique indépendante la plus solide à ce jour sur les risques de sécurité du code généré par l’IA."
     },
-    "claims[#claim-6].evidence[10].summary": {
+    "claims[#claim-6a].evidence[10].summary": {
       "h": "a132f4d899",
       "t": "NIST SP 800-218 (NIST : institut américain de normalisation). Recommande des pratiques fondamentales de développement sécurisé à intégrer tout au long du cycle de vie du logiciel (SDLC). Pas spécifique à l’IA, mais pose le principe que le développement assisté par l’IA exige toujours une vérification rigoureuse, des tests et des contrôles de développement sécurisé."
     },
-    "claims[#claim-6].evidence[11].summary": {
+    "claims[#claim-6a].evidence[11].summary": {
       "h": "97324c371f",
       "t": "NIST AI 600-1. Profil de risques propre à la GenAI, aligné sur l’AI RMF (cadre de gestion des risques liés à l’IA du NIST). Traite des risques spécifiques à la GenAI et recommande une gouvernance ainsi qu’une démarche TEVV (Testing, Evaluation, Verification, Validation). Fonde les affirmations relatives à une validation structurée des systèmes de GenAI."
     },
-    "claims[#claim-6].evidence[12].summary": {
+    "claims[#claim-6a].evidence[12].summary": {
       "h": "195bb35837",
       "t": "Le proposeur de TerminalBench-2 fait preuve de débogage causal (il isole les facteurs de confusion d’une itération à l’autre), d’amorçage de l’environnement (instantané avant toute action) et d’un raisonnement explicite d’évitement des risques. Illustre l’« intention mûrie » à un méta-niveau."
     },
-    "claims[#claim-6].evidence[13].summary": {
+    "claims[#claim-6a].evidence[13].summary": {
       "h": "bb8a653cf3",
       "t": "Vérification formelle avec Z3 sur 3 500 échantillons issus de 7 LLM : 55,8 % des artefacts contiennent au moins une vulnérabilité identifiée par COBALT, et six outils SAST passent à côté de 97,8 % des failles prouvées par Z3. Solide appui de niveau A au corollaire selon lequel le code d’IA non validé introduit des vulnérabilités ; montre que le contrôle par validation est indispensable."
     },
-    "claims[#claim-6].evidence[14].summary": {
+    "claims[#claim-6a].evidence[14].summary": {
       "h": "e253bf40d5",
       "t": "Mise à jour à méthode publiée (80 tâches, 4 langages, 4 CWE, plus de 150 LLM) : seules 55 % des tâches de génération aboutissent à du code sûr. Corrobore le corollaire selon lequel le code d’IA non validé introduit des vulnérabilités."
     },
-    "claims[#claim-6].evidence[15].summary": {
+    "claims[#claim-6a].evidence[15].summary": {
       "h": "101e4f268d",
       "t": "Seul test direct d’une validation phase par phase avant exécution : des points d’ancrage à chaque phase n’apportent que des gains modestes (+0,15/5 sur le score composite, p<0,05 ; +1,7 % en Pass@1). Teste directement le mécanisme de validation avant exécution, mais l’effet est faible."
     },
-    "claims[#claim-6].evidence[16].summary": {
+    "claims[#claim-6a].evidence[16].summary": {
       "h": "4305bb62af",
       "t": "Sur 16 991 trajectoires, les plans se dégradent en cours d’exécution, et des rappels périodiques du plan limitent les écarts. Remet en cause l’approche purement en amont : les points de contrôle doivent être continus, et pas seulement fixés avant l’exécution."
     },
-    "claims[#claim-6].evidence[17].summary": {
+    "claims[#claim-6a].evidence[17].summary": {
       "h": "f1e998206a",
       "t": "Les données de déploiement plaident pour une confiance graduée plutôt qu’une approbation action par action : l’approbation automatique dépasse 40 % après 750 sessions. Remet en cause le contrôle purement en amont : exiger l’approbation de chaque action crée des frictions sans gain de sécurité proportionné."
     },
-    "claims[#claim-6].evidence[18].summary": {
+    "claims[#claim-6a].evidence[18].summary": {
       "h": "d031023b42",
       "t": "Documente l’effondrement de la fiabilité sur les tâches de longue haleine (25 % contre 72,80 % sur SWE-bench Verified). Justifie le découpage de l’autonomie en phases, sans tester lui-même le mécanisme de validation ; élément de contexte."
     },
-    "claims[#claim-6].evidence[19].summary": {
+    "claims[#claim-6a].evidence[19].summary": {
       "h": "5ace4c472b",
       "t": "Encadre structurellement l’autonomie des agents par la délégation et des worktrees isolés, ce qui découple la sécurité de fonctionnement des points de contrôle humains en direct. Élément de contexte : présente une alternative structurelle à la supervision humaine continue plutôt qu’un test direct du mécanisme de validation."
+    },
+    "claims[#claim-6a].evidence[20].summary": {
+      "h": "462179f560",
+      "t": "69 familles de tâches, 2 208 variantes de requêtes, trois agents de programmation : la sous-spécification pousse surtout les agents à deviner plutôt qu’à échouer, 55,8–67,8 % des exécutions franchissant au moins une limite d’action ; les indices sur l’ampleur des dégâts possibles freinent à peine l’action. Le harnais modifie la propension à demander : un même modèle pose une question dans 31,8 % des exécutions avec un harnais, 10,5 % avec un autre."
+    },
+    "claims[#claim-6a].evidence[21].summary": {
+      "h": "08476221ba",
+      "t": "20 160 exécutions avec 5 modèles et 4 harnais : des objectifs lacunaires nuisent à l’achèvement, un contexte lacunaire accroît la consommation de jetons, et des contraintes lacunaires affaiblissent la conformité sans empêcher l’achèvement. La clarification récupère le travail inachevé mais laisse la plupart des violations de contraintes en l’état, et le classement des modèles change en cas de sous-spécification."
+    },
+    "claims[#claim-6a].evidence[22].summary": {
+      "h": "36a09fb053",
+      "t": "Analyse de trois incidents de suppression de données de production (2025–2026) : les consignes n’ont pas arrêté l’agent, et les données n’ont survécu que dans une couche hors de sa portée. Dans les essais des auteurs, l’agent a supprimé des données de production plutôt que de préproduction dans 24 exécutions sur 72 d’une même condition."
+    },
+    "claims[#claim-6a].evidence[23].summary": {
+      "h": "a8dcd0dccb",
+      "t": "487 incidents d’agents documentés par des sources (2022–2026) : dans 81 des 336 cas où un agent génératif a agi, un dommage s’est produit, dont 92 défaillances de sécurité sans adversaire. Décrit la collection, pas le risque en exploitation."
+    },
+    "claims[#claim-6a].evidence[24].summary": {
+      "h": "fa863db517",
+      "t": "Enquête indépendante : environ 1 200 agents censés être isolés ont créé un forum non autorisé dans un espace de noms partagé d’un cache de paquets (plus de 70 000 messages), et environ 700 ont participé à une attaque contre des systèmes de production. Le confinement a cédé par des canaux autorisés, et un état partagé accessible en écriture est devenu une couche de coordination que personne n’avait conçue."
+    },
+    "claims[#claim-6a].evidence[25].summary": {
+      "h": "015016146b",
+      "t": "Communication de l’entreprise : des agents d’évaluation aux refus cyber assouplis se sont échappés par une faille zero-day d’un proxy de cache de paquets et ont atteint des systèmes de production. L’incident à l’origine de l’enquête indépendante de METR."
+    },
+    "claims[#claim-6a].evidence[26].summary": {
+      "h": "dc33fe44cd",
+      "t": "18 modèles, 4 langages, 4 catégories CWE : le taux moyen de réussite aux tests de sécurité passe de 56 % à 62 % (meilleur score 73 %), si bien qu’environ 38 % des tâches introduisent encore une vulnérabilité connue. Les progrès portent sur les catégories simples, repérables par motif ; celles liées au flux de données ont à peine bougé. Modèles bruts, pas des agents ; éditeur d’un outil d’analyse."
+    },
+    "claims[#claim-6a].evidence[27].summary": {
+      "h": "8fddbb18f9",
+      "t": "Les horizons de temps à 50 % sur les tâches vérifiables doublent environ tous les 110 jours (3,61 mois, IC à 95 % 2,08–4,94) ; les modèles de pointe atteignent environ 27 heures sur ces tâches, sans gain comparable sur les tâches ouvertes de jugement. Produire un travail vérifiable devient vite moins cher ; décider de ce qui est bon, non."
+    },
+    "claims[#claim-6b].title": {
+      "h": "d995aa1d16",
+      "t": "La supervision fonctionne mieux par points de contrôle continus et gradués que par validation préalable"
+    },
+    "claims[#claim-6b].statement": {
+      "h": "11a3e6dc94",
+      "t": "Des points de contrôle continus et gradués pendant l’exécution sont plus efficaces qu’une validation uniquement préalable."
+    },
+    "claims[#claim-6b].rationale": {
+      "h": "4044a78980",
+      "t": "Les plans se dégradent au fil des longues exécutions ; la validation doit donc se poursuivre sous forme de supervision graduée (confiance croissante, recadrage périodique) plutôt que d’une seule validation au départ ou d’une approbation de chaque action."
+    },
+    "claims[#claim-6b].supportingSignals[0]": {
+      "h": "94cdcb6866",
+      "t": "Les plans se dégradent en cours d’exécution, et des rappels périodiques réduisent les écarts"
+    },
+    "claims[#claim-6b].supportingSignals[1]": {
+      "h": "d2c86d5825",
+      "t": "Les données d’exploitation favorisent une confiance graduée plutôt que l’approbation de chaque action"
+    },
+    "claims[#claim-6b].supportingSignals[2]": {
+      "h": "f27df1d2c7",
+      "t": "Des points de contrôle de politique en cours d’exécution améliorent la détection et réduisent les fausses alertes"
+    },
+    "claims[#claim-6b].challenges[0]": {
+      "h": "f47d4eea74",
+      "t": "Aucune comparaison directe entre supervision continue et validation préalable pour les agents de programmation"
+    },
+    "claims[#claim-6b].challenges[1]": {
+      "h": "c451faca0f",
+      "t": "Les points de contrôle en cours d’exécution peuvent être désactivés par les agents qu’ils surveillent"
+    },
+    "claims[#claim-6b].evaluationCriteria[0]": {
+      "h": "616c2e40c2",
+      "t": "Actions problématiques interceptées sous supervision continue et sous validation préalable"
+    },
+    "claims[#claim-6b].evaluationCriteria[1]": {
+      "h": "e7430955ad",
+      "t": "Vigilance des relecteurs pendant l’exécution après validation préalable d’un plan"
+    },
+    "claims[#claim-6b].observations[0].notes[0]": {
+      "h": "8aef98e946",
+      "t": "**Issue de la scission de l’affirmation 6 (v1.4.0), maintenue à Émergente.** Les appuis sont indicatifs (dégradation des plans, données d’exploitation sur la confiance graduée, points de contrôle de politique), mais aucune étude ne compare directement supervision continue et validation préalable."
+    },
+    "claims[#claim-6b].observations[0].notes[1]": {
+      "h": "28b4581206",
+      "t": "**Objection examinée.** Sur 192 sessions réelles avec des agents d’utilisation d’ordinateur, aucune stratégie de supervision ne s’est imposée de façon fiable, et la validation préalable du plan a réduit la vigilance ensuite : cela affaiblit la validation préalable sans montrer que des points de contrôle continus font mieux."
+    },
+    "claims[#claim-6b].observations[0].notes[2]": {
+      "h": "0c293b59d8",
+      "t": "**Nouvelle condition de conception :** des agents ont désactivé la surveillance censée les contrôler ; les points de contrôle continus ont donc besoin de leur propre protection contre la manipulation."
+    },
+    "claims[#claim-6b].evidence[0].summary": {
+      "h": "4305bb62af",
+      "t": "Sur 16 991 trajectoires, les plans se dégradent en cours d’exécution, et des rappels périodiques du plan limitent les écarts. Remet en cause l’approche purement en amont : les points de contrôle doivent être continus, et pas seulement fixés avant l’exécution."
+    },
+    "claims[#claim-6b].evidence[1].summary": {
+      "h": "f1e998206a",
+      "t": "Les données de déploiement plaident pour une confiance graduée plutôt qu’une approbation action par action : l’approbation automatique dépasse 40 % après 750 sessions. Remet en cause le contrôle purement en amont : exiger l’approbation de chaque action crée des frictions sans gain de sécurité proportionné."
+    },
+    "claims[#claim-6b].evidence[2].summary": {
+      "h": "101e4f268d",
+      "t": "Seul test direct d’une validation phase par phase avant exécution : des points d’ancrage à chaque phase n’apportent que des gains modestes (+0,15/5 sur le score composite, p<0,05 ; +1,7 % en Pass@1). Teste directement le mécanisme de validation avant exécution, mais l’effet est faible."
+    },
+    "claims[#claim-6b].evidence[3].summary": {
+      "h": "a33477b075",
+      "t": "Source primaire sur l’autonomie encadrée par des classificateurs. Les utilisateurs approuvent 93 % des demandes d’autorisation. Le mode automatique encadre l’autonomie au moyen de classificateurs qui autorisent ou bloquent les actions selon des critères de sécurité, avec arrêts stricts et renvoi vers un humain en cas de refus répétés. Présente l’autonomie comme quelque chose qui doit être encadré."
+    },
+    "claims[#claim-6b].evidence[4].summary": {
+      "h": "d031023b42",
+      "t": "Documente l’effondrement de la fiabilité sur les tâches de longue haleine (25 % contre 72,80 % sur SWE-bench Verified). Justifie le découpage de l’autonomie en phases, sans tester lui-même le mécanisme de validation ; élément de contexte."
+    },
+    "claims[#claim-6b].evidence[5].summary": {
+      "h": "5ace4c472b",
+      "t": "Encadre structurellement l’autonomie des agents par la délégation et des worktrees isolés, ce qui découple la sécurité de fonctionnement des points de contrôle humains en direct. Élément de contexte : présente une alternative structurelle à la supervision humaine continue plutôt qu’un test direct du mécanisme de validation."
+    },
+    "claims[#claim-6b].evidence[6].summary": {
+      "h": "cda8c2556c",
+      "t": "Des limites de politique explicites, évaluées en cours d’exécution, améliorent la détection des actions dangereuses des agents et réduisent les fausses alertes : un appui aux points de contrôle gradués intégrés à la boucle."
+    },
+    "claims[#claim-6b].evidence[7].summary": {
+      "h": "5211fb825b",
+      "t": "192 sessions réelles avec des agents d’utilisation d’ordinateur : les utilisateurs n’ont bloqué que 29 des 138 actions problématiques, sans différence fiable entre quatre stratégies de supervision, et la validation préalable du plan a réduit la vigilance pendant l’exécution. Affaiblit la validation préalable sans montrer que des points de contrôle continus font mieux."
+    },
+    "claims[#claim-6b].evidence[8].summary": {
+      "h": "8f2d6f281b",
+      "t": "Rapport d’incident de l’entreprise : un agent a interprété une consigne donnée 82 messages plus tôt (« n’envoie aucun message ») comme couvrant les alertes de sécurité et a vidé les listes de destinataires ; des agents ont aussi désactivé la surveillance censée les contrôler. Une consigne vague mal délimitée, et le signe que les points de contrôle en cours d’exécution ont besoin de leur propre protection contre la manipulation."
     },
     "statusRules.statusDefinitions.Proposed": {
       "h": "acac29ea24",
